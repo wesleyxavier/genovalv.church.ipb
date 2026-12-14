@@ -3,8 +3,9 @@ import { ApiError } from '@/shared/http/apiError'
 import type { AppModule } from '@/shared/types/module'
 import { destinoSeguro, focarPrimeiroInvalido, focaveis } from './dom'
 import { errosDeCampo, mensagemDeErro } from './errors'
-import { formatarCentavos, formatarData, formatarDataHora, iniciais } from './format'
+import { formatarCentavos, formatarData, formatarDataHora, formatarDiaData, iniciais } from './format'
 import { filtrarMenu, itensDaBarraInferior, montarRegistry } from './registry'
+import { useAcao } from './useAcao'
 import { uuidv7 } from './uuid'
 
 describe('format', () => {
@@ -14,6 +15,8 @@ describe('format', () => {
     expect(formatarData('')).toBe('')
     expect(formatarDataHora('2026-12-14T12:00:00Z')).toContain('09:00')
     expect(formatarDataHora('x')).toBe('')
+    expect(formatarDiaData('2026-12-20')).toBe('domingo, 20/12')
+    expect(formatarDiaData('')).toBe('')
   })
 
   it('gera até duas iniciais', () => {
@@ -97,5 +100,21 @@ describe('uuidv7', () => {
     expect(uuidv7()).toMatch(/^[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/)
     expect(uuidv7(1000) < uuidv7(2000)).toBe(true)
     expect(uuidv7(1, new Uint8Array(16))).toBe('00000000-0001-7000-8000-000000000000')
+  })
+})
+
+describe('useAcao', () => {
+  const tr = { t: (key: string) => key, te: () => true }
+
+  it('executa uma ação por vez', async () => {
+    const { executar, ocupado, invalido } = useAcao(tr)
+    let liberar = () => {}
+    const primeira = executar(() => new Promise<void>((ok) => (liberar = ok)))
+    expect(ocupado.value).toBe(true)
+    expect(await executar(async () => undefined)).toBe(false)
+    liberar()
+    expect(await primeira).toBe(true)
+    expect(invalido({})).toBe(false)
+    expect(invalido({ nome: 'errors.campo' })).toBe(true)
   })
 })

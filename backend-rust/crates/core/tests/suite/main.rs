@@ -2,8 +2,10 @@
 //! instâncias separadas do mesmo código. Cada fase adiciona o seu `mod` aqui.
 
 mod auth;
+mod celulas;
 mod domain;
 mod ebd;
+mod escalas;
 mod hrana;
 mod membros;
 mod pipeline;

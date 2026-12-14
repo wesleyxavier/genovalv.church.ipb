@@ -8,6 +8,7 @@
     "anterior": "Anterior",
     "proxima": "Próxima",
     "fechar": "Fechar",
+    "tentarNovamente": "Tentar novamente",
     "voltarInicio": "Voltar ao Início",
     "emBreveTitulo": "Disponível em breve",
     "emBreveDescricao": "Este módulo será entregue nas próximas etapas do projeto.",
@@ -19,7 +20,9 @@
       "LiderCelula": "Líder de célula",
       "LiderMinisterio": "Líder de ministério",
       "Membro": "Membro"
-    }
+    },
+    "diminuir": "Diminuir {campo}",
+    "aumentar": "Aumentar {campo}"
   },
   "shell": {
     "menuPrincipal": "Menu principal",
@@ -79,6 +82,26 @@
     "ERR_DATA_AULA_FUTURA": "A data da aula não pode ser futura.",
     "ERR_CONVITE_INVALIDO": "Convite inválido ou expirado.",
     "ERR_MEMBRO_SEM_EMAIL": "O membro não tem e-mail cadastrado.",
-    "ERR_ENVIO_CONVITE": "Não foi possível enviar o convite."
+    "ERR_ENVIO_CONVITE": "Não foi possível enviar o convite.",
+    "ERR_CULTO_TITULO_INVALIDO": "Informe o nome do culto, de 3 a 80 caracteres.",
+    "ERR_DATA_CULTO_INVALIDA": "Informe a data do culto.",
+    "ERR_HORARIO_INVALIDO": "Informe o horário.",
+    "ERR_HORARIO_FIM_INVALIDO": "O término precisa ser depois do início.",
+    "ERR_CULTO_COM_ESCALA": "O culto tem pessoas escaladas. Remova a escala antes de excluir.",
+    "ERR_CONFLITO_ESCALA": "{pessoa} já está na escala de {culto} ({ministerio}), das {horario_inicio} às {horario_fim}.",
+    "ERR_MINISTERIO_INVALIDO": "Informe o ministério, de 2 a 50 caracteres.",
+    "ERR_FUNCAO_INVALIDA": "Informe a função, de 2 a 50 caracteres.",
+    "ERR_ESCALADO_INVALIDO": "Escolha uma pessoa ativa.",
+    "ERR_SUBSTITUTO_IGUAL": "Escolha uma pessoa diferente.",
+    "ERR_CELULA_NOME_INVALIDO": "Informe o nome da célula, de 2 a 80 caracteres.",
+    "ERR_LIDER_INVALIDO": "Escolha um líder ativo.",
+    "ERR_ANFITRIAO_INVALIDO": "Informe o anfitrião, de 2 a 100 caracteres.",
+    "ERR_DIA_SEMANA_INVALIDO": "Escolha o dia da semana.",
+    "ERR_PARTICIPANTE_INVALIDO": "O membro precisa estar ativo para participar.",
+    "ERR_DATA_REUNIAO_INVALIDA": "Informe a data da reunião.",
+    "ERR_DATA_REUNIAO_FUTURA": "A data da reunião não pode ser futura.",
+    "ERR_PEDIDOS_LONGOS": "Os pedidos de oração aceitam até 1000 caracteres.",
+    "ERR_REUNIAO_DUPLICADA": "Já existe reunião registrada nesta data. Confira os dados e salve para corrigir.",
+    "ERR_CELULA_INATIVA": "A célula está inativa."
   }
 }

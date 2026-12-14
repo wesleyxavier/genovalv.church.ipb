@@ -80,4 +80,44 @@ async function capturar(page: Page, arquivo: string) {
   await page.setViewportSize(viewport)
 }
 
+/** Espera o Service Worker assumir a página e o pacote offline chegar ao IndexedDB. */
+export async function prontoParaOffline(page: Page, chave: string) {
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready
+    if (!navigator.serviceWorker.controller) {
+      await new Promise((resolve) => navigator.serviceWorker.addEventListener('controllerchange', resolve))
+    }
+  })
+  await expect
+    .poll(async () => (await lerArmazenamento(page)).cache.some((r) => r.id.startsWith(chave)))
+    .toBe(true)
+}
+
+/** Conteúdo bruto do IndexedDB, com os bytes cifrados lidos como texto. */
+export function lerArmazenamento(page: Page) {
+  return page.evaluate(async () => {
+    // Abrir um banco inexistente o criaria vazio, e a aplicação não criaria mais as tabelas.
+    if (!(await indexedDB.databases()).some((d) => d.name === 'genova')) return { cache: [], outbox: [] }
+    const db = await new Promise<IDBDatabase>((resolve, reject) => {
+      const request = indexedDB.open('genova')
+      request.onsuccess = () => resolve(request.result)
+      request.onerror = () => reject(request.error)
+    })
+    const ler = (store: string) =>
+      new Promise<Record<string, unknown>[]>((resolve) => {
+        const request = db.transaction(store).objectStore(store).getAll()
+        request.onsuccess = () => resolve(request.result)
+      })
+    const cache = await ler('cache')
+    const outbox = await ler('outbox')
+    db.close()
+    const texto = (registro: unknown) =>
+      JSON.stringify(registro, (_, v) => (v instanceof ArrayBuffer ? new TextDecoder().decode(v) : v))
+    return {
+      cache: cache.map((r) => ({ id: String(r.id), texto: texto(r) })),
+      outbox: outbox.map((r) => ({ id: String(r.id), status: String(r.status), texto: texto(r) })),
+    }
+  })
+}
+
 export { expect }

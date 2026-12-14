@@ -17,7 +17,7 @@ const id = useId()
         type="button"
         class="flex size-12 items-center justify-center rounded-lg border border-line-strong bg-surface text-2xl font-bold disabled:opacity-40"
         :disabled="valor <= 0"
-        :aria-label="t('ebd.chamada.diminuir', { campo: label })"
+        :aria-label="t('common.diminuir', { campo: label })"
         @click="emit('alterar', valor - 1)"
       >
         −
@@ -34,7 +34,7 @@ const id = useId()
       <button
         type="button"
         class="flex size-12 items-center justify-center rounded-lg border border-line-strong bg-surface text-2xl font-bold"
-        :aria-label="t('ebd.chamada.aumentar', { campo: label })"
+        :aria-label="t('common.aumentar', { campo: label })"
         @click="emit('alterar', valor + 1)"
       >
         +

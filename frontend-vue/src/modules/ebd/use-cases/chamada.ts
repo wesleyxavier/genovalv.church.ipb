@@ -1,6 +1,8 @@
 /** Regras puras da chamada: LWW por campo e por presença, envio, valores e datas. */
 import type { Aluno, Chamada, Marcado } from '../repository/ebd.repository'
 
+export { centavosParaTexto, dataDeHoje, paraCentavos } from '@/shared/helpers/format'
+
 /** Instante da marcação nunca feita: perde para qualquer marcação real. */
 export const EPOCA = '1970-01-01T00:00:00.000Z'
 
@@ -83,25 +85,6 @@ export function montarEnvio(chamada: Chamada, alunos: Aluno[]): Record<string, u
   })
   const campos = CAMPOS.filter((c) => chamada[c].updated_at).map((c) => [c, chamada[c]])
   return { presencas, ...Object.fromEntries(campos) }
-}
-
-/** `"12"`, `"12,5"` ou `"1.234,56"` em centavos; vazio é zero; inválido é `null`. */
-export function paraCentavos(texto: string): number | null {
-  const limpo = texto.replace(/R\$|\s/g, '')
-  if (!limpo) return 0
-  if (!/^(\d{1,3}(\.\d{3})+|\d+)([,.]\d{1,2})?$/.test(limpo)) return null
-  const [, inteiro, decimal = ''] = /^(.*?)(?:[,.](\d{1,2}))?$/.exec(limpo)!
-  const centavos = Number(inteiro!.replace(/\./g, '')) * 100 + Number(decimal.padEnd(2, '0'))
-  return Number.isSafeInteger(centavos) ? centavos : null
-}
-
-export function centavosParaTexto(centavos: number): string {
-  return centavos ? (centavos / 100).toFixed(2).replace('.', ',') : ''
-}
-
-/** Data civil da igreja (America/Sao_Paulo). */
-export function dataDeHoje(agora: Date): string {
-  return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(agora)
 }
 
 export function caminhoChamada(classeId: string, data: string): string {

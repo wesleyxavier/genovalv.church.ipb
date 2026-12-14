@@ -137,12 +137,14 @@ test.describe('início e navegação', () => {
   }) => {
     await entrar()
     const menu = await abrirMenu()
-    await menu.getByRole('link', { name: 'Escalas' }).click()
-    await expect(page.getByRole('heading', { level: 1, name: 'Escalas' })).toBeFocused()
-    await expect(page).toHaveTitle('Escalas · Genova Church')
-    await expect(page.getByRole('link', { name: 'Escalas', exact: true }).first()).toHaveAttribute('aria-current', 'page')
+    await menu.getByRole('link', { name: 'Financeiro' }).click()
+    await expect(page.getByRole('heading', { level: 1, name: 'Financeiro' })).toBeFocused()
+    await expect(page).toHaveTitle('Financeiro · Genova Church')
     await axe()
     await capturar('01-fundacao-modulo-em-breve')
+    // No celular o módulo fica somente na gaveta.
+    const atual = await abrirMenu()
+    await expect(atual.getByRole('link', { name: 'Financeiro', exact: true })).toHaveAttribute('aria-current', 'page')
   })
 
   test('rota proibida mostra acesso negado', async ({ page, entrar, axe, capturar }) => {

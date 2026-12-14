@@ -69,8 +69,6 @@
       "revistas_qtd": "Revistas",
       "oferta_centavos": "Oferta (R$)"
     },
-    "diminuir": "Diminuir {campo}",
-    "aumentar": "Aumentar {campo}",
     "ofertaAjuda": "A Tesouraria confirma o recebimento depois.",
     "ofertaConfirmada": "Oferta já confirmada pela Tesouraria: não pode ser alterada.",
     "ofertaInvalida": "Informe um valor como 12,50.",

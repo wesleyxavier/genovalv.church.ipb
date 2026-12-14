@@ -3,7 +3,7 @@
  * vista ou alterada; toda gravação passa pela Outbox, que dá a `Idempotency-Key`.
  */
 import type { OutboxDetalhe, OutboxItem, OutboxRequest, Sender } from '@/infrastructure/offline/outbox_queue'
-import { ApiError, isRetriable } from '@/shared/http/apiError'
+import { comReserva } from '@/shared/helpers/comReserva'
 import type {
   Aluno,
   Chamada,
@@ -52,17 +52,6 @@ const chavePacote = (deps: EbdDeps) => `ebd.pacote:${deps.userId()}`
 const chaveChamada = (deps: EbdDeps, classeId: string, data: string) =>
   `ebd.chamada:${deps.userId()}:${classeId}:${data}`
 
-/** Só a falta de rede ou do servidor autoriza usar os dados do aparelho. */
-async function comReserva<T>(deps: EbdDeps, servidor: () => Promise<T>, aparelho: () => Promise<T>): Promise<T> {
-  if (!deps.online()) return aparelho()
-  try {
-    return await servidor()
-  } catch (erro) {
-    if (!(erro instanceof ApiError) || !isRetriable(erro) || erro.status === 401) throw erro
-    return aparelho()
-  }
-}
-
 export async function prepararPacote(deps: EbdDeps): Promise<Pacote> {
   const pacote = await deps.repo.pacote()
   await deps.cache.put(chavePacote(deps), pacote)
@@ -74,7 +63,7 @@ const pacoteLocal = (deps: EbdDeps) => deps.cache.get<Pacote>(chavePacote(deps))
 /** Classes da tela inicial. `null`: sem rede e sem pacote no aparelho. */
 export function carregarTurmas(deps: EbdDeps): Promise<{ classes: Classe[]; origem: Origem } | null> {
   return comReserva<{ classes: Classe[]; origem: Origem } | null>(
-    deps,
+    deps.online(),
     async () => ({ classes: await deps.repo.listarClasses(), origem: 'servidor' }),
     async () => {
       const pacote = await pacoteLocal(deps)
@@ -92,7 +81,7 @@ async function itensDaChamada(deps: EbdDeps, classeId: string, data: string): Pr
 export function carregarChamada(deps: EbdDeps, classeId: string, data: string): Promise<TurmaCarregada | null> {
   const chave = chaveChamada(deps, classeId, data)
   return comReserva<TurmaCarregada | null>(
-    deps,
+    deps.online(),
     async () => {
       const { classe, alunos, ...servidor }: Folha = await deps.repo.obterChamada(classeId, data)
       // Sem envio em aberto, o servidor é a verdade; com envio, as marcações locais valem.

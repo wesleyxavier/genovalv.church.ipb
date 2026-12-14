@@ -2,6 +2,11 @@ use uuid::Uuid;
 
 use super::AppError;
 
+/// Texto sem espaços nas pontas nem repetidos.
+pub fn normalizar(valor: &str) -> String {
+    valor.split_whitespace().collect::<Vec<_>>().join(" ")
+}
+
 /// CPF com 11 dígitos e dígitos verificadores válidos.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Cpf(String);

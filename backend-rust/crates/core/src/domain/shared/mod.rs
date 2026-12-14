@@ -5,5 +5,5 @@ mod value_objects;
 
 pub use context::{DEFAULT_CHURCH_ID, RequestContext};
 pub use error::{AppError, FieldError, Params};
-pub use tempo::{Competencia, data_iso_valida, fmt_utc, hoje_sao_paulo, parse_utc};
-pub use value_objects::{Cpf, Email, MoneyCentavos, UuidV7};
+pub use tempo::{Competencia, data_iso_valida, fmt_utc, hoje_sao_paulo, horario_valido, parse_utc};
+pub use value_objects::{Cpf, Email, MoneyCentavos, UuidV7, normalizar};

@@ -7,7 +7,7 @@ use uuid::Uuid;
 
 use crate::domain::rbac::{Escopo, Perfil};
 use crate::domain::shared::{
-    AppError, Cpf, Email, FieldError, data_iso_valida, fmt_utc, hoje_sao_paulo,
+    AppError, Cpf, Email, FieldError, data_iso_valida, fmt_utc, hoje_sao_paulo, normalizar,
 };
 
 /// Versão vigente do termo (design D15).
@@ -89,10 +89,6 @@ pub struct DadosMembro {
     pub data_batismo: Option<String>,
     pub perfil: Perfil,
     pub vinculo: Vinculo,
-}
-
-fn normalizar(valor: &str) -> String {
-    valor.split_whitespace().collect::<Vec<_>>().join(" ")
 }
 
 fn opcional(valor: &Option<String>) -> Option<&str> {

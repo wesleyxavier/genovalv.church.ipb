@@ -127,6 +127,19 @@ impl HttpRequest {
     }
 }
 
+/// Decodifica um segmento do caminho (`%C3%BA`); o runtime entrega o caminho codificado.
+/// `None` quando a codificação é inválida.
+pub fn decodificar_segmento(segmento: &str) -> Option<String> {
+    let mut partes = segmento.split('%');
+    let mut bytes = partes.next().unwrap_or_default().as_bytes().to_vec();
+    for parte in partes {
+        let hex = parte.get(..2)?;
+        bytes.push(u8::from_str_radix(hex, 16).ok()?);
+        bytes.extend_from_slice(&parte.as_bytes()[2..]);
+    }
+    String::from_utf8(bytes).ok()
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct Paginacao {
     pub page: u32,

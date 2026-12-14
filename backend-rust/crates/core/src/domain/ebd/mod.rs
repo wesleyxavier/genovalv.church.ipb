@@ -7,7 +7,7 @@ use serde::{Deserialize, Serialize};
 use uuid::Uuid;
 
 use crate::domain::shared::{
-    AppError, FieldError, MoneyCentavos, data_iso_valida, hoje_sao_paulo, parse_utc,
+    AppError, FieldError, MoneyCentavos, data_iso_valida, hoje_sao_paulo, normalizar, parse_utc,
 };
 
 /// Máximo de alunos numa chamada (payload de 64 KB).
@@ -17,10 +17,6 @@ const MAX_QUANTIDADE: i64 = 10_000;
 /// Instante de LWW com milissegundos: `YYYY-MM-DDTHH:MM:SS.mmmZ` (design D73).
 pub fn fmt_lww(instante: DateTime<Utc>) -> String {
     instante.to_rfc3339_opts(SecondsFormat::Millis, true)
-}
-
-fn normalizar(valor: &str) -> String {
-    valor.split_whitespace().collect::<Vec<_>>().join(" ")
 }
 
 /// Entrada bruta de uma classe.

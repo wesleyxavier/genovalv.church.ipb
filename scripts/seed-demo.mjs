@@ -97,6 +97,98 @@ await pipeline(
     ),
   ),
 )
+// Escalas e células (datas relativas ao dia do primeiro seed).
+const hoje = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date())
+const somarDias = (data, dias) => new Date(Date.parse(`${data}T12:00:00Z`) + dias * 86_400_000).toISOString().slice(0, 10)
+const diaDaSemana = new Date(`${hoje}T12:00:00Z`).getUTCDay()
+const domingo = somarDias(hoje, 7 - diaDaSemana)
+const id = (grupo, n) => `01930000-0000-7000-8000-000000000${grupo}${String(n).padStart(2, '0')}`
+const inserir = (tabela, linhas) =>
+  pipeline(
+    linhas.map((linha) =>
+      execute(
+        `INSERT OR IGNORE INTO ${tabela} (${Object.keys(linha).join(', ')})
+         VALUES (${Object.keys(linha).map(() => '?').join(', ')})`,
+        Object.values(linha),
+      ),
+    ),
+  )
+const [lider, liderMinisterio] = [usuarios[3].id, usuarios[4].id]
+const carimbo = { created_at: AT, updated_at: AT }
+
+export const cultos = [
+  { n: 1, titulo: 'Culto de Domingo - Manhã', data: domingo, inicio: '09:00', fim: '11:00' },
+  { n: 2, titulo: 'Culto de Domingo - Noite', data: domingo, inicio: '19:00', fim: '20:30' },
+  { n: 3, titulo: 'Culto de Domingo - Noite', data: somarDias(domingo, 7), inicio: '19:00', fim: '20:30' },
+  { n: 4, titulo: 'Culto de Domingo - Noite', data: somarDias(domingo, -7), inicio: '19:00', fim: '20:30' },
+].map((c) => ({ ...c, id: id('4', c.n) }))
+await inserir(
+  'cultos',
+  cultos.map((c) => ({
+    id: c.id, church_id: CHURCH_ID, titulo: c.titulo, data_culto: c.data,
+    horario_inicio: c.inicio, horario_fim: c.fim, created_at: AT,
+  })),
+)
+const itens = [
+  [1, 'Louvor', 'Voz', membro(10), 1],
+  [1, 'Louvor', 'Teclado', membro(12), 0],
+  [1, 'Recepção', 'Porta principal', membro(14), 1],
+  [1, 'Som e Mídia', 'Mesa de som', membro(16), 0],
+  [2, 'Louvor', 'Voz', membro(13), 0],
+  [2, 'Recepção', 'Porta principal', membro(15), 0],
+  [3, 'Louvor', 'Violão', membro(12), 0],
+  [4, 'Louvor', 'Voz', membro(10), 1],
+]
+await inserir(
+  'escalas_itens',
+  itens.map(([culto, ministerio, funcao, pessoa, confirmado], i) => ({
+    id: id('5', i + 1), church_id: CHURCH_ID, culto_id: id('4', culto),
+    ministerio, funcao, membro_id: pessoa, confirmado, ...carimbo,
+  })),
+)
+const vinculos = (tabela, pares) =>
+  inserir(
+    tabela,
+    pares.map(([ministerio, pessoa]) => ({ church_id: CHURCH_ID, ministerio, membro_id: pessoa, created_at: AT })),
+  )
+await vinculos('ministerio_lideres', [['Louvor', liderMinisterio], ['Recepção', usuarios[0].id]])
+await vinculos('ministerio_membros', [
+  ...[10, 12, 13].map((n) => ['Louvor', membro(n)]),
+  ...[14, 15].map((n) => ['Recepção', membro(n)]),
+  ['Som e Mídia', membro(16)],
+])
+
+export const celulas = [
+  { n: 1, nome: 'Grupo Vida', lider, anfitriao: 'Casa Exemplo do Centro', dia: 3, horario: '20:00', alunos: faixa(10, 17) },
+  { n: 2, nome: 'Grupo Esperança', lider: membro(24), anfitriao: 'Salão Exemplo', dia: 4, horario: '19:30', alunos: faixa(18, 23) },
+].map((c) => ({ ...c, id: id('6', c.n) }))
+await inserir(
+  'celulas',
+  celulas.map((c) => ({
+    id: c.id, church_id: CHURCH_ID, nome: c.nome, lider_id: c.lider,
+    anfitriao_nome: c.anfitriao, dia_semana: c.dia, horario: c.horario, ...carimbo,
+  })),
+)
+await inserir(
+  'celula_membros',
+  celulas.flatMap((c) =>
+    c.alunos.map((n) => ({ celula_id: c.id, membro_id: membro(n), church_id: CHURCH_ID, created_at: AT })),
+  ),
+)
+// Duas quartas-feiras anteriores do Grupo Vida.
+const quarta = somarDias(hoje, -(((diaDaSemana - 3 + 7) % 7) || 7))
+await inserir(
+  'celula_reunioes',
+  [
+    { n: 1, data: somarDias(quarta, -7), presentes: 7, visitantes: 0, oferta: 4500, pedidos: null },
+    { n: 2, data: somarDias(quarta, -14), presentes: 6, visitantes: 2, oferta: 3850, pedidos: 'Pelas famílias do grupo.' },
+  ].map((r) => ({
+    id: id('7', r.n), church_id: CHURCH_ID, celula_id: id('6', 1), data_reuniao: r.data,
+    presentes_qtd: r.presentes, visitantes_qtd: r.visitantes, oferta_centavos: r.oferta,
+    pedidos_oracao: r.pedidos, registrado_por: lider, created_at: AT,
+  })),
+)
 console.log(
-  `seed-demo: ${usuarios.length} usuarios, ${membros.length} membros e ${classes.length} classes ficticios garantidos`,
+  `seed-demo: ${usuarios.length} usuarios, ${membros.length} membros, ${classes.length} classes, ` +
+    `${cultos.length} cultos e ${celulas.length} celulas ficticios garantidos`,
 )

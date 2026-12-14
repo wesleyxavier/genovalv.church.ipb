@@ -358,3 +358,15 @@ docker compose --profile tools run --rm -w /workspace/e2e tools sh -c "npm ci &&
 - **D77 Sincronização:** `AppModule.sincronizar` permite que o módulo rode antes do flush quando o app abre ou volta a ficar on-line. A EBD usa o hook para baixar o pacote offline (chamadas dos últimos 35 dias) de quem tem `EbdRegistrarChamada`.
 - **D78 Oferta:** valor maior que zero cria ou atualiza a oferta `PENDENTE`; zero apaga a pendente. Oferta `CONFIRMADA` não muda, e o envio devolve `WARN_OFERTA_JA_CONFIRMADA` somente se o valor enviado for diferente.
 - **D79 Folha A4:** folha em branco para preenchimento à mão, impressa pelo navegador (D32), com alunos, cinco linhas de visitantes, totais e assinatura.
+
+## Implementação da Fase 4 (escalas e células)
+
+### Decisões novas
+- **D80 Conflito atômico:** a regra de sobreposição é condição da própria escrita (escalar, substituir e mudar o horário do culto). Duas gravações concorrentes não criam conflito. A recusa é 409 `ERR_CONFLITO_ESCALA` com `pessoa`, `culto`, `ministerio` e horários. Horários adjacentes não conflitam.
+- **D81 Sem traits de repositório:** escalas e células têm uma única implementação; os use cases usam `SqlEscalaRepository` e `SqlCelulaRepository` direto. Os testes usam o `FakeDb` no `DbPort`.
+- **D82 Endpoints extras:** `GET /api/cultos/{id}/candidatos?ministerio=` (marca equipe e quem já está no horário), `GET /api/ministerios` (o líder vê somente os seus) e `PUT|DELETE /api/ministerios/{nome}/{lideres|membros}/{membro_id}`. `GET /api/cultos?periodo=proximos|anteriores` já traz os itens. O nome do ministério no caminho é percent-decoded.
+- **D83 Escopo do líder:** os candidatos do líder são a equipe do ministério e ele próprio. O servidor não restringe quem o líder escala, somente o ministério.
+- **D84 Offline:** somente a consulta de escalas funciona sem rede, em modo leitura. O pacote cifrado leva os cultos desde hoje-7 (máximo 60), sem contato nem CPF. Todos os perfis baixam o pacote ao abrir o app e ao consultar. Células são somente on-line.
+- **D85 Uso simples:** o culto novo abre direto na montagem da escala. A reunião sugere a data do último encontro. A data já registrada abre a correção, inclusive quando outra pessoa registrou antes (409). Oferta da reunião não gera lançamento (D21).
+- **D86 Acesso a células:** o líder vê somente as células que lidera (outras respondem 404). Cadastro e participantes são de Admin e Secretaria. Célula inativa não recebe reunião (`ERR_CELULA_INATIVA`). O líder cadastrado precisa ser membro ativo. A lista esconde os grupos inativos; quem gerencia os vê por "Mostrar grupos inativos".
+- **D87 Reuso:** `Contador`, `comReserva`, a busca de pessoas, a lista de membros e a formatação de valores foram movidos de EBD para `shared`.

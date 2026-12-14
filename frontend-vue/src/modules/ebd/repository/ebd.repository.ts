@@ -1,5 +1,7 @@
 import type { ApiClient, Page } from '@/shared/http/apiClient'
-import type { Perfil } from '@/shared/session/session'
+import { listarPessoas, type Pessoa } from '@/shared/http/pessoas'
+
+export type { Pessoa }
 
 export interface Classe {
   id: string
@@ -72,13 +74,6 @@ export interface ResumoChamada {
   oferta_centavos: number
 }
 
-/** Membro ativo, para escolher professor ou aluno. */
-export interface Pessoa {
-  id: string
-  nome_completo: string
-  perfil: Perfil
-}
-
 export interface EbdRepository {
   listarClasses(): Promise<Classe[]>
   obterClasse(id: string): Promise<ClasseDetalhe>
@@ -92,8 +87,6 @@ export interface EbdRepository {
   /** Todos os membros ativos (Admin e Secretaria). */
   pessoas(): Promise<Pessoa[]>
 }
-
-const TAMANHO = 100
 
 export function createEbdRepository(api: ApiClient): EbdRepository {
   const classe = (id: string) => `/ebd/classes/${encodeURIComponent(id)}`
@@ -109,13 +102,6 @@ export function createEbdRepository(api: ApiClient): EbdRepository {
       (await api.get<Page<ResumoChamada>>(`${classe(id)}/chamadas`, { page_size: 8 })).items,
     obterChamada: (id, data) => api.get(`${classe(id)}/chamadas/${encodeURIComponent(data)}`),
     pacote: () => api.get('/ebd/offline-pacote'),
-    async pessoas() {
-      const todas: Pessoa[] = []
-      for (let page = 1; ; page++) {
-        const resposta = await api.get<Page<Pessoa>>('/membros', { situacao: 'ativos', page, page_size: TAMANHO })
-        todas.push(...resposta.items)
-        if (!resposta.items.length || todas.length >= resposta.total) return todas
-      }
-    },
+    pessoas: () => listarPessoas(api),
   }
 }

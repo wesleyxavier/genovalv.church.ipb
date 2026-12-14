@@ -1,4 +1,4 @@
-use chrono::{DateTime, Duration, NaiveDate, SecondsFormat, Utc};
+use chrono::{DateTime, Duration, NaiveDate, NaiveTime, SecondsFormat, Utc};
 
 use super::AppError;
 
@@ -27,6 +27,11 @@ pub fn hoje_sao_paulo(now: DateTime<Utc>) -> String {
 
 pub fn data_iso_valida(value: &str) -> bool {
     value.len() == 10 && NaiveDate::parse_from_str(value, "%Y-%m-%d").is_ok()
+}
+
+/// Horário `HH:MM` de 00:00 a 23:59; a ordem lexicográfica é a ordem temporal.
+pub fn horario_valido(value: &str) -> bool {
+    value.len() == 5 && NaiveTime::parse_from_str(value, "%H:%M").is_ok()
 }
 
 /// Competência financeira `YYYY-MM`.

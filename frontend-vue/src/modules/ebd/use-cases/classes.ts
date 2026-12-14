@@ -1,3 +1,4 @@
+import { buscarPorNome } from '@/shared/helpers/pessoas'
 import type { Aluno, DadosClasse, Pessoa } from '../repository/ebd.repository'
 
 export interface FormularioClasse {
@@ -35,14 +36,7 @@ export function separarProfessores(pessoas: Pessoa[]): { professores: Pessoa[]; 
   }
 }
 
-const semAcento = (texto: string) => texto.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase()
-
 /** Quem ainda não está na turma e casa com a busca, ignorando acentos. */
 export function candidatos(pessoas: Pessoa[], alunos: Aluno[], busca: string, limite = 8): Pessoa[] {
-  const termo = semAcento(busca.trim())
-  if (termo.length < 2) return []
-  const matriculados = new Set(alunos.map((a) => a.membro_id))
-  return pessoas
-    .filter((p) => !matriculados.has(p.id) && semAcento(p.nome_completo).includes(termo))
-    .slice(0, limite)
+  return buscarPorNome(pessoas, new Set(alunos.map((a) => a.membro_id)), busca, limite)
 }

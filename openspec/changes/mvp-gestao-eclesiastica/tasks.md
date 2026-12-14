@@ -54,14 +54,14 @@
 - [x] 3.7 Commit local `feat(ebd): ...` (sem push)
 
 ## 4. Fase 4 - Escalas e Células (specs `escalas`, `celulas`)
-- [ ] 4.1 Domain `Culto`, `EscalaItem`, `ConflitoEscalaPolicy`, SQL com inserção condicional e vínculos de ministério
-- [ ] 4.2 Use cases e rotas de cultos, escalas, substituição, confirmação e `offline-pacote`
-- [ ] 4.3 Domain, SQL, use cases e rotas de células, participantes e reuniões
-- [ ] 4.4 Frontend escalas: lista, edição, substituição, vínculos, cache offline somente leitura, impressão
-- [ ] 4.5 Frontend células: lista, formulário, participantes, reuniões
-- [ ] 4.6 Testes unitários, integração (sobreposição, concorrência, escopo) e Vitest 100%
-- [ ] 4.7 E2E `escalas.spec.ts` e `celulas.spec.ts` com `axe` e screenshots `escalas-*`, `celulas-*`
-- [ ] 4.8 Commit local `feat(escalas,celulas): ...` (sem push)
+- [x] 4.1 Domain `Culto`, `EscalaItem`, `ConflitoEscalaPolicy`, SQL com inserção condicional e vínculos de ministério
+- [x] 4.2 Use cases e rotas de cultos, escalas, substituição, confirmação e `offline-pacote`
+- [x] 4.3 Domain, SQL, use cases e rotas de células, participantes e reuniões
+- [x] 4.4 Frontend escalas: lista, edição, substituição, vínculos, cache offline somente leitura, impressão
+- [x] 4.5 Frontend células: lista, formulário, participantes, reuniões
+- [x] 4.6 Testes unitários, integração (sobreposição, concorrência, escopo) e Vitest 100%
+- [x] 4.7 E2E `escalas.spec.ts` e `celulas.spec.ts` com `axe` e screenshots `escalas-*`, `celulas-*`
+- [x] 4.8 Commit local `feat(escalas,celulas): ...` (sem push)
 
 ## 5. Fase 5 - Financeiro, Missões e Anexos (spec `financeiro`)
 - [ ] 5.1 Domain `Fundo`, `LancamentoFinanceiro`, `FechamentoMensal`, `CompromissoMissionario`, `MesFechadoPolicy`, `CalculoMissoesService`

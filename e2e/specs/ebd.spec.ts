@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { ADMIN_ID, expect, test } from '../fixtures/test'
+import { ADMIN_ID, expect, lerArmazenamento, prontoParaOffline, test } from '../fixtures/test'
 
 /** Usuário fictício "Professor da EBD" do seed (Pessoa Exemplo 4). */
 const PROFESSOR_ID = '01930000-0000-7000-8000-000000000104'
@@ -55,44 +55,6 @@ async function noServidor(page: Page, classeId: string) {
     oferta: chamada.oferta_centavos.valor as number,
     status: chamada.oferta_status as string | null,
   }
-}
-
-/** Espera o Service Worker assumir a página e o pacote offline chegar ao IndexedDB. */
-async function prontoParaOffline(page: Page) {
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready
-    if (!navigator.serviceWorker.controller) {
-      await new Promise((resolve) => navigator.serviceWorker.addEventListener('controllerchange', resolve))
-    }
-  })
-  await expect
-    .poll(async () => (await lerArmazenamento(page)).cache.some((r) => r.id.startsWith('ebd.pacote:')))
-    .toBe(true)
-}
-
-/** Conteúdo bruto do IndexedDB, com os bytes cifrados lidos como texto. */
-function lerArmazenamento(page: Page) {
-  return page.evaluate(async () => {
-    const db = await new Promise<IDBDatabase>((resolve, reject) => {
-      const request = indexedDB.open('genova')
-      request.onsuccess = () => resolve(request.result)
-      request.onerror = () => reject(request.error)
-    })
-    const ler = (store: string) =>
-      new Promise<Record<string, unknown>[]>((resolve) => {
-        const request = db.transaction(store).objectStore(store).getAll()
-        request.onsuccess = () => resolve(request.result)
-      })
-    const cache = await ler('cache')
-    const outbox = await ler('outbox')
-    db.close()
-    const texto = (registro: unknown) =>
-      JSON.stringify(registro, (_, v) => (v instanceof ArrayBuffer ? new TextDecoder().decode(v) : v))
-    return {
-      cache: cache.map((r) => ({ id: String(r.id), texto: texto(r) })),
-      outbox: outbox.map((r) => ({ id: String(r.id), status: String(r.status), texto: texto(r) })),
-    }
-  })
 }
 
 test.describe('ebd: classes e matrículas', () => {
@@ -211,7 +173,7 @@ test.describe('ebd: chamada', () => {
   }) => {
     const turma = await criarTurma(page, 'Jovens Casais')
     await entrar('Professor da EBD')
-    await prontoParaOffline(page)
+    await prontoParaOffline(page, 'ebd.pacote:')
 
     await context.setOffline(true)
     const menu = await abrirMenu()
@@ -278,7 +240,7 @@ test.describe('ebd: chamada', () => {
   test('F5 sem rede bloqueia os dados e a reconexão envia a fila', async ({ page, context, entrar }) => {
     const turma = await criarTurma(page, 'Casais')
     await entrar('Professor da EBD')
-    await prontoParaOffline(page)
+    await prontoParaOffline(page, 'ebd.pacote:')
     await page.goto(`/ebd/${turma.id}/chamada`)
     await expect(aluno(page, 10)).toBeVisible()
 
@@ -300,7 +262,7 @@ test.describe('ebd: chamada', () => {
   test('envio recusado fica visível até ser descartado', async ({ page, context, entrar, axe, capturar }) => {
     const turma = await criarTurma(page, 'Discipulado')
     await entrar('Professor da EBD')
-    await prontoParaOffline(page)
+    await prontoParaOffline(page, 'ebd.pacote:')
     await page.goto(`/ebd/${turma.id}/chamada`)
     await expect(aluno(page, 14)).toBeVisible()
 
