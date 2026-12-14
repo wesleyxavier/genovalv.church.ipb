@@ -351,19 +351,29 @@ fn estorno_unico_e_nunca_de_estorno() {
             .header_value("idempotency-key", CHAVE);
         executar(&f, req)
     };
-    let origem = |tipo: &str| rows(vec![row(&[("tipo", tipo.into())])]);
+    let origem = |tipo: &str, competencia: &str| {
+        rows(vec![row(&[
+            ("tipo", tipo.into()),
+            ("competencia", competencia.into()),
+        ])])
+    };
 
     assert_eq!(estornar(vec![affected(1)]).status, 201);
     assert_eq!(estornar(vec![affected(0)]).status, 404);
-    let res = estornar(vec![affected(0), origem("ESTORNO")]);
+    let res = estornar(vec![affected(0), origem("ESTORNO", "2026-12")]);
     assert_eq!(
         (res.status, codigo(&res).as_str()),
         (422, "ERR_ESTORNO_DE_ESTORNO")
     );
-    let res = estornar(vec![affected(0), origem("ENTRADA")]);
+    let res = estornar(vec![affected(0), origem("ENTRADA", "2026-12")]);
     assert_eq!(
         (res.status, codigo(&res).as_str()),
         (409, "ERR_LANCAMENTO_JA_ESTORNADO")
+    );
+    let res = estornar(vec![affected(0), origem("ENTRADA", "2027-01")]);
+    assert_eq!(
+        (res.status, codigo(&res).as_str()),
+        (422, "ERR_COMPETENCIA_INVALIDA")
     );
 }
 

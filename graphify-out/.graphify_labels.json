@@ -148,5 +148,7 @@
   "146": "coluna",
   "147": "mod.rs",
   "148": "createApiClient",
-  "149": "App.vue"
+  "149": "App.vue",
+  "150": "6. Regras de Negócio e Domínio",
+  "151": "8. Modelagem Estrita de Banco de Dados (Turso / libSQL)"
 }

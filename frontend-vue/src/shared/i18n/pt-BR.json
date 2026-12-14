@@ -53,6 +53,7 @@
     "ERR_RESTRICAO": "Os dados não atendem a uma regra do cadastro.",
     "ERR_REFERENCIA_INVALIDA": "Um registro relacionado não existe.",
     "ERR_ARQUIVO_INVALIDO": "Arquivo inválido.",
+    "ERR_ARQUIVO_JA_ENVIADO": "Este arquivo já foi enviado.",
     "ERR_IDEMPOTENCY_KEY_INVALIDA": "A operação não pôde ser identificada. Recarregue a página.",
     "ERR_IDEMPOTENCY_KEY_REUSADA": "Esta operação já foi enviada com outros dados.",
     "ERR_IDEMPOTENCY_EM_ANDAMENTO": "A operação ainda está em processamento.",

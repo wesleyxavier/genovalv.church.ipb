@@ -50,6 +50,10 @@ fn upload(i: PublicInput<'_>) -> HandlerFuture<'_> {
         if i.req.body.len() as u64 > max_bytes {
             return Err(AppError::payload_grande());
         }
+        // Escrita única: a URL ainda válida não troca um comprovante já anexado.
+        if adapter.store.head(key).await?.is_some() {
+            return Err(AppError::conflito("ERR_ARQUIVO_JA_ENVIADO"));
+        }
         adapter
             .store
             .put(key, content_type, i.req.body.clone())

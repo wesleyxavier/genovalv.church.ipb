@@ -115,6 +115,8 @@ pub enum Estorno {
     Inexistente,
     DeEstorno,
     JaEstornado,
+    /// Competência do estorno anterior à do original.
+    CompetenciaAnterior,
 }
 
 /// Resultado da confirmação de uma oferta.
@@ -204,7 +206,7 @@ impl SqlFinanceiroRepository<'_> {
         let inserir = Stmt::new(format!(
             "{INSERIR} SELECT ?, o.church_id, o.fundo_id, ?, 'ESTORNO', o.categoria, o.valor_centavos, \
              ?, o.membro_id, o.id, NULL, NULL, ?, ? FROM lancamentos_financeiros o \
-             WHERE o.id = ? AND o.church_id = ? AND o.tipo <> 'ESTORNO' AND NOT EXISTS \
+             WHERE o.id = ? AND o.church_id = ? AND o.tipo <> 'ESTORNO' AND o.competencia <= ? AND NOT EXISTS \
              (SELECT 1 FROM lancamentos_financeiros e WHERE e.lancamento_estornado_id = o.id)"
         ))
         .bind(id)
@@ -213,11 +215,13 @@ impl SqlFinanceiroRepository<'_> {
         .bind(autor)
         .bind(agora)
         .bind(original)
+        .bind(church_id)
+        .bind(dados.competencia.as_str());
+        let origem = Stmt::new(
+            "SELECT tipo, competencia FROM lancamentos_financeiros WHERE id = ? AND church_id = ?",
+        )
+        .bind(original)
         .bind(church_id);
-        let origem =
-            Stmt::new("SELECT tipo FROM lancamentos_financeiros WHERE id = ? AND church_id = ?")
-                .bind(original)
-                .bind(church_id);
         let results = self.db.transaction(vec![inserir, origem]).await?;
         if inseriu(&results) {
             return Ok(Estorno::Gravado);
@@ -225,6 +229,9 @@ impl SqlFinanceiroRepository<'_> {
         Ok(match linhas(&results, 1).first() {
             None => Estorno::Inexistente,
             Some(row) if row.text("tipo")? == "ESTORNO" => Estorno::DeEstorno,
+            Some(row) if row.text("competencia")?.as_str() > dados.competencia.as_str() => {
+                Estorno::CompetenciaAnterior
+            }
             Some(_) => Estorno::JaEstornado,
         })
     }

@@ -55,6 +55,22 @@ fn upload_e_download_por_url_assinada() {
 }
 
 #[test]
+fn url_de_envio_ainda_valida_nao_sobrescreve_o_arquivo() {
+    let f = fakes();
+    assert_eq!(
+        upload(&f, "c/a.pdf", b"original", "application/pdf").status,
+        204
+    );
+    let res = upload(&f, "c/a.pdf", b"trocado", "application/pdf");
+    assert_eq!(res.status, 409);
+    assert_eq!(res.body_json()["code"], "ERR_ARQUIVO_JA_ENVIADO");
+    let guardado = block_on(f.storage.get("c/a.pdf"))
+        .expect("get")
+        .expect("objeto");
+    assert_eq!(guardado.bytes, b"original");
+}
+
+#[test]
 fn url_expirada_adulterada_ou_de_outro_metodo() {
     let f = fakes();
     let url = block_on(f.state.storage.presign_get("a/b.pdf", 300))

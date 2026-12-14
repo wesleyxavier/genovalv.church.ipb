@@ -1,12 +1,12 @@
 {
   "AGENTS.md": {
-    "mtime": 1797234739.7124524,
-    "ast_hash": "5ae5a61d23bbaf07698da5929c95ecad",
+    "mtime": 1797249263.4389415,
+    "ast_hash": "ee4d177dd3ce5d354acf62ba0e2ac0ea",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797234739.7134507,
-    "ast_hash": "cfcac92ae9f610bd3e66826af7573797",
+    "mtime": 1797249262.8661926,
+    "ast_hash": "0bd5c9b89e5de17fa07ea9ae4edf9792",
     "semantic_hash": ""
   },
   "docs/1.0.0/prd/genova-church-proposta-original.md": {
@@ -65,8 +65,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/mvp-gestao-eclesiastica/design.md": {
-    "mtime": 1797248652.5058365,
-    "ast_hash": "0608e673ac1431782f88bff0116cf2d8",
+    "mtime": 1797250558.9692628,
+    "ast_hash": "517a63a9f8c665619ee5de241085925e",
     "semantic_hash": ""
   },
   "openspec/changes/mvp-gestao-eclesiastica/proposal.md": {
@@ -115,8 +115,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/mvp-gestao-eclesiastica/tasks.md": {
-    "mtime": 1797248652.5276449,
-    "ast_hash": "23af7b5f96d7aa12749f2a0d961d3d4c",
+    "mtime": 1797250558.9682634,
+    "ast_hash": "1132d06352b0524cccb38476a2945016",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/application/auth/convites.rs": {
@@ -155,8 +155,8 @@
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/application/financeiro/mod.rs": {
-    "mtime": 1797246237.9609537,
-    "ast_hash": "b8382832aa4e30339a56726c339b17f0",
+    "mtime": 1797249059.5773177,
+    "ast_hash": "f234b4089e84754fa9c522a85749ff44",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/application/ids.rs": {
@@ -320,8 +320,8 @@
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/infrastructure/sql/financeiro.rs": {
-    "mtime": 1797247681.6504843,
-    "ast_hash": "e29e6a56ffb9ec2efaa80f5b312fc763",
+    "mtime": 1797249536.0080252,
+    "ast_hash": "c3cf1f12a9dfa6d42875f9406d386c2f",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/infrastructure/sql/idempotency.rs": {
@@ -455,8 +455,8 @@
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/presentation/local_storage.rs": {
-    "mtime": 1797236048.8287127,
-    "ast_hash": "de995c5f41cd89782925afd89576a51c",
+    "mtime": 1797249059.554232,
+    "ast_hash": "275d8b98f662f7a27adf75a96188623d",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/presentation/membros/dto.rs": {
@@ -520,8 +520,8 @@
     "semantic_hash": ""
   },
   "backend-rust/crates/core/tests/suite/storage.rs": {
-    "mtime": 1797236048.939617,
-    "ast_hash": "a49099b4bcb95a9fbc4e77d52ccf1190",
+    "mtime": 1797249536.1255777,
+    "ast_hash": "98c6fc64db7a2cabc612e33c65eace67",
     "semantic_hash": ""
   },
   "backend-rust/crates/worker/src/lib.rs": {
@@ -605,8 +605,8 @@
     "semantic_hash": ""
   },
   "scripts/seed-demo.mjs": {
-    "mtime": 1797246777.1103544,
-    "ast_hash": "7ee4500f0237a9dc577da6651048996a",
+    "mtime": 1797249937.506645,
+    "ast_hash": "275a1824569f455c2f18da01489bc7bc",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -620,8 +620,8 @@
     "semantic_hash": ""
   },
   "e2e/fixtures/test.ts": {
-    "mtime": 1797240677.424425,
-    "ast_hash": "2ca1ae8ce2af0bd75fc884241ea72aea",
+    "mtime": 1797249122.345875,
+    "ast_hash": "dd0bc0b60c9efad7063b676be3670a20",
     "semantic_hash": ""
   },
   "e2e/package.json": {
@@ -630,13 +630,13 @@
     "semantic_hash": ""
   },
   "e2e/playwright.config.ts": {
-    "mtime": 1797237332.2087092,
-    "ast_hash": "cf5c178ded5a4eb565435cbfb9af6d44",
+    "mtime": 1797249122.345875,
+    "ast_hash": "79a3602e8a9bdc29668dd1eddecc0c8f",
     "semantic_hash": ""
   },
   "e2e/specs/fundacao.spec.ts": {
-    "mtime": 1797246829.132084,
-    "ast_hash": "2eba969a9cb5778bf048d38c7e2d1340",
+    "mtime": 1797249122.345875,
+    "ast_hash": "6d65d16c51c2fe3185bae4650aa3f026",
     "semantic_hash": ""
   },
   "frontend-vue/eslint.config.js": {
@@ -645,8 +645,8 @@
     "semantic_hash": ""
   },
   "frontend-vue/package.json": {
-    "mtime": 1797248002.223794,
-    "ast_hash": "209698096847f7b18210946259cccfc5",
+    "mtime": 1797249202.4784658,
+    "ast_hash": "dccef816a5219c8f6817b73ce1607a76",
     "semantic_hash": ""
   },
   "frontend-vue/src/app/App.vue": {
@@ -655,7 +655,7 @@
     "semantic_hash": ""
   },
   "frontend-vue/src/app/AppShell.vue": {
-    "mtime": 1797238728.6915052,
+    "mtime": 1797250244.2666156,
     "ast_hash": "d0322f42e25b4053af02542317245f88",
     "semantic_hash": ""
   },
@@ -1080,8 +1080,8 @@
     "semantic_hash": ""
   },
   "frontend-vue/src/shared/i18n/pt-BR.json": {
-    "mtime": 1797248459.9452808,
-    "ast_hash": "69f27283fe2912ad26db178272c9b768",
+    "mtime": 1797249059.59333,
+    "ast_hash": "98b1d5668b2010702c52cf685ad53f8e",
     "semantic_hash": ""
   },
   "frontend-vue/src/shared/session/devUser.ts": {
@@ -1125,87 +1125,77 @@
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-acesso-desktop.png": {
-    "mtime": 1797248708.112688,
+    "mtime": 1797250364.6619384,
     "ast_hash": "1e936567fbaa8d1c59d4ac7bface0753",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-acesso-mobile.png": {
-    "mtime": 1797248780.9651616,
+    "mtime": 1797250476.5473604,
     "ast_hash": "3ff730cb6a9ec0d4bdc580472270a232",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-acesso-negado-desktop.png": {
-    "mtime": 1797248718.2573667,
+    "mtime": 1797250384.029481,
     "ast_hash": "5a07c564bcbf2fcf535b2c5516a33fe1",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-acesso-negado-mobile.png": {
-    "mtime": 1797248790.9275439,
+    "mtime": 1797250496.6749718,
     "ast_hash": "0479b4b187cb604f2ac28f8e9ed4fc19",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-alto-contraste-desktop.png": {
-    "mtime": 1797248825.125364,
-    "ast_hash": "c60aa1da758444c95ae3d711a1002e6c",
+    "mtime": 1797250387.8808515,
+    "ast_hash": "e6c84490a8f9b8fe0c22ae453585c721",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-alto-contraste-mobile.png": {
-    "mtime": 1797248825.1263645,
-    "ast_hash": "97c61571a16e71416f7ee9c6e488465c",
+    "mtime": 1797250501.5651467,
+    "ast_hash": "8c81d18d52555080cda12db42d9f18d3",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-inicio-desktop.png": {
-    "mtime": 1797248825.127925,
-    "ast_hash": "ceff9788083f5505fb1a35cfd37ba891",
+    "mtime": 1797250370.6556349,
+    "ast_hash": "75fc408ca05eba38ed776f2a7aca498d",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-inicio-membro-desktop.png": {
-    "mtime": 1797248825.127925,
-    "ast_hash": "d1ac6d61dcbb50a16c4dd8dc5fc7bf41",
+    "mtime": 1797250381.0226984,
+    "ast_hash": "97e2decf82509bb1679ded4a88a1b882",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-inicio-membro-mobile.png": {
-    "mtime": 1797248825.1289294,
-    "ast_hash": "eb3ee55954b1a4bdc327b0ef41775bae",
+    "mtime": 1797250493.5305395,
+    "ast_hash": "acac59e886f632d2176590d7813524e6",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-inicio-mobile.png": {
-    "mtime": 1797248825.1299293,
-    "ast_hash": "688ccf6653eeaf8645c21e43cf3a3a32",
+    "mtime": 1797250482.6872828,
+    "ast_hash": "07a3870595caa7117dadada51ecf32ea",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-logout-bloqueado-desktop.png": {
-    "mtime": 1797248825.1309302,
-    "ast_hash": "cc33741bfbf5ea53265954b085ca4fea",
+    "mtime": 1797250369.1433103,
+    "ast_hash": "ea706bf93a706a9c342b6bff0823c6e4",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-logout-bloqueado-mobile.png": {
-    "mtime": 1797248825.1319296,
-    "ast_hash": "f290f13ec292d363a82fa2d913fa9d97",
+    "mtime": 1797250481.1690352,
+    "ast_hash": "414ca273274e966112d45bc3965f560e",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-menu-mobile.png": {
-    "mtime": 1797248825.1329293,
-    "ast_hash": "b15fc19385ecd33fc78e9d5052dd58d8",
-    "semantic_hash": ""
-  },
-  "docs/11.0.0/evidencias/01-fundacao-modulo-em-breve-desktop.png": {
-    "mtime": 1797248825.1339293,
-    "ast_hash": "65b2c3e5f1622f1d60f99922248dd959",
-    "semantic_hash": ""
-  },
-  "docs/11.0.0/evidencias/01-fundacao-modulo-em-breve-mobile.png": {
-    "mtime": 1797248825.1349308,
-    "ast_hash": "2bbd66161b21926650c0a74d54face1c",
+    "mtime": 1797250499.9466798,
+    "ast_hash": "2c5efb61c19ed63165299b6489166e54",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-offline-bloqueado-desktop.png": {
-    "mtime": 1797248721.5435216,
+    "mtime": 1797250390.6562586,
     "ast_hash": "e47d989fc3da8a7be5465ca6e3d1daea",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/01-fundacao-offline-bloqueado-mobile.png": {
-    "mtime": 1797248794.7581277,
+    "mtime": 1797250504.3749747,
     "ast_hash": "cfc23b5829da4ca44833d62077f9a5b1",
     "semantic_hash": ""
   },
@@ -1235,8 +1225,8 @@
     "semantic_hash": ""
   },
   "e2e/specs/membros.spec.ts": {
-    "mtime": 1797238180.0111282,
-    "ast_hash": "bd257772dc047c413f2d77de983b05da",
+    "mtime": 1797249122.2938015,
+    "ast_hash": "7201024a1cc4c038c99fabf4d6675f72",
     "semantic_hash": ""
   },
   "frontend-vue/src/modules/membros/components/ErroMensagem.vue": {
@@ -1315,83 +1305,83 @@
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-anonimizacao-desktop.png": {
-    "mtime": 1797248825.1359298,
-    "ast_hash": "485982a06390660466948825b5ea7ccc",
+    "mtime": 1797250411.988971,
+    "ast_hash": "2c246152801848075483a04f74f41acd",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-anonimizacao-mobile.png": {
-    "mtime": 1797248825.1359298,
-    "ast_hash": "13b7714fd677c6e416bdab4073904521",
+    "mtime": 1797250525.3629174,
+    "ast_hash": "b56773538e9d635778d51e5953b88205",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-exportacao-desktop.png": {
-    "mtime": 1797248825.1369321,
-    "ast_hash": "f3564fcc17a4c2b0fb6ad0dd507c6b15",
+    "mtime": 1797250411.4078162,
+    "ast_hash": "69f8819ca75ce3679986a500d8576ba5",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-exportacao-mobile.png": {
-    "mtime": 1797248825.1379323,
-    "ast_hash": "93854a958d985f0f19607192c7e021f6",
+    "mtime": 1797250524.8343048,
+    "ast_hash": "d6db977139d862623e74ff7aa1605afa",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-ficha-basica-desktop.png": {
-    "mtime": 1797248737.9387724,
+    "mtime": 1797250415.9597023,
     "ast_hash": "c3ba8680e5e2d4d9634e5a0d8bded0f5",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-ficha-basica-mobile.png": {
-    "mtime": 1797248810.9773314,
+    "mtime": 1797250529.144647,
     "ast_hash": "2d6bae156fcb5b0190610bd04861b321",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-ficha-desktop.png": {
-    "mtime": 1797248732.638561,
+    "mtime": 1797250408.1564333,
     "ast_hash": "09cc0e79ec95a1eaa8e63d51fd22e1da",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-ficha-mobile.png": {
-    "mtime": 1797248805.5969415,
+    "mtime": 1797250521.7271204,
     "ast_hash": "9dd0ad0e83adce5e111cfe45b45214b0",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-formulario-desktop.png": {
-    "mtime": 1797248825.138932,
-    "ast_hash": "06a6a26f58d34f0265e98ac4f2b249ae",
+    "mtime": 1797250405.9038224,
+    "ast_hash": "d2e89618c194cf3338f23ad3ce2d6ab0",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-formulario-mobile.png": {
-    "mtime": 1797248825.1399298,
-    "ast_hash": "53a5a75c749ce715696235b41479de41",
+    "mtime": 1797250519.6972637,
+    "ast_hash": "821021aa2db8a53dd0abc647a9a6749b",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-lista-desktop.png": {
-    "mtime": 1797248729.6287017,
+    "mtime": 1797250403.2513864,
     "ast_hash": "713cce95e0fa0fc6c093e688b2ffbce8",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-lista-mobile.png": {
-    "mtime": 1797248802.6709096,
+    "mtime": 1797250517.4532871,
     "ast_hash": "c6b18d796fdf117529c60169b37fd07a",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-perfil-desktop.png": {
-    "mtime": 1797248736.8223498,
+    "mtime": 1797250414.0141275,
     "ast_hash": "e0154f53a3dbcce95a965f53ddb7fefd",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-perfil-mobile.png": {
-    "mtime": 1797248809.9622471,
+    "mtime": 1797250527.3270388,
     "ast_hash": "69925fa644711e35fe63d75d674d47ef",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-privacidade-desktop.png": {
-    "mtime": 1797248825.140929,
-    "ast_hash": "265c49dbaa04db9eac72e9f8cac62a5c",
+    "mtime": 1797250410.827749,
+    "ast_hash": "fc028a14605ef7672e3954df36791ec4",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/02-membros-privacidade-mobile.png": {
-    "mtime": 1797248825.1419291,
-    "ast_hash": "abfdb3fd0a8949fcde80464359fc48c2",
+    "mtime": 1797250524.300742,
+    "ast_hash": "26a67be35fbe7c5362bb0011a464e682",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/tests/suite/ebd.rs": {
@@ -1405,8 +1395,8 @@
     "semantic_hash": ""
   },
   "e2e/specs/ebd.spec.ts": {
-    "mtime": 1797240469.9151998,
-    "ast_hash": "fc4a053fb385de9b0e6c619adecbddf9",
+    "mtime": 1797249122.2862296,
+    "ast_hash": "dddfd5e883c7d9e8a5d71bfd525a4ddb",
     "semantic_hash": ""
   },
   "frontend-vue/src/modules/ebd/components/PainelPendencias.vue": {
@@ -1420,8 +1410,8 @@
     "semantic_hash": ""
   },
   "frontend-vue/src/modules/ebd/ebd.spec.ts": {
-    "mtime": 1797239006.267417,
-    "ast_hash": "f554e605521fc8b35ac142aaedbed0cc",
+    "mtime": 1797249202.4774656,
+    "ast_hash": "7a66f57f6b53e362c40042994f64a8be",
     "semantic_hash": ""
   },
   "frontend-vue/src/modules/ebd/repository/ebd.repository.ts": {
@@ -1500,93 +1490,93 @@
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-chamada-desktop.png": {
-    "mtime": 1797248825.1419291,
-    "ast_hash": "f3aa99699cb148a3f12907b56b0c8919",
+    "mtime": 1797250323.435012,
+    "ast_hash": "11fc9abad20fb10b8af7c538dbdc6bd5",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-chamada-mobile.png": {
-    "mtime": 1797248825.1429288,
-    "ast_hash": "a6d1479fb8a30610766feb651e8cec7d",
+    "mtime": 1797250436.318251,
+    "ast_hash": "e5ecf9d2b6ca768177de2ae5da8b309e",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-classes-desktop.png": {
-    "mtime": 1797248825.14393,
-    "ast_hash": "d7b57f558323f1db4bbcab1296e246d2",
+    "mtime": 1797250316.4256814,
+    "ast_hash": "0a92a5bea8e961329485a8e408f1bf28",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-classes-mobile.png": {
-    "mtime": 1797248825.14493,
-    "ast_hash": "fca2fd06bd583bf648d8c4fca1537f17",
+    "mtime": 1797250429.5859032,
+    "ast_hash": "a553f1b119c33f4dfe8d3ccd539267df",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-envio-recusado-desktop.png": {
-    "mtime": 1797248825.1459293,
-    "ast_hash": "2ceb32b314fc3bf386f1e1f734c6208d",
+    "mtime": 1797250330.6689868,
+    "ast_hash": "2c4afae3a3e2ec51a10a4a0c220b1d05",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-envio-recusado-mobile.png": {
-    "mtime": 1797248825.1469321,
-    "ast_hash": "9ec57f2e52f1ab17d3f19498eda5f7e6",
+    "mtime": 1797250443.555643,
+    "ast_hash": "69aa374c3d5e8f0a382f8f722c9d6d5b",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-folha-a4-desktop.png": {
-    "mtime": 1797248685.7984853,
+    "mtime": 1797250332.4889827,
     "ast_hash": "ba580fab1e84349420221a33027eb559",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-folha-a4-mobile.png": {
-    "mtime": 1797248758.7505178,
+    "mtime": 1797250445.2827525,
     "ast_hash": "ba580fab1e84349420221a33027eb559",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-folha-desktop.png": {
-    "mtime": 1797248685.6879213,
+    "mtime": 1797250332.4047055,
     "ast_hash": "3a68b0a114f48233770e93a9d040c2d9",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-folha-mobile.png": {
-    "mtime": 1797248758.6808774,
+    "mtime": 1797250445.2143853,
     "ast_hash": "14a7c7f3beddb92ac43b7415e166ea1d",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-formulario-desktop.png": {
-    "mtime": 1797248825.1479383,
-    "ast_hash": "beaf441fa403d6c427588a1637880387",
+    "mtime": 1797250318.709317,
+    "ast_hash": "c014e4c8c712620946f817aa0e366315",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-formulario-mobile.png": {
-    "mtime": 1797248825.1479383,
-    "ast_hash": "4699bee28abd00751cf7506e4a71d55c",
+    "mtime": 1797250431.8291266,
+    "ast_hash": "be4f03caf6dced270387ff279fdf704f",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-offline-pendente-desktop.png": {
-    "mtime": 1797248825.1489365,
-    "ast_hash": "eb83609cedee2ab3ca9f8e7088fac5ed",
+    "mtime": 1797250326.1087093,
+    "ast_hash": "97c6370419368172fe2a3c7a0b15c0d2",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-offline-pendente-mobile.png": {
-    "mtime": 1797248825.149937,
-    "ast_hash": "7be65f3dabdd5ab2459d94e547c8f3b3",
+    "mtime": 1797250438.9221158,
+    "ast_hash": "12e5bdde9db62606ebad5610307ff3f4",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-offline-sincronizado-desktop.png": {
-    "mtime": 1797248825.1509356,
-    "ast_hash": "c7696d1a14e18c7f97d4e5021e2db9a8",
+    "mtime": 1797250326.845588,
+    "ast_hash": "7815c694dd36882ada6f7519641045c8",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-offline-sincronizado-mobile.png": {
-    "mtime": 1797248825.151936,
-    "ast_hash": "923904b9a896773530649de49a8060ab",
+    "mtime": 1797250439.668883,
+    "ast_hash": "49cc003e25ba4978f50d75f16ce383a4",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-turma-desktop.png": {
-    "mtime": 1797248825.1529357,
-    "ast_hash": "b0dd63c80673ffdba4c70340652f72c9",
+    "mtime": 1797250316.9328291,
+    "ast_hash": "c6c99b63f6d36c2c954257d9f444b243",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/03-ebd-turma-mobile.png": {
-    "mtime": 1797248825.1539357,
-    "ast_hash": "c26833354d1fbe4cdda8d8d7a78624a9",
+    "mtime": 1797250430.068288,
+    "ast_hash": "9bdd706a47fde3e503bf6d94231df4bb",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/tests/suite/celulas.rs": {
@@ -1610,18 +1600,18 @@
     "semantic_hash": ""
   },
   "e2e/specs/celulas.spec.ts": {
-    "mtime": 1797245814.7919624,
-    "ast_hash": "3002ec703ac5c648e58281a8eb8b6e4d",
+    "mtime": 1797249122.2857094,
+    "ast_hash": "f538977e330f4d22ec5a76c20c5d9af8",
     "semantic_hash": ""
   },
   "e2e/specs/escalas.spec.ts": {
-    "mtime": 1797245814.8275185,
-    "ast_hash": "7e3cc17cf52a4cb294fbd8d09316406b",
+    "mtime": 1797249122.306806,
+    "ast_hash": "171c6a8e2eda16d5b6036f1f0c752dab",
     "semantic_hash": ""
   },
   "frontend-vue/src/modules/celulas/celulas.spec.ts": {
-    "mtime": 1797245671.415049,
-    "ast_hash": "87d8a489e0a0584b5d324cce6cf2cb50",
+    "mtime": 1797249202.4784658,
+    "ast_hash": "2c16229b5a06ddef4108231f137b2a93",
     "semantic_hash": ""
   },
   "frontend-vue/src/modules/celulas/deps.ts": {
@@ -1775,128 +1765,128 @@
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-conflito-desktop.png": {
-    "mtime": 1797248825.1549387,
-    "ast_hash": "c620a9ec3703405b76400e8a1488ad10",
+    "mtime": 1797250336.9131021,
+    "ast_hash": "af6d0a2674532c4c157093404067a551",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-conflito-mobile.png": {
-    "mtime": 1797248825.1549387,
-    "ast_hash": "606266109f1861442e626b5cc058844a",
+    "mtime": 1797250449.5460665,
+    "ast_hash": "94e8a4238d4b0305be25cdc90b334dac",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-culto-form-desktop.png": {
-    "mtime": 1797248825.155937,
-    "ast_hash": "c9e099bda347244216c8558889fc0ae6",
+    "mtime": 1797250336.3583682,
+    "ast_hash": "1a4575348bfee4f4766ae0f3837ac0fd",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-culto-form-mobile.png": {
-    "mtime": 1797248825.1569355,
-    "ast_hash": "879a66026aab8e076fc821078b3156e4",
+    "mtime": 1797250448.994288,
+    "ast_hash": "ac7760fa5c5f4d67e2ddc912ad11572a",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-impressao-desktop.png": {
-    "mtime": 1797248687.2928736,
+    "mtime": 1797250334.4968696,
     "ast_hash": "8eec076971e6040726262d0692f3f151",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-impressao-mobile.png": {
-    "mtime": 1797248760.082468,
+    "mtime": 1797250447.2642841,
     "ast_hash": "e0af786cfff9ce89813091104bd48de6",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-lista-desktop.png": {
-    "mtime": 1797248686.8307962,
+    "mtime": 1797250334.04324,
     "ast_hash": "11c82b8c9c92505155dc5b16f706700c",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-lista-mobile.png": {
-    "mtime": 1797248759.6220374,
+    "mtime": 1797250446.8046036,
     "ast_hash": "9afd2dfd68cec1e62122dd420983dad6",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-ministerios-desktop.png": {
-    "mtime": 1797248693.5059607,
+    "mtime": 1797250342.407499,
     "ast_hash": "6ee2f47e291d96c768b527cca310abf2",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-ministerios-mobile.png": {
-    "mtime": 1797248766.5196383,
+    "mtime": 1797250454.8507323,
     "ast_hash": "321ae067e69df3c40f5153d0720e915f",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-montar-desktop.png": {
-    "mtime": 1797248825.1569355,
-    "ast_hash": "9806a407637549ad2db9a612ff68e9d0",
+    "mtime": 1797250338.1914299,
+    "ast_hash": "36ce8465a9483d38809e0a73235a7305",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-montar-mobile.png": {
-    "mtime": 1797248825.1579387,
-    "ast_hash": "7be8f5c4bc421c6c32e68b94fd7697d5",
+    "mtime": 1797250450.81227,
+    "ast_hash": "64254cb542e78280c2c8df3c0c98bda5",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-offline-desktop.png": {
-    "mtime": 1797248825.1589384,
-    "ast_hash": "9206b629d2add3d4631277925343c598",
+    "mtime": 1797250344.2949092,
+    "ast_hash": "c6c160fec5a6fe5bf65fc858321680c7",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-offline-mobile.png": {
-    "mtime": 1797248825.1599383,
-    "ast_hash": "d2b88387f4ad6dc1d93acbfda6797c66",
+    "mtime": 1797250456.7171886,
+    "ast_hash": "a91903028c56f1c5ab3006fd6fc3dc81",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-substituir-desktop.png": {
-    "mtime": 1797248825.1609385,
-    "ast_hash": "5fcc3c7b2fda42dad774c571d47015fd",
+    "mtime": 1797250337.7121098,
+    "ast_hash": "8ff88e1dfdf6f0b8f0f90e13fb4e2cf5",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/04-escalas-substituir-mobile.png": {
-    "mtime": 1797248825.1609385,
-    "ast_hash": "ad4a5d21a979b52d85419d81d6210088",
+    "mtime": 1797250450.3470945,
+    "ast_hash": "61390c93c84d40421a15a3fe4cffddc1",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-detalhe-desktop.png": {
-    "mtime": 1797248667.1691587,
+    "mtime": 1797250307.053083,
     "ast_hash": "8f5c088c4095aeb847d0f8ac0457fd56",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-detalhe-mobile.png": {
-    "mtime": 1797248740.9366553,
+    "mtime": 1797250420.253107,
     "ast_hash": "41ae91e63ddf9075c13743ed29e598d8",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-formulario-desktop.png": {
-    "mtime": 1797248825.161939,
-    "ast_hash": "ec393b480c2cedc85b26ea215088f477",
+    "mtime": 1797250308.9583492,
+    "ast_hash": "eb0be40c9ac3403feffb3b3e3b93e1da",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-formulario-mobile.png": {
-    "mtime": 1797248825.1629386,
-    "ast_hash": "2570990752605b7efc5328e1437f0f22",
+    "mtime": 1797250422.1475675,
+    "ast_hash": "e935c0b41a583dc2327d61596a5d6706",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-lista-desktop.png": {
-    "mtime": 1797248666.647157,
-    "ast_hash": "099ff2efa4b98ebcf07513a4e93a5d9d",
+    "mtime": 1797250306.542582,
+    "ast_hash": "eab31295ec03a0f3a1aac267f7620e9f",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-lista-mobile.png": {
-    "mtime": 1797248740.4323366,
-    "ast_hash": "f167609d4150c6676f571fb4b24c8750",
+    "mtime": 1797250419.7643485,
+    "ast_hash": "e07d21685c2f5a17624cb02b863eb164",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-reuniao-desktop.png": {
-    "mtime": 1797248825.1640136,
-    "ast_hash": "9f122a7a565c9d30e3ea61ce8cc471ff",
+    "mtime": 1797250311.3679237,
+    "ast_hash": "cafac5fe8f717a88d18f7dc0ad5503c3",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/05-celulas-reuniao-mobile.png": {
-    "mtime": 1797248825.1650128,
-    "ast_hash": "4e5f872f002df79e611168474164b38a",
+    "mtime": 1797250424.5154383,
+    "ast_hash": "1f196e5b53d156c4b3307a0ab9e9b136",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/tests/suite/financeiro.rs": {
-    "mtime": 1797247611.3613563,
-    "ast_hash": "a06b91a9afaa3c826596a37c48115c69",
+    "mtime": 1797249059.59333,
+    "ast_hash": "590a5f35ae657ad96f5c3cda4718851e",
     "semantic_hash": ""
   },
   "backend-rust/crates/worker/tests/financeiro_it.rs": {
@@ -1905,8 +1895,8 @@
     "semantic_hash": ""
   },
   "e2e/specs/financeiro.spec.ts": {
-    "mtime": 1797247293.9593258,
-    "ast_hash": "f8fcfd043a5c6f82eca8f445bfa86e5e",
+    "mtime": 1797249493.7231216,
+    "ast_hash": "99091b5b5b0a7b9f9db32ecf3119d768",
     "semantic_hash": ""
   },
   "frontend-vue/src/modules/financeiro/components/Avisos.vue": {
@@ -1985,113 +1975,113 @@
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-balancete-a4-desktop.png": {
-    "mtime": 1797248825.1650128,
-    "ast_hash": "34df6fcbbae52c30948d65ddead97c18",
+    "mtime": 1797250357.1563268,
+    "ast_hash": "a1a46ab14a041aa0eefec03a9542dd83",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-balancete-a4-mobile.png": {
-    "mtime": 1797248825.1660135,
-    "ast_hash": "b6e18331fe2ea8c28b83946fb9055933",
+    "mtime": 1797250469.2249525,
+    "ast_hash": "a1a46ab14a041aa0eefec03a9542dd83",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-balancete-desktop.png": {
-    "mtime": 1797248825.16701,
-    "ast_hash": "f35f6fd22aa8387ef84710107fff57cc",
+    "mtime": 1797250357.0724275,
+    "ast_hash": "83cba86f92d69f57ebc6d5f937071892",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-balancete-mobile.png": {
-    "mtime": 1797248825.1690133,
-    "ast_hash": "70b43bdd360a423f01c319b57d19a2e2",
+    "mtime": 1797250469.121634,
+    "ast_hash": "d3d8cb9ac1d92a18ee626e6ebcfbf23f",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-compromissos-desktop.png": {
-    "mtime": 1797248825.170013,
-    "ast_hash": "b3998f78189726f7c976a7dd44ef3413",
+    "mtime": 1797250355.3762052,
+    "ast_hash": "7fe03d7f88d75d1da504c3c0315c34ee",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-compromissos-mobile.png": {
-    "mtime": 1797248825.1710134,
-    "ast_hash": "e56e4c777aaf7feb87432d399a3b76c1",
+    "mtime": 1797250467.395409,
+    "ast_hash": "e8b50f9f7cf7ad37ef13cecc46b5c76a",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-estorno-desktop.png": {
-    "mtime": 1797248825.1720128,
-    "ast_hash": "7b909542fede2fc6efeb246d76a5fb97",
+    "mtime": 1797250349.0342824,
+    "ast_hash": "10af7d7cf1d4939273ac0e18ffdba7e7",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-estorno-mobile.png": {
-    "mtime": 1797248825.1740112,
-    "ast_hash": "3ddd3f873b427435250df559125a3bfa",
+    "mtime": 1797250461.176235,
+    "ast_hash": "e295e0ec56b2ceada53c885adc66da42",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-fechamento-desktop.png": {
-    "mtime": 1797248825.1755898,
-    "ast_hash": "e7f0a04ca17a038569850ac7d505f802",
+    "mtime": 1797250358.936309,
+    "ast_hash": "dfe6137b8d591d791ed666d4868005cf",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-fechamento-mobile.png": {
-    "mtime": 1797248825.1765976,
-    "ast_hash": "67abc54303afbde83495dd4c11c74c6e",
+    "mtime": 1797250470.9876382,
+    "ast_hash": "f5eb64983c505935f3b5ad53e3d5321b",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-form-desktop.png": {
-    "mtime": 1797248825.1765976,
-    "ast_hash": "4c87b98a6a990e449dc383009c9106e9",
+    "mtime": 1797250347.8771243,
+    "ast_hash": "4d2bcfeec5b0ee583eb6658bb1273a11",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-form-mobile.png": {
-    "mtime": 1797248825.1775975,
-    "ast_hash": "e5907b9263688ea4dda05861d11af5dd",
+    "mtime": 1797250460.134362,
+    "ast_hash": "32f4bbbd955ac6109f56e8a363bb7c0e",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-lancamentos-desktop.png": {
-    "mtime": 1797248825.1796033,
-    "ast_hash": "a628e34a80579179c3452d4abf2e12fb",
+    "mtime": 1797250348.5261805,
+    "ast_hash": "677f62edc169d7d6d4b25ef71733a988",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-lancamentos-mobile.png": {
-    "mtime": 1797248825.1816018,
-    "ast_hash": "c752773dfdcfafdd5a9283935fbb0c1d",
+    "mtime": 1797250460.7091231,
+    "ast_hash": "3860399a25eabf99dd88e5252f5b4cb9",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-oferta-desktop.png": {
-    "mtime": 1797248825.183602,
-    "ast_hash": "6fc5191875658101d75daa2b778be0e7",
+    "mtime": 1797250351.1712022,
+    "ast_hash": "e06d3b3f3e550cd4a681489b493974b6",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-oferta-mobile.png": {
-    "mtime": 1797248825.1856005,
-    "ast_hash": "ffd221191a083409af2e5705e8d2bdcf",
+    "mtime": 1797250463.2045922,
+    "ast_hash": "2d389c5118f1891491ee2dce889575ef",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-offline-desktop.png": {
-    "mtime": 1797248701.5378566,
-    "ast_hash": "5195dd7a8739918bb75a3c0d3f1256fa",
+    "mtime": 1797250353.16583,
+    "ast_hash": "07a4fc8cc7ed11b0a27e27f468bf6bdd",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-offline-mobile.png": {
-    "mtime": 1797248774.5042677,
-    "ast_hash": "b7e63078c88cda909ec3e2c99d26573f",
+    "mtime": 1797250465.101214,
+    "ast_hash": "98d36423fb8066d2119ab99452d80259",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-resumo-desktop.png": {
-    "mtime": 1797248825.1866028,
-    "ast_hash": "3929312a2094baf9470d17215447a56c",
+    "mtime": 1797250346.1676927,
+    "ast_hash": "c0a2712a14be4874fa1379da5ed9a07c",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-resumo-mobile.png": {
-    "mtime": 1797248825.1876018,
-    "ast_hash": "837b167fc652f95906057893d5ab3f4e",
+    "mtime": 1797250458.4904392,
+    "ast_hash": "1a0a455e65290fd14eaa47f431dcf8c6",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-secretaria-desktop.png": {
-    "mtime": 1797248825.1886034,
-    "ast_hash": "9a1e490db8d7b7333c6ed3feb15f33da",
+    "mtime": 1797250360.8492386,
+    "ast_hash": "47e9a726f2a519f0002af781d496c079",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/06-financeiro-secretaria-mobile.png": {
-    "mtime": 1797248825.1886034,
-    "ast_hash": "737b1ea89870a1040a1e88caae856796",
+    "mtime": 1797250472.8488717,
+    "ast_hash": "286f98ea8a3919192d35a5ccb7b178cb",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/tests/suite/importacao.rs": {
@@ -2110,8 +2100,8 @@
     "semantic_hash": ""
   },
   "e2e/specs/importacao.spec.ts": {
-    "mtime": 1797248616.796225,
-    "ast_hash": "ae665964f9e7b14f9ca10c1366c7b77f",
+    "mtime": 1797249122.3393602,
+    "ast_hash": "43517000b63a092ac0ba18805e17374a",
     "semantic_hash": ""
   },
   "frontend-vue/src/infrastructure/workers/importacao.worker.ts": {
@@ -2165,53 +2155,83 @@
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-arquivo-desktop.png": {
-    "mtime": 1797248842.135962,
+    "mtime": 1797250393.956106,
     "ast_hash": "08601774edac5f57283d39377919065a",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-arquivo-mobile.png": {
-    "mtime": 1797248848.877331,
+    "mtime": 1797250507.843688,
     "ast_hash": "2ea1f0e86e4186d6ea51b060ac7102bd",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-concluido-desktop.png": {
-    "mtime": 1797248843.016148,
+    "mtime": 1797250394.8209457,
     "ast_hash": "ec002514d2cb2bc4c66ef4562fe75a66",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-concluido-mobile.png": {
-    "mtime": 1797248849.6935384,
+    "mtime": 1797250508.6908476,
     "ast_hash": "4b5404855ce7332c15ea297ddc7e58f3",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-conferencia-desktop.png": {
-    "mtime": 1797248842.5758016,
-    "ast_hash": "a4b6e916ff2a6a663fa9c3f105d2f014",
+    "mtime": 1797250394.3849633,
+    "ast_hash": "a8391b7c8faa032dac820c7dfa9b5b68",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-conferencia-mobile.png": {
-    "mtime": 1797248849.3137329,
-    "ast_hash": "dee813a72911936757f7c472da51d910",
+    "mtime": 1797250508.263189,
+    "ast_hash": "2c62c3fa11ab741ecf6fb937f9923b69",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-interrompida-desktop.png": {
-    "mtime": 1797248844.234694,
+    "mtime": 1797250396.7224126,
     "ast_hash": "d38fe2feddf95fc5cc299444ebad1fb9",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-interrompida-mobile.png": {
-    "mtime": 1797248850.9257543,
+    "mtime": 1797250510.6586485,
     "ast_hash": "42e178b6ecda1b75ac91e0f46a62f392",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-saldo-repetido-desktop.png": {
-    "mtime": 1797248845.5841408,
+    "mtime": 1797250398.60419,
     "ast_hash": "aee64915ce4422eb5e92f35c3ee4746b",
     "semantic_hash": ""
   },
   "docs/11.0.0/evidencias/07-importacao-saldo-repetido-mobile.png": {
-    "mtime": 1797248852.274825,
+    "mtime": 1797250512.8583522,
     "ast_hash": "d716f298777824f0b1d8ab4946ebbb84",
+    "semantic_hash": ""
+  },
+  "scripts/quality-gates.sh": {
+    "mtime": 1797249233.852179,
+    "ast_hash": "97fe0d06f415c350b03eca973bb2444f",
+    "semantic_hash": ""
+  },
+  "scripts/reset-db.mjs": {
+    "mtime": 1797249121.9248888,
+    "ast_hash": "6277313239188021aa6d0d939f1c72cc",
+    "semantic_hash": ""
+  },
+  "docs/11.0.0/evidencias/README.md": {
+    "mtime": 1797250130.2639782,
+    "ast_hash": "0a1206b4f2372bb9d258236deecc0713",
+    "semantic_hash": ""
+  },
+  "docs/11.0.0/evidencias/quality-gates.md": {
+    "mtime": 1797250558.2100582,
+    "ast_hash": "bf8943c389c5908b9113025fb1d199e3",
+    "semantic_hash": ""
+  },
+  "docs/11.0.0/evidencias/01-fundacao-navegacao-desktop.png": {
+    "mtime": 1797250382.569598,
+    "ast_hash": "7289d05b9ec75fe3aa24e7328043d7ce",
+    "semantic_hash": ""
+  },
+  "docs/11.0.0/evidencias/01-fundacao-navegacao-mobile.png": {
+    "mtime": 1797250495.16725,
+    "ast_hash": "ca5daf7073ec1492ea3fe1a26143eaf9",
     "semantic_hash": ""
   }
 }

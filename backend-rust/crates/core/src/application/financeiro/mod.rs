@@ -194,6 +194,7 @@ impl EstornarLancamentoUseCase<'_> {
             Estorno::Inexistente => Err(AppError::nao_encontrado()),
             Estorno::DeEstorno => Err(AppError::regra("ERR_ESTORNO_DE_ESTORNO")),
             Estorno::JaEstornado => Err(AppError::conflito("ERR_LANCAMENTO_JA_ESTORNADO")),
+            Estorno::CompetenciaAnterior => Err(AppError::regra("ERR_COMPETENCIA_INVALIDA")),
         }
     }
 }
