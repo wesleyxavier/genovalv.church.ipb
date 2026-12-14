@@ -396,3 +396,17 @@ docker compose --profile tools run --rm -w /workspace/e2e tools sh -c "npm ci &&
 - **D104 Retomada:** o `import_id` fica em `localStorage` sob a impressão digital (SHA-256) do tipo e do arquivo até a conclusão, sem dado pessoal. Recarregar a página e escolher o mesmo arquivo não duplica. Reimportar um arquivo já concluído gera novo `import_id`: linhas sem CPF duplicam (risco aceito; a conferência avisa quantas são).
 - **D105 Conferência:** o worker valida no navegador e o servidor revalida tudo. Linhas rejeitadas não bloqueiam as válidas; nada é enviado antes do botão "Importar linhas válidas". CPF repetido (ou fundo e mês repetidos) vale somente na primeira ocorrência.
 - **D106 Dependências:** `papaparse` e `read-excel-file` não têm vulnerabilidade conhecida (`npm audit --omit=dev` limpo). O `npm audit` completo aponta falhas em ferramentas de teste já existentes (`vitest`, `@vue/test-utils`); a correção exige o `vitest` 5 e fica para uma tarefa própria.
+
+## Fechamento (grupos 7 e 8)
+
+Decisões tomadas sem consulta, na revisão final.
+
+- **D107 Comprovante de escrita única:** a URL de envio valia 5 minutos depois do lançamento e permitia trocar o arquivo anexado. O upload local recusa chave existente (409 `ERR_ARQUIVO_JA_ENVIADO`). O adapter R2 da Fase 7 precisa garantir o mesmo.
+- **D108 Competência do estorno:** o estorno não pode entrar em mês anterior ao do original (422 `ERR_COMPETENCIA_INVALIDA`), conforme o PRD E3 ("competência aberta seguinte").
+- **D109 `npm audit` zerado:** `vitest` e `@vitest/coverage-v8` 5, mais `overrides` de `glob` e `editorconfig` para o `js-beautify` do `@vue/test-utils`. Substitui a pendência da D106. A contagem de cobertura do vitest 5 é mais estrita; três testes foram acrescentados.
+- **D110 E2E com banco limpo:** `E2E_RESET=1` recria o banco antes de cada teste (`scripts/reset-db.mjs`, que recusa banco não local). Os nomes criados ficam sem sufixo aleatório e as capturas são reproduzíveis. Sem a variável, o banco é preservado.
+- **D111 Quality gates:** `scripts/quality-gates.sh` roda no host e usa só Docker. Apaga os volumes de dados deste compose; `--do-zero` apaga também os caches. A ordem sobe a aplicação primeiro, porque o service `tools` usa a rede dela. Acrescenta `cargo fmt`, clippy wasm32 nas três combinações de features, lint e `npm audit`.
+- **D112 Idioma nas capturas:** campos nativos de hora seguem o idioma do processo do Chromium. O Playwright passa `--lang=pt-BR` e `LANG`/`LANGUAGE`.
+- **D113 CSV e fórmula:** a aplicação não exporta CSV nem planilha. Não há vetor de injeção de fórmula. Quem acrescentar exportação deve prefixar células iniciadas por `=`, `+`, `-` ou `@`.
+- **D114 Status do PRD:** o PRD permanece sem `Implementada`, porque inclui a Fase 7. A task 8.4 fica aberta.
+- **D115 Seed:** a aula de demonstração tem presenças, para o histórico não mostrar oferta com zero alunos.

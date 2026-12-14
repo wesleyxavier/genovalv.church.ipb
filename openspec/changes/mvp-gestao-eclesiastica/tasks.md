@@ -83,21 +83,21 @@
 - [x] 6.7 Commit local `feat(importacao): ...` (sem push)
 
 ## 7. Quality gates, E2E e evidências
-- [ ] 7.1 `scripts/quality-gates.sh`: migrations, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo llvm-cov -p core --fail-under-lines 100`, `cargo test -p worker --test '*'`
-- [ ] 7.2 No mesmo script: `npm --prefix frontend-vue run type-check` e `npm --prefix frontend-vue run test:unit -- --coverage`
-- [ ] 7.3 Ambiente do zero (`docker compose down -v` somente deste projeto), `up -d --build`, app saudável, `seed-demo`
-- [ ] 7.4 `npx playwright test`: todos os módulos, troca de perfis RBAC, offline da EBD, `axe` sem violações
-- [ ] 7.5 Gravar `docs/11.0.0/evidencias/quality-gates.md` (comando, saída resumida, código de saída, digest do `sqld`)
-- [ ] 7.6 Abrir os screenshots de cada módulo, conferir contra o mockup e confirmar ausência de dados reais
-- [ ] 7.7 Commit local `test: quality gates e evidencias` (sem push)
+- [x] 7.1 `scripts/quality-gates.sh`: migrations, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo llvm-cov -p core --fail-under-lines 100`, `cargo test -p worker --test '*'`
+- [x] 7.2 No mesmo script: `npm --prefix frontend-vue run type-check` e `npm --prefix frontend-vue run test:unit -- --coverage`
+- [x] 7.3 Ambiente do zero (`docker compose down -v` somente deste projeto), `up -d --build`, app saudável, `seed-demo`
+- [x] 7.4 `npx playwright test`: todos os módulos, troca de perfis RBAC, offline da EBD, `axe` sem violações
+- [x] 7.5 Gravar `docs/11.0.0/evidencias/quality-gates.md` (comando, saída resumida, código de saída, digest do `sqld`)
+- [x] 7.6 Abrir os screenshots de cada módulo, conferir contra o mockup e confirmar ausência de dados reais
+- [x] 7.7 Commit local `test: quality gates e evidencias` (sem push)
 
 ## 8. Pre-PR
-- [ ] 8.1 Atualizar `README.md` (execução, portas, perfis dev, gates) e `AGENTS.md` (comandos)
-- [ ] 8.2 Registrar decisões e achados no `memorygraph` (tag `project:genovachurchsipb`)
-- [ ] 8.3 `git fetch` e `git merge origin/develop`; resolver conflitos e reexecutar os gates
-- [ ] 8.4 Atualizar `Status: Implementada` no PRD somente se todas as specs passarem
-- [ ] 8.5 Executar `graphify update .` e revisar o diff em busca de segredos ou PII
-- [ ] 8.6 Commit local `docs: pre-pr` (sem push)
+- [x] 8.1 Atualizar `README.md` (execução, portas, perfis dev, gates) e `AGENTS.md` (comandos)
+- [x] 8.2 Registrar decisões e achados no `memorygraph` (tag `project:genovalv.church.ipb`)
+- [x] 8.3 `git fetch` e `git merge origin/develop`; resolver conflitos e reexecutar os gates
+- [ ] 8.4 Atualizar `Status: Implementada` no PRD somente se todas as specs passarem — não aplicado: o PRD inclui a Fase 7, não implementada
+- [x] 8.5 Executar `graphify update .` e revisar o diff em busca de segredos ou PII
+- [x] 8.6 Commit local `docs: pre-pr` (sem push)
 
 ## 9. Create PR
 - [ ] 9.1 Perguntar ao usuário se pode fazer `git push` e criar o PR (`feature/mvp-gestao-eclesiastica` -> `develop`)
