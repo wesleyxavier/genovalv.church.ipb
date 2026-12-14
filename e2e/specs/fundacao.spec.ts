@@ -1,16 +1,16 @@
 import { ADMIN_ID, expect, type Perfil, test } from '../fixtures/test'
 
-const MODULOS = ['Membros', 'EBD', 'Escalas', 'Células', 'Financeiro', 'Importação']
+const MODULOS = ['Membros', 'Comunicados', 'Eventos', 'EBD', 'Escalas', 'Células', 'Financeiro', 'Importação']
 
 const MENU: Record<Perfil, string[]> = {
   Administrador: ['Meu perfil', ...MODULOS],
   Secretaria: ['Meu perfil', ...MODULOS],
-  Tesouraria: ['Meu perfil', 'Membros', 'Escalas', 'Financeiro', 'Importação'],
-  'Professor da EBD': ['Meu perfil', 'Membros', 'EBD', 'Escalas'],
-  'Líder de célula': ['Meu perfil', 'Membros', 'Escalas', 'Células'],
-  'Líder de ministério': ['Meu perfil', 'Membros', 'Escalas'],
+  Tesouraria: ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas', 'Financeiro', 'Importação'],
+  'Professor da EBD': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'EBD', 'Escalas'],
+  'Líder de célula': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas', 'Células'],
+  'Líder de ministério': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas'],
   // O próprio cadastro fica em "Meu perfil".
-  Membro: ['Meu perfil', 'Escalas'],
+  Membro: ['Meu perfil', 'Comunicados', 'Eventos', 'Escalas'],
 }
 
 test.describe('plataforma', () => {
@@ -110,7 +110,7 @@ test.describe('início e navegação', () => {
   test('início com dados reais da API', async ({ page, entrar, axe, capturar }) => {
     await entrar()
     await expect(page.getByText('Sistema operacional')).toBeVisible()
-    await expect(page.getByRole('region', { name: 'Atalhos' }).getByRole('link')).toHaveCount(7)
+    await expect(page.getByRole('region', { name: 'Atalhos' }).getByRole('link')).toHaveCount(9)
     await axe()
     await capturar('01-fundacao-inicio')
   })

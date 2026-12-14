@@ -10,7 +10,7 @@ pub struct ResumoRotina {
     pub sessoes: u64,
     /// Fase 2: ex-membros anonimizados por retenção.
     pub membros: u64,
-    /// Fase 5: comprovantes órfãos removidos.
+    /// Comprovantes e imagens de comunicado órfãos removidos.
     pub arquivos: u64,
 }
 
@@ -30,6 +30,7 @@ pub async fn executar(state: &AppState) -> Result<ResumoRotina, AppError> {
         idempotency_keys: afetadas(0),
         sessoes: afetadas(1),
         membros: super::membros::rotina_diaria(state).await?,
-        arquivos: super::financeiro::rotina_diaria(state).await?,
+        arquivos: super::financeiro::rotina_diaria(state).await?
+            + super::comunicados::rotina_diaria(state).await?,
     })
 }

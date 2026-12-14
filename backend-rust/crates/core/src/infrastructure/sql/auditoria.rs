@@ -29,3 +29,13 @@ pub fn registrar(a: AcaoAuditada<'_>) -> Stmt {
     .bind(a.entidade_id)
     .bind(a.em)
 }
+
+/// Para a transação em que a escrita anterior é condicional: só registra se ela gravou.
+pub fn registrar_se_alterou(a: AcaoAuditada<'_>) -> Stmt {
+    let mut stmt = registrar(a);
+    stmt.sql = stmt.sql.replace(
+        "VALUES (?, ?, ?, ?, ?, ?, ?)",
+        "SELECT ?, ?, ?, ?, ?, ?, ? WHERE changes() = 1",
+    );
+    stmt
+}

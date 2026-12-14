@@ -85,3 +85,23 @@ O sistema precisa destas telas; seguem o padrão visual, sem mockup:
 
 ## Risks & Mitigations
 - Empilhada sobre o PR 1: mesclar o PR 1 antes; depois o alvo é `develop`.
+
+## Decisões do grupo 2
+
+### Comunicados
+- Datas são datas civis de São Paulo (`YYYY-MM-DD`). A validade é inclusiva. Publicar sem data usa hoje. Comunicado publicado não perde a data.
+- Comunicado retirado aceita edição e nova publicação. Publicar comunicado vencido falha.
+- Administrador e Secretaria veem todos, com a situação. Os demais veem só publicado e vigente; o resto responde 404.
+- Imagem sobe por URL assinada: PNG, JPEG ou WebP, até 2 MB. SVG é recusado, por risco de script.
+- A rotina diária apaga imagem órfã com mais de 24h.
+- O conteúdo aparece como texto puro. A barra de formatação do mockup B14 fica fora. O campo "Público" mostra só "Toda a igreja".
+
+### Eventos
+- Início e fim são hora local de São Paulo (`YYYY-MM-DDTHH:MM`). Fim igual ao início é aceito.
+- Publicar parte de rascunho; cancelar parte de publicado. Evento cancelado não aceita edição. Membro não vê rascunho.
+- A agenda devolve o mês inteiro, sem paginação (limite de 200). Calendário e lista usam a mesma resposta. "Minhas Inscrições" é paginada.
+- Inscrever e cancelar inscrição valem só em evento publicado e não encerrado. Repetir a inscrição não muda nada.
+
+### Geral
+- Comunicados (ordem 22) e Eventos (ordem 24) ficam entre Membros e EBD no menu.
+- Comunicado no painel depende do grupo 3 (task 3.1).

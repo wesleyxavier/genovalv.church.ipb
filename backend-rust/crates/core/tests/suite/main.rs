@@ -3,9 +3,11 @@
 
 mod auth;
 mod celulas;
+mod comunicados;
 mod domain;
 mod ebd;
 mod escalas;
+mod eventos;
 mod financeiro;
 mod hrana;
 mod importacao;

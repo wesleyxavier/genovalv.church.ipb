@@ -29,6 +29,13 @@ pub fn data_iso_valida(value: &str) -> bool {
     value.len() == 10 && NaiveDate::parse_from_str(value, "%Y-%m-%d").is_ok()
 }
 
+/// Data e hora civis `YYYY-MM-DDTHH:MM` em São Paulo.
+pub fn data_hora_sao_paulo(now: DateTime<Utc>) -> String {
+    (now - Duration::hours(SAO_PAULO_OFFSET_HORAS))
+        .format("%Y-%m-%dT%H:%M")
+        .to_string()
+}
+
 /// Horário `HH:MM` de 00:00 a 23:59; a ordem lexicográfica é a ordem temporal.
 pub fn horario_valido(value: &str) -> bool {
     value.len() == 5 && NaiveTime::parse_from_str(value, "%H:%M").is_ok()

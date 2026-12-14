@@ -16,7 +16,7 @@ export type Perfil =
 export const ADMIN_ID = '01930000-0000-7000-8000-000000000002'
 const evidencias = (versao: string) => resolve(__dirname, `../../docs/${versao}/evidencias`)
 /** Telas do design (change `telas-design`) ficam na pasta da versão 11.1.0. */
-const pasta = (arquivo: string) => evidencias(/^\d\d-(acesso|perfil)-/.test(arquivo) ? '11.1.0' : '11.0.0')
+const pasta = (arquivo: string) => evidencias(/^\d\d-(acesso|perfil|comunicados|eventos)-/.test(arquivo) ? '11.1.0' : '11.0.0')
 
 /** `E2E_RESET=1`: cada teste parte do banco recriado com o seed (usado nos quality gates). */
 export const LIMPO = process.env.E2E_RESET === '1'

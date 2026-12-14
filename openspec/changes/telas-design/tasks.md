@@ -11,9 +11,9 @@
 - [x] 1.4 Commit local
 
 ## 2. Comunicados e eventos
-- [ ] 2.1 `comunicados` backend e frontend
-- [ ] 2.2 `eventos` e inscrições
-- [ ] 2.3 Commit local
+- [x] 2.1 `comunicados` backend e frontend
+- [x] 2.2 `eventos` e inscrições
+- [x] 2.3 Commit local
 
 ## 3. Painel e administração
 - [ ] 3.1 `painel` e aniversariantes

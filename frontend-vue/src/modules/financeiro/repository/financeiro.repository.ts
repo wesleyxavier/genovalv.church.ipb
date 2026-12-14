@@ -1,5 +1,5 @@
 import type { ApiClient, Page } from '@/shared/http/apiClient'
-import { ApiError } from '@/shared/http/apiError'
+import { enviarArquivo } from '@/shared/http/enviarArquivo'
 import { listarPessoas, type Pessoa } from '@/shared/http/pessoas'
 
 export interface Fundo {
@@ -130,7 +130,7 @@ export interface FinanceiroRepository {
 
 export function createFinanceiroRepository(
   api: ApiClient,
-  enviar: typeof fetch = (entrada, opcoes) => fetch(entrada, opcoes),
+  enviar?: typeof fetch,
 ): FinanceiroRepository {
   const id = encodeURIComponent
   const base = '/financeiro'
@@ -148,15 +148,7 @@ export function createFinanceiroRepository(
     urlComprovante: (lancamentoId) => api.get(`${base}/lancamentos/${id(lancamentoId)}/comprovante`),
     urlUpload: (content_type, tamanho_bytes) =>
       api.post(`${base}/comprovantes/url-upload`, { content_type, tamanho_bytes }),
-    async enviarArquivo(url, arquivo) {
-      let resposta: Response
-      try {
-        resposta = await enviar(url, { method: 'PUT', headers: { 'content-type': arquivo.type }, body: arquivo })
-      } catch {
-        throw new ApiError('ERR_OFFLINE', 0)
-      }
-      if (!resposta.ok) throw new ApiError('ERR_ARQUIVO_INVALIDO', resposta.status)
-    },
+    enviarArquivo: (url, arquivo) => enviarArquivo(url, arquivo, enviar),
     compromissos: () => itens('/compromissos'),
     salvarCompromisso: (dados, compromissoId) =>
       compromissoId

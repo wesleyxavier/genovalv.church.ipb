@@ -132,6 +132,38 @@ await inserir(
   ),
 )
 
+// Comunicados e eventos fictícios, com datas relativas ao dia do seed.
+const [secretaria, membroDemo] = [usuarios[0].id, usuarios[5].id]
+export const comunicados = [
+  { n: 1, titulo: 'Culto de Natal', conteudo: 'Venha celebrar conosco o nascimento de Jesus!', dias: -4, estado: 'PUBLICADO' },
+  { n: 2, titulo: 'Horário de Culto', conteudo: 'Os cultos de domingo começam às 9h e às 19h.', dias: -9, estado: 'PUBLICADO' },
+  { n: 3, titulo: 'Campanha de Natal', conteudo: 'Traga um alimento não perecível para a campanha.', dias: -13, estado: 'PUBLICADO' },
+  { n: 4, titulo: 'Novas turmas da EBD', conteudo: 'Rascunho de exemplo sobre as turmas do próximo ano.', dias: null, estado: 'RASCUNHO' },
+].map((c) => ({ ...c, id: id('d', c.n) }))
+await inserir(
+  'comunicados',
+  comunicados.map((c) => ({
+    id: c.id, church_id: CHURCH_ID, titulo: c.titulo, conteudo: c.conteudo, estado: c.estado,
+    publica_em: c.dias === null ? null : somarDias(hoje, c.dias), autor_id: secretaria, ...carimbo,
+  })),
+)
+export const eventos = [
+  { n: 1, titulo: 'Conferência de Jovens', descricao: 'Um encontro especial para nossa juventude.', dias: 6, inicio: '19:30', fim: '21:30', estado: 'PUBLICADO' },
+  { n: 2, titulo: 'Culto de Oração', descricao: 'Momento de oração e comunhão com a igreja.', dias: 3, inicio: '19:30', fim: '20:30', estado: 'PUBLICADO' },
+  { n: 3, titulo: 'Ensaio do Coral', descricao: null, dias: 2, inicio: '20:00', fim: '21:00', estado: 'CANCELADO' },
+  { n: 4, titulo: 'Reunião de Planejamento', descricao: null, dias: 9, inicio: '09:00', fim: '11:00', estado: 'RASCUNHO' },
+  { n: 5, titulo: 'Mutirão de Limpeza', descricao: null, dias: -7, inicio: '08:00', fim: '12:00', estado: 'PUBLICADO' },
+].map((e) => ({ ...e, id: id('e', e.n) }))
+await inserir(
+  'eventos',
+  eventos.map((e) => ({
+    id: e.id, church_id: CHURCH_ID, titulo: e.titulo, descricao: e.descricao,
+    inicio: `${somarDias(hoje, e.dias)}T${e.inicio}`, fim: `${somarDias(hoje, e.dias)}T${e.fim}`,
+    local: 'Templo Principal', responsavel: 'Equipe Exemplo', estado: e.estado, ...carimbo,
+  })),
+)
+await inserir('inscricoes', [{ evento_id: id('e', 1), membro_id: membroDemo, church_id: CHURCH_ID, created_at: AT }])
+
 export const cultos = [
   { n: 1, titulo: 'Culto de Domingo - Manhã', data: domingo, inicio: '09:00', fim: '11:00' },
   { n: 2, titulo: 'Culto de Domingo - Noite', data: domingo, inicio: '19:00', fim: '20:30' },
@@ -266,5 +298,5 @@ await pipeline([
 ])
 console.log(
   `seed-demo: ${usuarios.length} usuarios, ${membros.length} membros, ${classes.length} classes, ` +
-    `${cultos.length} cultos e ${celulas.length} celulas ficticios garantidos`,
+    `${comunicados.length} comunicados, ${eventos.length} eventos, ${cultos.length} cultos e ${celulas.length} celulas ficticios garantidos`,
 )
