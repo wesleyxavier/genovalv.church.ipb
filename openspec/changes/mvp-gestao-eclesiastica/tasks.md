@@ -14,21 +14,22 @@
 - [x] 0.2 Preparação do worktree concluída antes do propose
 
 ## 1. Fase 1 - Fundação (specs `fundacao`, `auth-rbac`)
-- [ ] 1.1 Criar `Dockerfile.tools`, service `tools` (profile, `network_mode: service:app`, volumes nomeados) e `.gitattributes`
-- [ ] 1.2 Criar workspace Rust (`core` com lib `genova_core`, `worker`), features `dev-auth` e `prod-cloud`, `wrangler.toml`; fixar versões e `Cargo.lock`
-- [ ] 1.3 Criar migrations `0001` (literal do PRD), `0002` (índices e seed), `0003` (design.md) e `migrate.mjs`
-- [ ] 1.4 Domain shared: `AppError`, ValueObjects (`Cpf`, `Email`, `MoneyCentavos`, `UuidV7`, competência São Paulo), `RequestContext`; todos os ports e fakes
-- [ ] 1.5 RBAC: `Perfil`, `Acao`, `Escopo`, `PermissaoPolicy` com a matriz completa e teste por célula da matriz
-- [ ] 1.6 Codec Hrana, `HranaDb` (`query`, `batch`, `transaction`) e transports `fetch` e nativo
-- [ ] 1.7 Router, pipeline de middlewares (trava dev, auth, Origin, payload, RBAC, idempotência, headers, log) e módulos com `register()` vazio
-- [ ] 1.8 Auth: `DevAuthGuard`, `SessionAuthGuard`, `me`, `logout`, `dev-usuarios`, preservação de chave, convites (fakes, 501 sem `prod-cloud`)
-- [ ] 1.9 `FileStoragePort`, `LocalDiskStorageAdapter` com rota local assinada (D26); stub R2 sob `prod-cloud`
-- [ ] 1.10 `#[event(scheduled)]` e rotina diária (idempotência e sessões expiradas)
+- [x] 1.1 Criar `Dockerfile.tools`, service `tools` (profile, `network_mode: service:app`, volumes nomeados) e `.gitattributes`
+- [x] 1.2 Criar workspace Rust (`core` com lib `genova_core`, `worker`), features `dev-auth` e `prod-cloud`, `wrangler.toml`; fixar versões e `Cargo.lock`
+- [x] 1.3 Criar migrations `0001` (literal do PRD), `0002` (índices e seed), `0003` (design.md) e `migrate.mjs`
+- [x] 1.4 Domain shared: `AppError`, ValueObjects (`Cpf`, `Email`, `MoneyCentavos`, `UuidV7`, competência São Paulo), `RequestContext`; todos os ports e fakes
+- [x] 1.5 RBAC: `Perfil`, `Acao`, `Escopo`, `PermissaoPolicy` com a matriz completa e teste por célula da matriz
+- [x] 1.6 Codec Hrana, `HranaDb` (`query`, `batch`, `transaction`) e transports `fetch` e nativo
+- [x] 1.7 Router, pipeline de middlewares (trava dev, auth, Origin, payload, RBAC, idempotência, headers, log) e módulos com `register()` vazio
+- [x] 1.8 Auth: `DevAuthGuard`, `SessionAuthGuard`, `me`, `logout`, `dev-usuarios`, preservação de chave, convites (fakes, 501 sem `prod-cloud`)
+- [x] 1.9 `FileStoragePort`, `LocalDiskStorageAdapter` com rota local assinada (D26); stub R2 sob `prod-cloud`
+- [x] 1.10 `#[event(scheduled)]` e rotina diária (idempotência e sessões expiradas)
 - [ ] 1.11 Frontend: Vite, Vue 3, TypeScript, Tailwind com tokens, `vue-i18n`, module registry, `apiClient`, AppShell responsivo, tela de acesso dev, Início, acesso negado
 - [ ] 1.12 Componentes e composables acessíveis base, tema Alto Contraste, CSP em `_headers`
 - [ ] 1.13 PWA (app shell), `indexeddb_cipher.ts`, `outbox_queue.ts` genérica e bloqueio de logout
-- [ ] 1.14 `Dockerfile.dev`, `docker-compose.yml` (portas configuráveis, healthcheck verificado na imagem `sqld`), entrypoint e `seed-demo.mjs`
-- [ ] 1.15 Testes: unitários `core` e Vitest; integração (`STRICT`, `CHECK`, rollback, idempotência, migrations reexecutadas, `church_id`)
+- [x] 1.14 `Dockerfile.dev`, `docker-compose.yml` (portas configuráveis, healthcheck verificado na imagem `sqld`), entrypoint e `seed-demo.mjs`
+- [x] 1.15a Testes backend: unitários `core` (100% de linhas) e integração (`STRICT`, `CHECK`, rollback, idempotência, migrations reexecutadas, `church_id`)
+- [ ] 1.15b Testes Vitest (depende do frontend, tasks 1.11 a 1.13)
 - [ ] 1.16 Playwright base (projetos desktop e mobile, fixture de perfil, helpers `axe` e screenshot), `e2e/specs/fundacao.spec.ts` e evidências `fundacao-*`
 - [ ] 1.17 Verificar `docker compose up -d --build` saudável, clippy, type-check e cobertura
 - [ ] 1.18 Commit local `feat(fundacao): ...` (sem push)

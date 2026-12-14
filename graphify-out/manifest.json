@@ -65,8 +65,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/mvp-gestao-eclesiastica/design.md": {
-    "mtime": 1797235211.2399328,
-    "ast_hash": "de8835cd3f3fbf3f40674efa89aaf9ca",
+    "mtime": 1797236436.469265,
+    "ast_hash": "0439f78ca19cdafec6c11ac760ebf592",
     "semantic_hash": ""
   },
   "openspec/changes/mvp-gestao-eclesiastica/proposal.md": {
@@ -115,8 +115,518 @@
     "semantic_hash": ""
   },
   "openspec/changes/mvp-gestao-eclesiastica/tasks.md": {
-    "mtime": 1797235202.296272,
-    "ast_hash": "98046a52bd2a04fae4a1c41c9c16d4cf",
+    "mtime": 1797236436.53406,
+    "ast_hash": "76cee093f107c5ccebc499783abed1dd",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/auth/convites.rs": {
+    "mtime": 1797236048.753358,
+    "ast_hash": "36bfe424f7be5b8e75c1fd6319676e07",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/auth/guard.rs": {
+    "mtime": 1797236048.7564795,
+    "ast_hash": "40fb400f43d113df6351ae02e66d4248",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/auth/mod.rs": {
+    "mtime": 1797236048.759483,
+    "ast_hash": "f9445cf6c5e24bebfe59f8779653ebb5",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/auth/sessao.rs": {
+    "mtime": 1797236048.763483,
+    "ast_hash": "487b631864ad8c8fcc017930e177d9f5",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/celulas/mod.rs": {
+    "mtime": 1797235726.0350647,
+    "ast_hash": "d87803bea11726a03caaf1c2ab2e8333",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/ebd/mod.rs": {
+    "mtime": 1797235726.001416,
+    "ast_hash": "561f8663eb5a2ea5abafc8996802adb6",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/escalas/mod.rs": {
+    "mtime": 1797235726.070621,
+    "ast_hash": "cd4d587db45e9e05932e543c5f7116b4",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/financeiro/mod.rs": {
+    "mtime": 1797235723.303762,
+    "ast_hash": "c69a607b47d1fce6ae896ac0a2bcdd70",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/ids.rs": {
+    "mtime": 1797235722.847544,
+    "ast_hash": "fd4e475eeed34a6ffa3919f704c4ca59",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/importacao/mod.rs": {
+    "mtime": 1797235726.100821,
+    "ast_hash": "0737e204a9cbee53a10b8a6e538f36a5",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/membros/mod.rs": {
+    "mtime": 1797235723.2360163,
+    "ast_hash": "edce040d40d2f1be58f5668da2ff6f2c",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/mod.rs": {
+    "mtime": 1797235722.3882575,
+    "ast_hash": "b4b48267562e9744ecf9d4b2da34935b",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/ports/db.rs": {
+    "mtime": 1797236048.7664828,
+    "ast_hash": "897ad0a9f454b8025783a3d0a98286b3",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/ports/idempotency.rs": {
+    "mtime": 1797236048.769483,
+    "ast_hash": "31d55f00f3fbdfa2f781c81b2685dc2f",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/ports/mod.rs": {
+    "mtime": 1797236048.7734828,
+    "ast_hash": "e4bb7cc91d6a598fb7b84b7b21c7e47a",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/ports/platform.rs": {
+    "mtime": 1797236048.7764828,
+    "ast_hash": "df8ec3b41f34955c5b08dd696cd2e9c1",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/ports/storage.rs": {
+    "mtime": 1797235722.770273,
+    "ast_hash": "58fd7c1588ef815cbf1fe18f7b58b535",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/rotina/mod.rs": {
+    "mtime": 1797236048.7794828,
+    "ast_hash": "33d91aec8eb85c2b8f4c922574fee941",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/application/state.rs": {
+    "mtime": 1797236048.7824826,
+    "ast_hash": "5ba5508f1b8c81647ccbf650fecad98b",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/celulas/mod.rs": {
+    "mtime": 1797235725.8607118,
+    "ast_hash": "bfb10477e7dedccea76706f462729d5e",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/ebd/mod.rs": {
+    "mtime": 1797235725.820575,
+    "ast_hash": "becf4a145d5e572ed4dd11cdea8d1b86",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/escalas/mod.rs": {
+    "mtime": 1797235725.8980987,
+    "ast_hash": "e8ae80bd5ef4ee06f49737a73beda940",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/financeiro/mod.rs": {
+    "mtime": 1797235725.9336383,
+    "ast_hash": "f1c3387901e46eb17cfd26583df7fc4e",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/importacao/mod.rs": {
+    "mtime": 1797235725.9670668,
+    "ast_hash": "b0e3a0bcff9c75cb92b42f2036447afa",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/membros/mod.rs": {
+    "mtime": 1797235725.7773304,
+    "ast_hash": "fc3d7ba416bd82d162ccfce7be65b70c",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/mod.rs": {
+    "mtime": 1797235721.9512274,
+    "ast_hash": "1f6dddd8f8125def65bb6f6cac420be5",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/rbac/mod.rs": {
+    "mtime": 1797236048.7854831,
+    "ast_hash": "19d463da97a96a49453b34c4dcc6d58d",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/shared/context.rs": {
+    "mtime": 1797235722.0751336,
+    "ast_hash": "9bcbf49ee8626b04a36bae226b4a2680",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/shared/error.rs": {
+    "mtime": 1797236048.7884836,
+    "ast_hash": "ef57a7ba7a9c5b8300e81fd117d89cad",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/shared/mod.rs": {
+    "mtime": 1797235722.0127473,
+    "ast_hash": "60bce647980ccb374f9de1f403d454e1",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/shared/tempo.rs": {
+    "mtime": 1797236048.7914836,
+    "ast_hash": "571c4d733ba5c3e9da32d632a7e3f8cc",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/domain/shared/value_objects.rs": {
+    "mtime": 1797236048.796483,
+    "ast_hash": "31d0f86a8016376a426f31acf5901063",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/hrana/codec.rs": {
+    "mtime": 1797236048.8004863,
+    "ast_hash": "b8a4f0fe7562f07be2c589dbbb040b9c",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/hrana/db.rs": {
+    "mtime": 1797236048.8034859,
+    "ast_hash": "430c9c460803528843ce0e721698396a",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/hrana/mod.rs": {
+    "mtime": 1797235723.452042,
+    "ast_hash": "f7f4480ccbb91767a41ac78e1161c394",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/mod.rs": {
+    "mtime": 1797235723.3737173,
+    "ast_hash": "b3c2be15fdacb6dfa40ec042b1d81953",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/auth.rs": {
+    "mtime": 1797235723.687009,
+    "ast_hash": "b38cc4c9572e78cd29f6b222bb8eab63",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/celulas.rs": {
+    "mtime": 1797235725.86171,
+    "ast_hash": "de2064261907bd051ed8947585b88323",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/ebd.rs": {
+    "mtime": 1797235725.8215773,
+    "ast_hash": "eaf366e16b2c60f11d8f2acb4b445aef",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/escalas.rs": {
+    "mtime": 1797235725.8980987,
+    "ast_hash": "a2256cb5a6597722f2ace6526f39073c",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/financeiro.rs": {
+    "mtime": 1797235725.9341426,
+    "ast_hash": "fbd9f503ed6ce92269235fb946b764fa",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/idempotency.rs": {
+    "mtime": 1797236048.8074856,
+    "ast_hash": "54ab1a929625ded07966a0d3abcbf261",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/importacao.rs": {
+    "mtime": 1797235725.968066,
+    "ast_hash": "8f463f6d01e79c518d65530b3ebf59e4",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/manutencao.rs": {
+    "mtime": 1797236048.810486,
+    "ast_hash": "6fed525544ec10b43557ea2ed2c73914",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/membros.rs": {
+    "mtime": 1797235725.778775,
+    "ast_hash": "a7d5126ee3b4ab55cb1186761d77a0f1",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/sql/mod.rs": {
+    "mtime": 1797235723.623197,
+    "ast_hash": "e15a0244722ba634e1b4f98d01bedbb3",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/infrastructure/storage/mod.rs": {
+    "mtime": 1797236048.813992,
+    "ast_hash": "bf4990032f3985ee62981db1da4613e9",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/lib.rs": {
+    "mtime": 1797235721.8894737,
+    "ast_hash": "6e2240efdb35c0a70650b86c4a82057f",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/app.rs": {
+    "mtime": 1797236048.8185434,
+    "ast_hash": "4231adb69ccc756cc2d518c02fcb0d2a",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/auth/dto.rs": {
+    "mtime": 1797235724.4043186,
+    "ast_hash": "5e78c503db7234fd403e2a31f5896ac0",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/auth/mod.rs": {
+    "mtime": 1797235724.3423398,
+    "ast_hash": "626eab2b6567fee1aea717faa2f23099",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/auth/routes.rs": {
+    "mtime": 1797236048.822547,
+    "ast_hash": "ce9294a4ec65571e5706b093d22e5ec9",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/celulas/dto.rs": {
+    "mtime": 1797235725.8627105,
+    "ast_hash": "3463039336c42b343746d1fb903c7224",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/celulas/mod.rs": {
+    "mtime": 1797235725.86171,
+    "ast_hash": "626eab2b6567fee1aea717faa2f23099",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/celulas/routes.rs": {
+    "mtime": 1797235725.8637104,
+    "ast_hash": "ce7569a46e6dd16a92e58055f322edd0",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/ebd/dto.rs": {
+    "mtime": 1797235725.8225753,
+    "ast_hash": "c03b2bd4f07709fa233e1d99edab67d1",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/ebd/mod.rs": {
+    "mtime": 1797235725.8215773,
+    "ast_hash": "626eab2b6567fee1aea717faa2f23099",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/ebd/routes.rs": {
+    "mtime": 1797235725.823458,
+    "ast_hash": "ce7569a46e6dd16a92e58055f322edd0",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/escalas/dto.rs": {
+    "mtime": 1797235725.8990958,
+    "ast_hash": "a728e2fc61de9e0de0d5d0ac2c13dff2",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/escalas/mod.rs": {
+    "mtime": 1797235725.8990958,
+    "ast_hash": "626eab2b6567fee1aea717faa2f23099",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/escalas/routes.rs": {
+    "mtime": 1797235725.900097,
+    "ast_hash": "ce7569a46e6dd16a92e58055f322edd0",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/financeiro/dto.rs": {
+    "mtime": 1797235725.9351497,
+    "ast_hash": "46a4aa12cbeddb9aa9f04766817d809b",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/financeiro/mod.rs": {
+    "mtime": 1797235725.9341426,
+    "ast_hash": "626eab2b6567fee1aea717faa2f23099",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/financeiro/routes.rs": {
+    "mtime": 1797235725.9351497,
+    "ast_hash": "ce7569a46e6dd16a92e58055f322edd0",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/health.rs": {
+    "mtime": 1797235724.2019198,
+    "ast_hash": "87a30933013126e9ec5a23328cb36890",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/http.rs": {
+    "mtime": 1797236048.825547,
+    "ast_hash": "6f298d9de2d5ce6b3c3d7783a6b25537",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/importacao/dto.rs": {
+    "mtime": 1797235725.9686177,
+    "ast_hash": "26a0fe65d538d0c3e192626506f8d5c1",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/importacao/mod.rs": {
+    "mtime": 1797235725.9686177,
+    "ast_hash": "626eab2b6567fee1aea717faa2f23099",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/importacao/routes.rs": {
+    "mtime": 1797235725.9686177,
+    "ast_hash": "ce7569a46e6dd16a92e58055f322edd0",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/local_storage.rs": {
+    "mtime": 1797236048.8287127,
+    "ast_hash": "de995c5f41cd89782925afd89576a51c",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/membros/dto.rs": {
+    "mtime": 1797235725.7797775,
+    "ast_hash": "579b532e145af41ae678c2c6a4447c34",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/membros/mod.rs": {
+    "mtime": 1797235725.778775,
+    "ast_hash": "626eab2b6567fee1aea717faa2f23099",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/membros/routes.rs": {
+    "mtime": 1797235725.7797775,
+    "ast_hash": "ce7569a46e6dd16a92e58055f322edd0",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/mod.rs": {
+    "mtime": 1797235723.9552739,
+    "ast_hash": "156d98a557585ba0afe97ddd3aa7c232",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/presentation/router.rs": {
+    "mtime": 1797236048.8317957,
+    "ast_hash": "7047c257d335642f204aebd243a1dd51",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/src/testing/mod.rs": {
+    "mtime": 1797236078.149586,
+    "ast_hash": "353d248ee4ec48c4b5c5f5baca1674f1",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/tests/suite/auth.rs": {
+    "mtime": 1797236048.853362,
+    "ast_hash": "6dea4d24c660c1f136668d24ecb4d1f5",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/tests/suite/domain.rs": {
+    "mtime": 1797236048.8689866,
+    "ast_hash": "4263a8a4ceceb3a6e6e56f6972d7aef5",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/tests/suite/hrana.rs": {
+    "mtime": 1797236048.886496,
+    "ast_hash": "f5f0a8e4220d7b7cbf93568a3d07d43a",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/tests/suite/main.rs": {
+    "mtime": 1797236153.0794952,
+    "ast_hash": "bea6da0c6024a433ed32ff9e14249a32",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/tests/suite/pipeline.rs": {
+    "mtime": 1797236127.6174097,
+    "ast_hash": "de53ad65dd9b46b61e0f4b84a1ed8de8",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/tests/suite/rbac.rs": {
+    "mtime": 1797236048.9176066,
+    "ast_hash": "d6b00d800c1fc430b452ee8d52af5426",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/core/tests/suite/storage.rs": {
+    "mtime": 1797236048.939617,
+    "ast_hash": "a49099b4bcb95a9fbc4e77d52ccf1190",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/src/lib.rs": {
+    "mtime": 1797236048.9726543,
+    "ast_hash": "d21f92489acdcf61c3873056188a6607",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/src/runtime.rs": {
+    "mtime": 1797235832.2492132,
+    "ast_hash": "fec1a3e58fe9bea71d5cab3e7711acdf",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/src/storage.rs": {
+    "mtime": 1797236078.147858,
+    "ast_hash": "602729e42a9aaf75f5cdb6076c502e55",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/src/telemetry.rs": {
+    "mtime": 1797236048.9776542,
+    "ast_hash": "755ef7125ebcc7861520a32e8b7a4715",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/src/transport.rs": {
+    "mtime": 1797236048.9806578,
+    "ast_hash": "07b8ea7ff541fdc130a07800ad3926de",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/tests/auth_it.rs": {
+    "mtime": 1797236220.2967925,
+    "ast_hash": "b1f00b53ee8206311139eaa775e2965b",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/tests/common/mod.rs": {
+    "mtime": 1797236220.0986073,
+    "ast_hash": "c4f5685188ad618c62829ec25257424c",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/tests/fundacao_it.rs": {
+    "mtime": 1797236242.1461365,
+    "ast_hash": "b08858eaa251e9e3b084dbcc1703a154",
+    "semantic_hash": ""
+  },
+  "backend-rust/crates/worker/tests/migrations_it.rs": {
+    "mtime": 1797236242.1441398,
+    "ast_hash": "ebc26e35a8d281a4afc4ed2788141039",
+    "semantic_hash": ""
+  },
+  "backend-rust/migrations/0001_schema_inicial_strict.sql": {
+    "mtime": 1797235832.6197352,
+    "ast_hash": "c6b79d749f4dda8a0fcc1d7024745bf8",
+    "semantic_hash": ""
+  },
+  "backend-rust/migrations/0002_indices_e_seed_inicial.sql": {
+    "mtime": 1797235832.6994898,
+    "ast_hash": "af0ed0f43da70fbd2f69618f42dcac16",
+    "semantic_hash": ""
+  },
+  "backend-rust/migrations/0003_vinculos_e_invariantes.sql": {
+    "mtime": 1797235832.759583,
+    "ast_hash": "827e9d89a18734f425d435de734a1089",
+    "semantic_hash": ""
+  },
+  "backend-rust/package.json": {
+    "mtime": 1797235832.555834,
+    "ast_hash": "6ffef74801ea68fff1df1fe5117d328f",
+    "semantic_hash": ""
+  },
+  "backend-rust/scripts/hrana.mjs": {
+    "mtime": 1797235832.81934,
+    "ast_hash": "eb69c9e3c855b3f0606cd4724ca3790e",
+    "semantic_hash": ""
+  },
+  "backend-rust/scripts/migrate.mjs": {
+    "mtime": 1797235832.91187,
+    "ast_hash": "bd5fb9c91055e575bd3aa4d13193e199",
+    "semantic_hash": ""
+  },
+  "scripts/app-entrypoint.sh": {
+    "mtime": 1797235859.9264736,
+    "ast_hash": "3c088207b5c2cf25f58a81ec11b5d1c3",
+    "semantic_hash": ""
+  },
+  "scripts/seed-demo.mjs": {
+    "mtime": 1797235859.847259,
+    "ast_hash": "d4bb24154a7fef92f527746197393253",
+    "semantic_hash": ""
+  },
+  "docker-compose.yml": {
+    "mtime": 1797235860.0683353,
+    "ast_hash": "b23f7ba49d208d4b6a12b4e48065ff2f",
+    "semantic_hash": ""
+  },
+  "frontend-vue/placeholder/index.html": {
+    "mtime": 1797235861.0501292,
+    "ast_hash": "c13cd7f715dcdfc80492103c6c8e9d9a",
     "semantic_hash": ""
   }
 }

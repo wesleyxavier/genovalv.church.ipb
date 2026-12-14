@@ -1,0 +1,36 @@
+[package]
+# `worker` colidiria com o crate worker-rs (design D39).
+name = "genova-worker"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+# Autenticação de desenvolvimento; exige APP_ENV=dev.
+dev-auth = []
+# Fase 7: Auth0, R2 SigV4 e SMTP.
+prod-cloud = []
+
+# O adaptador só existe no alvo wasm32; no host o crate serve aos testes de integração.
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+async-trait.workspace = true
+chrono.workspace = true
+genova-core = { package = "core", path = "../core" }
+getrandom = { version = "=0.4.4", features = ["wasm_js"] }
+serde_json.workspace = true
+uuid.workspace = true
+wasm-bindgen = "=0.2.130"
+worker = "=0.9.0"
+
+[dev-dependencies]
+chrono.workspace = true
+async-trait.workspace = true
+genova-core = { package = "core", path = "../core", features = ["testing"] }
+reqwest = { version = "=0.13.5", default-features = false }
+serde_json.workspace = true
+tokio = { version = "=1.54.2", features = ["macros", "rt"] }
+uuid.workspace = true

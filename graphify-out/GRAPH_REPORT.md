@@ -1,16 +1,16 @@
 # Graph Report - mvp-gestao-eclesiastica  (2026-12-14)
 
 ## Corpus Check
-- 20 files · ~28,107 words
+- 120 files · ~47,308 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 432 nodes · 417 edges · 32 communities
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
+- 1134 nodes · 1974 edges · 82 communities (81 shown, 1 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 34 edges (avg confidence: 0.79)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e4b2a9a5`
+- Built from commit: `b0c6daf6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -47,35 +47,63 @@
 - 14. Estrutura de telas
 - 1. Visão do produto
 - 8. Módulo Notices — Comunicados
+- mod.rs
+- AppState
+- StorageError
+- Stmt
+- Router
+- AppError
+- mod.rs
+- domain.rs
+- UuidV7Gen
+- auth.rs
+- lib.rs
+- pipeline.rs
+- hrana.mjs
+- dto.rs
+- package.json
+- app-entrypoint.sh
 
 ## God Nodes (most connected - your core abstractions)
-1. `Contracts & Data Model` - 12 edges
-2. `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)` - 11 edges
-3. `Tasks: mvp-gestao-eclesiastica` - 11 edges
-4. `11. Módulos futuros` - 10 edges
-5. `ADDED Requirements` - 10 edges
-6. `Decisões assumidas` - 9 edges
-7. `Genova Church — Instruções para Agentes de IA` - 8 edges
-8. `Requirement: Sessão e chave offline` - 8 edges
-9. `ADDED Requirements` - 8 edges
-10. `Requirement: Lotes atômicos e idempotentes` - 8 edges
+1. `AppError` - 54 edges
+2. `AppState` - 40 edges
+3. `HttpRequest` - 35 edges
+4. `Router` - 33 edges
+5. `Stmt` - 32 edges
+6. `DbError` - 27 edges
+7. `StorageError` - 27 edges
+8. `HttpResponse` - 23 edges
+9. `LocalDiskStorageAdapter` - 19 edges
+10. `Route` - 19 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `stmt_e_row()` --calls--> `row()`  [INFERRED]
+  backend-rust/crates/core/tests/suite/domain.rs → backend-rust/crates/core/src/testing/mod.rs
+- `session_auth()` --calls--> `fmt_utc()`  [INFERRED]
+  backend-rust/crates/core/src/application/auth/guard.rs → backend-rust/crates/core/src/domain/shared/tempo.rs
+- `session_auth()` --calls--> `parse_utc()`  [INFERRED]
+  backend-rust/crates/core/src/application/auth/guard.rs → backend-rust/crates/core/src/domain/shared/tempo.rs
+- `executar()` --calls--> `fmt_utc()`  [INFERRED]
+  backend-rust/crates/core/src/application/rotina/mod.rs → backend-rust/crates/core/src/domain/shared/tempo.rs
+- `tabela_de_rotas_da_fundacao()` --calls--> `rotas()`  [INFERRED]
+  backend-rust/crates/core/tests/suite/pipeline.rs → backend-rust/crates/core/src/presentation/app.rs
 
-## Communities (32 total, 0 thin omitted)
+## Import Cycles
+- 1-file cycle: `backend-rust/crates/core/tests/suite/rbac.rs -> backend-rust/crates/core/tests/suite/rbac.rs`
+
+## Communities (82 total, 1 thin omitted)
 
 ### Community 0 - "PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)"
-Cohesion: 0.10
-Nodes (21): 10.1 Estrutura `docker-compose.yml` na Raiz do Projeto, 10.2 Sequência de Execução e Quality Gates (Obrigatórios para Conclusão), 10. Ambiente Local Docker & Execução Automatizada de Testes, 1. Visão Geral do Produto e Contexto Operacional, 2. Topologia de Infraestrutura (Produção Custo Zero vs. Ambiente Local Docker), 3. Requisitos Não-Funcionais de Acessibilidade (WCAG 2.2 AA), 4.1 Autenticação, Sessão e Chave Offline (Decisões A1–A8), 4.2 LGPD e Proteção de Dados Sensíveis (Decisões F1–F6) (+13 more)
+Cohesion: 0.05
+Nodes (36): App, Atendimento, chave_idempotencia(), rotas(), HandlerFuture, Option, Result, Self (+28 more)
 
 ### Community 1 - "genova-church-proposta-original.md"
 Cohesion: 0.25
 Nodes (7): 16. Estratégia de testes, 17. Indicadores de sucesso do MVP, 18. Decisões e pendências, 19. Definição final do MVP, 2. Público e atores, PRD — Genova Church, Sistema de Gestão e Relacionamento da Igreja
 
 ### Community 2 - "PRD — Genova Church"
-Cohesion: 0.10
-Nodes (18): Comandos, Convenções, Fluxo de especificação, Genova Church — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack (+10 more)
+Cohesion: 0.05
+Nodes (39): Comandos, Convenções, Fluxo de especificação, Genova Church — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack (+31 more)
 
 ### Community 3 - "11. Módulos futuros"
 Cohesion: 0.20
@@ -150,8 +178,8 @@ Cohesion: 0.07
 Nodes (29): ADDED Requirements, Delta Spec: ebd, Requirement: Chamada dominical, Requirement: Chamada offline, Requirement: Classes e matrículas, Requirement: Conflitos por Last-Write-Wins, Requirement: Folha de chamada imprimível, Requirement: Oferta pendente da classe (+21 more)
 
 ### Community 21 - "Contracts & Data Model"
-Cohesion: 0.07
-Nodes (27): Ambiente Docker, Auth e sessão, Context & Constraints, Contracts & Data Model, DbPort, Decisões assumidas, Design: mvp-gestao-eclesiastica, EBD (+19 more)
+Cohesion: 0.06
+Nodes (31): Ambiente Docker, Auth e sessão, Como um módulo entra no backend, Context & Constraints, Contracts & Data Model, Contrato com o frontend, DbPort, Decisões assumidas (+23 more)
 
 ### Community 22 - "ADDED Requirements"
 Cohesion: 0.07
@@ -193,24 +221,85 @@ Nodes (4): 1.1. Objetivo, 1.2. Problemas que pretende resolver, 1.3. Princípios
 Cohesion: 0.50
 Nodes (4): 8.1. Objetivo, 8.2. Funcionalidades, 8.3. Critérios de aceite, 8. Módulo Notices — Comunicados
 
+### Community 32 - "mod.rs"
+Cohesion: 0.06
+Nodes (54): QueryResult, HttpTransport, IdentityProviderPort, LogEvent, LogLevel, ProviderError, Option, String (+46 more)
+
+### Community 33 - "AppState"
+Cohesion: 0.06
+Nodes (46): AceitarConviteUseCase, CriarConviteUseCase, Result, Uuid, autenticar(), Credenciais, dev_auth(), Option (+38 more)
+
+### Community 34 - "StorageError"
+Cohesion: 0.08
+Nodes (36): FileStoragePort, ObjectMeta, ObjectStorePort, PresignedUrl, DateTime, String, Utc, Vec (+28 more)
+
+### Community 35 - "Stmt"
+Cohesion: 0.09
+Nodes (42): DbError, DbValue, Row, From, Into, Option, Rc, Result (+34 more)
+
+### Community 36 - "Router"
+Cohesion: 0.07
+Nodes (39): aceitar_convite(), cookie(), criar_convite(), dev_usuarios(), logout(), me(), register(), register_dev() (+31 more)
+
+### Community 37 - "AppError"
+Cohesion: 0.08
+Nodes (24): executar(), ResumoRotina, Result, AppError, FieldError, From, Into, Self (+16 more)
+
+### Community 38 - "mod.rs"
+Cohesion: 0.09
+Nodes (28): DbPort, db(), db_em(), Igreja, migrate(), migrated(), ReqwestTransport, Option (+20 more)
+
+### Community 39 - "domain.rs"
+Cohesion: 0.09
+Nodes (21): Competencia, data_iso_valida(), fmt_utc(), hoje_sao_paulo(), parse_utc(), DateTime, Option, Result (+13 more)
+
+### Community 40 - "UuidV7Gen"
+Cohesion: 0.08
+Nodes (19): Rc, Uuid, UuidV7Gen, IdempotencyOutcome, IdempotencyPort, String, ClockPort, IdPort (+11 more)
+
+### Community 41 - "auth.rs"
+Cohesion: 0.14
+Nodes (24): row(), aceite(), convite(), convite_cria_envia_e_aceita_uma_vez(), convites_desabilitados_sem_prod_cloud(), dev_auth_fora_de_dev_responde_500_sem_tocar_no_banco(), dev_auth_precedencia_e_recusas(), dev_usuarios_lista_ativos() (+16 more)
+
+### Community 42 - "lib.rs"
+Cohesion: 0.13
+Nodes (22): HranaDb, Self, String, T, converter_request(), converter_response(), dev_auth(), escolher_storage() (+14 more)
+
+### Community 43 - "pipeline.rs"
+Cohesion: 0.28
+Nodes (17): Fakes, app(), autenticacao_rbac_e_params(), chave_de_idempotencia_invalida_ou_ausente(), chave_nova_executa_e_salva_ou_libera(), chave_repetida_reutilizada_ou_em_andamento(), com_chave(), como() (+9 more)
+
+### Community 44 - "hrana.mjs"
+Cohesion: 0.31
+Nodes (9): arg(), base, column(), execute(), pipeline(), waitForHealth(), main(), PERFIS (+1 more)
+
+### Community 45 - "dto.rs"
+Cohesion: 0.60
+Nodes (4): AceitarConviteDto, CriarConviteDto, String, UsuarioDev
+
+### Community 46 - "package.json"
+Cohesion: 0.40
+Nodes (4): dependencies, wrangler, name, private
+
 ## Knowledge Gaps
-- **310 isolated node(s):** `Propósito`, `Stack`, `Comandos`, `Regras de operação`, `Fluxo de especificação` (+305 more)
+- **320 isolated node(s):** `name`, `private`, `wrangler`, `base`, `app-entrypoint.sh script` (+315 more)
   These have ≤1 connection - possible missing edges or undocumented components.
+- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)` connect `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)` to `PRD — Genova Church`?**
-  _High betweenness centrality (0.026) - this node is a cross-community bridge._
-- **Why does `11. Módulos futuros` connect `11. Módulos futuros` to `genova-church-proposta-original.md`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
-- **Why does `6. Módulo Members — Secretaria e membros` connect `6.2. Funcionalidades` to `genova-church-proposta-original.md`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
-- **What connects `Propósito`, `Stack`, `Comandos` to the rest of the system?**
-  _310 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `AppError` connect `AppError` to `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)`, `AppState`, `StorageError`, `Stmt`, `Router`, `domain.rs`?**
+  _High betweenness centrality (0.108) - this node is a cross-community bridge._
+- **Why does `AppState` connect `AppState` to `mod.rs`, `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)`, `StorageError`, `Router`, `AppError`, `mod.rs`, `UuidV7Gen`, `lib.rs`, `pipeline.rs`?**
+  _High betweenness centrality (0.060) - this node is a cross-community bridge._
+- **Why does `DbError` connect `Stmt` to `UuidV7Gen`, `mod.rs`, `AppError`, `mod.rs`?**
+  _High betweenness centrality (0.046) - this node is a cross-community bridge._
+- **What connects `name`, `private`, `wrangler` to the rest of the system?**
+  _320 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)` be split into smaller, more focused modules?**
-  _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05333333333333334 - nodes in this community are weakly interconnected._
 - **Should `PRD — Genova Church` be split into smaller, more focused modules?**
-  _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.047619047619047616 - nodes in this community are weakly interconnected._
 - **Should `Genova Church — Instruções para Agentes de IA` be split into smaller, more focused modules?**
   _Cohesion score 0.05263157894736842 - nodes in this community are weakly interconnected._

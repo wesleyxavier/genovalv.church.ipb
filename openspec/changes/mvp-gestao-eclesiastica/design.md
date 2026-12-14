@@ -265,3 +265,36 @@ A `0001` cria `_schema_migrations` na mesma transação que registra a própria 
 - **Perda de Outbox por expiração ou logout** -> D8, bloqueio de logout e itens com falha mantidos visíveis.
 - **PII em campos livres imutáveis (`descricao`, `pedidos_oracao`)** -> aviso na UI para não informar dados pessoais; risco residual aceito.
 - **Dev-auth exposto** -> trava `APP_ENV`, bind em loopback e rota `dev-usuarios` fora do build sem a feature.
+
+## Implementação da Fase 1 (backend e Docker)
+
+### Decisões novas
+- **D39 Nome do crate worker:** pacote `genova-worker`. O nome `worker` colide com o crate `worker-rs` e torna `-p worker` ambíguo. Onde este design e o PRD escrevem `-p worker`, use `-p genova-worker`. O pacote `core` (D35) compila sem renomear.
+- **D40 Features só no composition root:** `dev-auth` e `prod-cloud` existem apenas em `genova-worker`. O `core` recebe `AppConfig.dev_auth: Option<_>` e `AppState.mailer: Option<_>`. Sem `dev-auth`, o valor é `None` em tempo de compilação. `mailer = None` produz 501 nos convites.
+- **D41 Worker só em wasm32:** o adaptador tem `#![cfg(target_arch = "wasm32")]`. O clippy precisa de uma segunda execução com `--target wasm32-unknown-unknown`.
+- **D42 Banco de teste:** serviço `sqld-test` (profile `tools`, `tmpfs`, sem porta no host). `TEST_TURSO_URL=http://sqld-test:8080`. Os testes de integração rodam o `App` do `core` com `HranaDb` real e transport `reqwest`. `migrations_it` recria o banco de teste.
+- **D43 Suite única no core:** `crates/core/tests/suite/main.rs`. Cada fase adiciona `mod <modulo>;`. Vários binários de teste fazem o `llvm-cov` contar linhas cobertas como não cobertas.
+- **D44 Healthcheck do `sqld`:** a imagem não tem `curl`, `wget` nem `bash`. O healthcheck usa `perl` (`IO::Socket`). Digest validado: `sha256:6dd3eb276d9d3604e4a48ac4a999a2e267814732d57d7e94c04ba71482333a67`.
+- **D45 Matriz:** ações além do PRD §5: `Sessao` (todos, próprio), `ConviteCriar` (Admin, Secretaria), `EbdConsultar` (Admin, Secretaria, Professor: sua turma), `CelulaConsultar`, `CultoGerenciar`, `VinculoGerenciar`, `FinanceiroVerLancamentos` (Admin, Tesouraria), `Importar` (rota), `ImportarMembros` e `ImportarSaldos` (checados no handler por tipo). `MembroVerSensivel` e `MembroExportarLgpd` são `Proprio` para os perfis sem acesso global (D2).
+- **D46 Sessões no Cron:** a rotina apaga somente sessões com `device_expires_at` vencido, para não perder a chave offline (D8). O login apaga as expiradas do usuário depois de copiar a chave, na mesma transação. A renovação grava somente quando avança mais de 60 s.
+- **D47 Idempotência:** `idempotency_keys` não tem `church_id`; o isolamento é por `user_id`. O hash cobre método, caminho e corpo. Resposta 4xx é salva; 5xx libera a chave. Rotas `POST/PUT/DELETE` protegidas nascem com `Idem::Optional`.
+- **D48 Origin:** quando presente, o host de `Origin` deve ser igual ao header `Host`. Corpo não vazio exige `application/json` (exceto rota `raw_body`); violação responde 400 `ERR_JSON_INVALIDO`.
+- **D49 Timestamps:** formato canônico `YYYY-MM-DDTHH:MM:SSZ` (`fmt_utc`), comparável como texto.
+- **D50 Health:** `/api/health` executa `SELECT 1`; responde 503 sem banco.
+- **D51 Versões fixadas:** Rust 1.100.1, `worker`/`worker-build` 0.9.0, `wrangler` 4.173.1, `cargo-llvm-cov` 0.9.4, Playwright 1.66.0 (usar a mesma em `@playwright/test`).
+- **D52 `wrangler.toml`:** sem `[build]`; `worker-build` roda no `Dockerfile.dev`. `run_worker_first` inclui `/__scheduled` para testar o Cron localmente.
+
+### Contrato com o frontend
+- `Dockerfile.dev`, estágio `frontend`: com `frontend-vue/package.json`, executa `npm ci && npm run build` e copia `frontend-vue/dist`. Exige `package-lock.json`. Sem `package.json`, publica `placeholder/index.html` e `public/_headers`. Depois de criar o app Vite, apague `frontend-vue/placeholder/`.
+- CSP dos assets: `frontend-vue/public/_headers` (`style-src 'self'`, sem estilo inline).
+- `GET /api/auth/me` -> `{ usuario: { id, nome_exibicao }, perfil, permissoes: [{ acao, escopo }], indexeddb_key_b64, expires_at, device_expires_at }`. `permissoes` omite `Negado`. `acao` é o nome da variante de `Acao` (`MembroListar`).
+- `GET /api/auth/dev-usuarios` -> `{ items: [{ id, nome_exibicao, perfil }] }`. Headers dev: `X-Dev-User-Id`, `X-Dev-Profile`.
+- `POST /api/auth/logout` -> 204.
+- E2E: o service `tools` compartilha a rede do `app` (`http://localhost:8787`). Dados: `docker compose exec app node scripts/seed-demo.mjs` (ou `SEED_DEMO=true`).
+
+### Como um módulo entra no backend
+1. `presentation/<modulo>/routes.rs`: `register()` com `r.get/post/put/delete(padrao, Acao, handler)`; `.idempotency(Idem::Required)` quando obrigatório.
+2. Handler: `fn x(i: HandlerInput<'_>) -> HandlerFuture<'_> { Box::pin(async move { ... }) }`; filtrar por `i.ctx.church_id` e `i.escopo`; fora do escopo = 404.
+3. SQL em `infrastructure/sql/<modulo>.rs` (`Stmt::new(..).bind(..)`); escrita composta usa `DbPort::transaction`.
+4. Rotina diária: implementar `application/<modulo>::rotina_diaria` (já chamada para `membros` e `financeiro`).
+5. Testes: `crates/core/tests/suite/<modulo>.rs` com `testing::fakes()`; `crates/worker/tests/<modulo>_it.rs` com `common::Igreja`.

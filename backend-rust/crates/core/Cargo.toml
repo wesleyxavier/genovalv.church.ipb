@@ -1,0 +1,35 @@
+[package]
+name = "core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+autotests = false
+
+[lib]
+name = "genova_core"
+path = "src/lib.rs"
+
+[[test]]
+name = "suite"
+path = "tests/suite/main.rs"
+
+[features]
+default = []
+# Fakes reutilizados pelos testes de todas as fases.
+testing = []
+
+[dependencies]
+async-trait.workspace = true
+base64.workspace = true
+chrono.workspace = true
+futures-util.workspace = true
+hmac.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+# Auto-dependência: liga os fakes nos testes de integração do próprio crate.
+genova-self = { package = "core", path = ".", features = ["testing"] }
+futures-executor = "=0.3.34"

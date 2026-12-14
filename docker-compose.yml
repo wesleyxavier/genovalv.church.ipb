@@ -1,0 +1,98 @@
+name: genova-church-mvp
+
+# Portas publicadas somente em loopback: `dev-auth` concede Admin sem senha.
+x-sqld: &sqld
+  image: ghcr.io/tursodatabase/libsql-server:latest
+  environment:
+    SQLD_NODE: primary
+  healthcheck:
+    # A imagem não tem curl, wget nem bash; `perl` está presente (verificado).
+    test:
+      - CMD
+      - perl
+      - -MIO::Socket::INET
+      - -e
+      - >-
+        $$s = IO::Socket::INET->new(PeerAddr => "127.0.0.1:8080", Timeout => 2) or exit 1;
+        print $$s "GET /health HTTP/1.0\r\n\r\n";
+        exit(<$$s> =~ / 200 / ? 0 : 1)
+    interval: 3s
+    timeout: 3s
+    retries: 20
+
+services:
+  sqld:
+    <<: *sqld
+    ports:
+      - "${SQLD_BIND:-127.0.0.1}:${SQLD_HOST_PORT:-8080}:8080"
+    volumes:
+      - sqld_data:/var/lib/sqld
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "${APP_BIND:-127.0.0.1}:${APP_HOST_PORT:-8787}:8787"
+    depends_on:
+      sqld:
+        condition: service_healthy
+    environment:
+      APP_ENV: dev
+      TURSO_URL: http://sqld:8080
+      TURSO_AUTH_TOKEN: local-dev-token
+      DEV_AUTH_PROFILE: ${DEV_AUTH_PROFILE:-Admin}
+      DEV_AUTH_USER_ID: ${DEV_AUTH_USER_ID:-01930000-0000-7000-8000-000000000002}
+      LOCAL_STORAGE_DIR: /data/storage
+      SEED_DEMO: ${SEED_DEMO:-false}
+    volumes:
+      - local_storage:/data/storage
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8787/api/health').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+
+  # Banco descartável dos testes de integração.
+  sqld-test:
+    <<: *sqld
+    profiles: [tools]
+    tmpfs:
+      - /var/lib/sqld
+
+  # Toolchain: docker compose --profile tools run --rm tools <comando>
+  tools:
+    profiles: [tools]
+    build:
+      context: .
+      dockerfile: Dockerfile.tools
+    image: genova-church-mvp-tools:latest
+    # Mesma rede da aplicação: `localhost:8787` (contexto seguro) e nomes do compose.
+    network_mode: service:app
+    depends_on:
+      app:
+        condition: service_healthy
+      sqld-test:
+        condition: service_healthy
+    environment:
+      CARGO_TARGET_DIR: /cache/target
+      TEST_TURSO_URL: http://sqld-test:8080
+    volumes:
+      - .:/workspace
+      - cargo_registry:/usr/local/cargo/registry
+      - cargo_target:/cache/target
+      - tools_cache:/root/.cache
+      - frontend_node_modules:/workspace/frontend-vue/node_modules
+
+volumes:
+  sqld_data:
+  local_storage:
+  cargo_registry:
+  cargo_target:
+  tools_cache:
+  frontend_node_modules:

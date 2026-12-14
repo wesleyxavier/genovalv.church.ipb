@@ -1,0 +1,12 @@
+**/.git
+**/node_modules
+**/target
+**/dist
+**/build
+**/.wrangler
+**/coverage
+.env
+.env.*
+graphify-out
+docs
+openspec
