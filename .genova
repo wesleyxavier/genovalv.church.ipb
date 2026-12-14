@@ -1,0 +1,17 @@
+{
+    "generator":  "genova-new-project",
+    "generator_version":  "1.2.0",
+    "generated_at":  "2026-12-14",
+    "ai_model":  "claude-sonnet-5-5",
+    "backfill":  false,
+    "stack":  [
+                  "frontend"
+              ],
+    "spec_flow":  "openspec",
+    "docker":  false,
+    "hook":  true,
+    "remote_provider":  "github",
+    "decisions":  {
+
+                  }
+}

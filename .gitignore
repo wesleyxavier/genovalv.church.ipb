@@ -1,0 +1,27 @@
+# Rust
+target/
+build/
+.wrangler/
+.dev.vars
+
+# Node / Vue
+node_modules/
+dist/
+coverage/
+.vite/
+playwright-report/
+test-results/
+npm-debug.log*
+
+# Dados locais
+.docker-data/
+
+# Segredos locais
+.env
+.env.local
+.env.*.local
+.claude/settings.local.json
+.mcp.json
+
+worktrees/
+graphify-out/cache/

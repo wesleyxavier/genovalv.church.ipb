@@ -1,0 +1,65 @@
+name: genova-flow
+version: 1
+description: Fluxo OpenSpec completo adaptado ao ecossistema Genova (PRD check condicional, worktree em worktrees/<branch>/ com symlink/junction de graphify-out/cache, pre-commit, autorização explícita para commit/push/PR ou só push/PR em subagent, README.md e graphify update .).
+
+artifacts:
+  - id: proposal
+    description: Motivo, escopo (in/out), impacto entre repos, Docker e alinhamento com PRD (se houver)
+    generates: proposal.md
+    template: proposal.md
+    instruction: |
+      Se existir docs/*/prd/*.md no repo, LER o PRD antes de gerar proposal.md:
+      - Preencher PRD Ref (docs/<versão>/prd/<slug>.md + Spec XX) e PRD Check.
+      - Confirmar que What Changes cabe na Spec XX e NÃO invade Fora do escopo nem viola Regras Globais do PRD (se invadir, parar e pedir atualização do PRD primeiro).
+      Se NÃO existir docs/*/prd/*.md: OMITIR PRD Ref e PRD Check do proposal.md.
+      Criar proposal.md enxuto e denso para IA (sem prosa redundante).
+      Explicitar repos/módulos afetados e regra Docker se Java/Kotlin/Mobile.
+    requires: []
+
+  - id: specs
+    description: Delta specs comportamentais (ADDED / MODIFIED / REMOVED)
+    generates: specs/**/*.md
+    template: spec.md
+    instruction: |
+      Escrever apenas o delta comportamental em formato Requirement + Scenario (WHEN/THEN).
+      Se houver PRD Ref no proposal, conferir 1-para-1 que todo Dado/Quando/Então e Bordas & Erros da Spec XX virou Scenario aqui.
+      Cobrir caminho feliz e caminhos de erro/borda sem detalhes de código.
+    requires:
+      - proposal
+
+  - id: design
+    description: Decisões arquiteturais, contratos, modelo conceitual e trade-offs
+    generates: design.md
+    template: design.md
+    instruction: |
+      Registrar decisões técnicas, contratos de API/eventos, invariantes de dados e impactos.
+      Consultar graphify query e memorygraph antes de propor novos padrões.
+    requires:
+      - proposal
+
+  - id: tasks
+    description: Plano de execução Genova (Branch + Hook/Cache -> Grupos + Commits -> Testes -> Pre-PR -> PR)
+    generates: tasks.md
+    template: tasks.md
+    instruction: |
+      Gerar checklist seguindo Mandatory Workflow Genova:
+      1) ## 0. Branch: criar worktree em worktrees/<branch>/ (via openspec-worktree, base develop), MOVER (não copiar) a change e os artefatos untracked do propose para dentro do worktree deixando a branch original limpa (task 0.1b), validar hook pre-commit ativo e criar junction/symlink de graphify-out/cache (ou graphify-out se não versionado) apontando para a pasta mãe.
+      2) Grupos pequenos de implementação seguidos de subseção Commit (sessão principal: pedir autorização p/ commit+push; subagent no worktree: apenas commit local sem push).
+      3) Testes: unitários/integração + E2E de frontend (quando a change tocar frontend/UI, cobrindo os cenários WHEN/THEN de specs/). Só usar Docker nos testes se necessário (quando especificado no PRD/proposal/design ou exigido por Java/Kotlin/Mobile).
+      4) Pre-PR Checklist: README.md, graphify update . no worktree e, se houver PRD vinculado e todas as specs fecharem, atualizar Status: Implementada no docs/<versão>/prd/<slug>.md.
+      5) Create PR: sempre parar e perguntar ao usuário antes de git push + gerar PR via MCP.
+    requires:
+      - specs
+      - design
+
+apply:
+  requires:
+    - tasks
+  tracks: tasks.md
+  instruction: |
+    OBRIGATÓRIO executar todas as edições, builds, testes e commits exclusivamente dentro de worktrees/<branch>/ (PROIBIDO editar código ou dar git commit na raiz principal do repo).
+    Executar tasks sequencialmente.
+    Autorização Git:
+    - Sessão principal: nunca executar git commit, git push ou criar PR sem autorização explícita do usuário ("sim", "pode fazer", "vai lá").
+    - Subagent (isolado em worktrees/<branch>/): pode fazer commits locais por grupo no worktree; PROIBIDO executar git push ou criar PR — ao finalizar, perguntar ao usuário se pode gerar o PR.
+    Rodar build/testes via Docker apenas quando especificado no PRD/change ou exigido por Java/Kotlin/Mobile.

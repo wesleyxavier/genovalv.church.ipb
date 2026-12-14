@@ -1,0 +1,3210 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "AGENTS.md",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "agents",
+      "community": 2,
+      "norm_label": "agents.md"
+    },
+    {
+      "label": "Genova Church \u2014 Instru\u00e7\u00f5es para Agentes de IA",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "community": 6,
+      "norm_label": "genova church \u2014 instrucoes para agentes de ia"
+    },
+    {
+      "label": "Prop\u00f3sito",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "agents_prop\u00f3sito",
+      "community": 6,
+      "norm_label": "proposito"
+    },
+    {
+      "label": "Stack",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "agents_stack",
+      "community": 6,
+      "norm_label": "stack"
+    },
+    {
+      "label": "Comandos",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "agents_comandos",
+      "community": 6,
+      "norm_label": "comandos"
+    },
+    {
+      "label": "Regras de opera\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "agents_regras_de_opera\u00e7\u00e3o",
+      "community": 6,
+      "norm_label": "regras de operacao"
+    },
+    {
+      "label": "Fluxo de especifica\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "agents_fluxo_de_especifica\u00e7\u00e3o",
+      "community": 6,
+      "norm_label": "fluxo de especificacao"
+    },
+    {
+      "label": "Conven\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "agents_conven\u00e7\u00f5es",
+      "community": 6,
+      "norm_label": "convencoes"
+    },
+    {
+      "label": "Restri\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "agents_restri\u00e7\u00f5es",
+      "community": 6,
+      "norm_label": "restricoes"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme",
+      "community": 2,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Genova Church",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme_genova_church",
+      "community": 2,
+      "norm_label": "genova church"
+    },
+    {
+      "label": "Objetivo",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "readme_objetivo",
+      "community": 2,
+      "norm_label": "objetivo"
+    },
+    {
+      "label": "Stack",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "readme_stack",
+      "community": 2,
+      "norm_label": "stack"
+    },
+    {
+      "label": "Como executar",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "readme_como_executar",
+      "community": 2,
+      "norm_label": "como executar"
+    },
+    {
+      "label": "Regras de dom\u00ednio",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "readme_regras_de_dom\u00ednio",
+      "community": 2,
+      "norm_label": "regras de dominio"
+    },
+    {
+      "label": "genova-church-proposta-original.md",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original",
+      "community": 1,
+      "norm_label": "genova-church-proposta-original.md"
+    },
+    {
+      "label": "PRD \u2014 Genova Church",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_prd_genova_church",
+      "community": 1,
+      "norm_label": "prd \u2014 genova church"
+    },
+    {
+      "label": "Sistema de Gest\u00e3o e Relacionamento da Igreja",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L2",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_sistema_de_gest\u00e3o_e_relacionamento_da_igreja",
+      "community": 1,
+      "norm_label": "sistema de gestao e relacionamento da igreja"
+    },
+    {
+      "label": "1. Vis\u00e3o do produto",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_1_vis\u00e3o_do_produto",
+      "community": 1,
+      "norm_label": "1. visao do produto"
+    },
+    {
+      "label": "1.1. Objetivo",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_1_1_objetivo",
+      "community": 1,
+      "norm_label": "1.1. objetivo"
+    },
+    {
+      "label": "1.2. Problemas que pretende resolver",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_1_2_problemas_que_pretende_resolver",
+      "community": 1,
+      "norm_label": "1.2. problemas que pretende resolver"
+    },
+    {
+      "label": "1.3. Princ\u00edpios do produto",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_1_3_princ\u00edpios_do_produto",
+      "community": 1,
+      "norm_label": "1.3. principios do produto"
+    },
+    {
+      "label": "2. P\u00fablico e atores",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_2_p\u00fablico_e_atores",
+      "community": 1,
+      "norm_label": "2. publico e atores"
+    },
+    {
+      "label": "3. Escopo do produto",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L63",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_3_escopo_do_produto",
+      "community": 17,
+      "norm_label": "3. escopo do produto"
+    },
+    {
+      "label": "3.1. MVP \u2014 primeira vers\u00e3o",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_3_1_mvp_primeira_vers\u00e3o",
+      "community": 17,
+      "norm_label": "3.1. mvp \u2014 primeira versao"
+    },
+    {
+      "label": "Fora do MVP",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L77",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_fora_do_mvp",
+      "community": 17,
+      "norm_label": "fora do mvp"
+    },
+    {
+      "label": "3.2. Crit\u00e9rio de conclus\u00e3o do MVP",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_3_2_crit\u00e9rio_de_conclus\u00e3o_do_mvp",
+      "community": 17,
+      "norm_label": "3.2. criterio de conclusao do mvp"
+    },
+    {
+      "label": "4. Identidade visual e experi\u00eancia",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L108",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_4_identidade_visual_e_experi\u00eancia",
+      "community": 18,
+      "norm_label": "4. identidade visual e experiencia"
+    },
+    {
+      "label": "4.1. Dire\u00e7\u00e3o visual",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L110",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_4_1_dire\u00e7\u00e3o_visual",
+      "community": 18,
+      "norm_label": "4.1. direcao visual"
+    },
+    {
+      "label": "Paleta inicial",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L116",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_paleta_inicial",
+      "community": 18,
+      "norm_label": "paleta inicial"
+    },
+    {
+      "label": "4.2. Regras de experi\u00eancia",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L141",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_4_2_regras_de_experi\u00eancia",
+      "community": 18,
+      "norm_label": "4.2. regras de experiencia"
+    },
+    {
+      "label": "5. M\u00f3dulo de autentica\u00e7\u00e3o e usu\u00e1rios",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L153",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_5_m\u00f3dulo_de_autentica\u00e7\u00e3o_e_usu\u00e1rios",
+      "community": 7,
+      "norm_label": "5. modulo de autenticacao e usuarios"
+    },
+    {
+      "label": "5.1. Objetivo",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L157",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_5_1_objetivo",
+      "community": 7,
+      "norm_label": "5.1. objetivo"
+    },
+    {
+      "label": "5.2. Cadastro inicial",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L161",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_5_2_cadastro_inicial",
+      "community": 7,
+      "norm_label": "5.2. cadastro inicial"
+    },
+    {
+      "label": "Entidade Membro",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L169",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_entidade_membro",
+      "community": 7,
+      "norm_label": "entidade membro"
+    },
+    {
+      "label": "Entidade Usu\u00e1rio",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L183",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_entidade_usu\u00e1rio",
+      "community": 7,
+      "norm_label": "entidade usuario"
+    },
+    {
+      "label": "5.3. Fluxo de primeiro acesso",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L199",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_5_3_fluxo_de_primeiro_acesso",
+      "community": 7,
+      "norm_label": "5.3. fluxo de primeiro acesso"
+    },
+    {
+      "label": "5.4. Funcionalidades",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L215",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_5_4_funcionalidades",
+      "community": 7,
+      "norm_label": "5.4. funcionalidades"
+    },
+    {
+      "label": "5.5. Crit\u00e9rios de aceite",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L227",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_5_5_crit\u00e9rios_de_aceite",
+      "community": 7,
+      "norm_label": "5.5. criterios de aceite"
+    },
+    {
+      "label": "6. M\u00f3dulo Members \u2014 Secretaria e membros",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L247",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_6_m\u00f3dulo_members_secretaria_e_membros",
+      "community": 5,
+      "norm_label": "6. modulo members \u2014 secretaria e membros"
+    },
+    {
+      "label": "6.1. Objetivo",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L251",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_6_1_objetivo",
+      "community": 5,
+      "norm_label": "6.1. objetivo"
+    },
+    {
+      "label": "6.2. Funcionalidades",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L255",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_6_2_funcionalidades",
+      "community": 5,
+      "norm_label": "6.2. funcionalidades"
+    },
+    {
+      "label": "Cadastro",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L257",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_cadastro",
+      "community": 5,
+      "norm_label": "cadastro"
+    },
+    {
+      "label": "Listagem",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L266",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_listagem",
+      "community": 5,
+      "norm_label": "listagem"
+    },
+    {
+      "label": "Fam\u00edlia",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L275",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_fam\u00edlia",
+      "community": 5,
+      "norm_label": "familia"
+    },
+    {
+      "label": "Importa\u00e7\u00e3o CSV",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L281",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_importa\u00e7\u00e3o_csv",
+      "community": 5,
+      "norm_label": "importacao csv"
+    },
+    {
+      "label": "Exporta\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L303",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_exporta\u00e7\u00e3o",
+      "community": 5,
+      "norm_label": "exportacao"
+    },
+    {
+      "label": "6.3. Crit\u00e9rios de aceite",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L308",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_6_3_crit\u00e9rios_de_aceite",
+      "community": 5,
+      "norm_label": "6.3. criterios de aceite"
+    },
+    {
+      "label": "7. Portal do membro",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L328",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_7_portal_do_membro",
+      "community": 15,
+      "norm_label": "7. portal do membro"
+    },
+    {
+      "label": "7.1. Objetivo",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L332",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_7_1_objetivo",
+      "community": 15,
+      "norm_label": "7.1. objetivo"
+    },
+    {
+      "label": "7.2. Painel inicial",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L336",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_7_2_painel_inicial",
+      "community": 15,
+      "norm_label": "7.2. painel inicial"
+    },
+    {
+      "label": "7.3. Perfil",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L348",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_7_3_perfil",
+      "community": 15,
+      "norm_label": "7.3. perfil"
+    },
+    {
+      "label": "7.4. Crit\u00e9rios de aceite",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L358",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_7_4_crit\u00e9rios_de_aceite",
+      "community": 15,
+      "norm_label": "7.4. criterios de aceite"
+    },
+    {
+      "label": "8. M\u00f3dulo Notices \u2014 Comunicados",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L370",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_8_m\u00f3dulo_notices_comunicados",
+      "community": 1,
+      "norm_label": "8. modulo notices \u2014 comunicados"
+    },
+    {
+      "label": "8.1. Objetivo",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L374",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_8_1_objetivo",
+      "community": 1,
+      "norm_label": "8.1. objetivo"
+    },
+    {
+      "label": "8.2. Funcionalidades",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L378",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_8_2_funcionalidades",
+      "community": 1,
+      "norm_label": "8.2. funcionalidades"
+    },
+    {
+      "label": "8.3. Crit\u00e9rios de aceite",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L408",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_8_3_crit\u00e9rios_de_aceite",
+      "community": 1,
+      "norm_label": "8.3. criterios de aceite"
+    },
+    {
+      "label": "9. M\u00f3dulo Events \u2014 Agenda e eventos",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L420",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_9_m\u00f3dulo_events_agenda_e_eventos",
+      "community": 16,
+      "norm_label": "9. modulo events \u2014 agenda e eventos"
+    },
+    {
+      "label": "9.1. Objetivo",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L424",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_9_1_objetivo",
+      "community": 16,
+      "norm_label": "9.1. objetivo"
+    },
+    {
+      "label": "9.2. Funcionalidades",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L428",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_9_2_funcionalidades",
+      "community": 16,
+      "norm_label": "9.2. funcionalidades"
+    },
+    {
+      "label": "9.3. Regras",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L453",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_9_3_regras",
+      "community": 16,
+      "norm_label": "9.3. regras"
+    },
+    {
+      "label": "9.4. Crit\u00e9rios de aceite",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L461",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_9_4_crit\u00e9rios_de_aceite",
+      "community": 16,
+      "norm_label": "9.4. criterios de aceite"
+    },
+    {
+      "label": "10. Administra\u00e7\u00e3o e permiss\u00f5es",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L477",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_10_administra\u00e7\u00e3o_e_permiss\u00f5es",
+      "community": 13,
+      "norm_label": "10. administracao e permissoes"
+    },
+    {
+      "label": "10.1. Objetivo",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L481",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_10_1_objetivo",
+      "community": 13,
+      "norm_label": "10.1. objetivo"
+    },
+    {
+      "label": "10.2. Perfis iniciais",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L485",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_10_2_perfis_iniciais",
+      "community": 13,
+      "norm_label": "10.2. perfis iniciais"
+    },
+    {
+      "label": "10.3. Regras",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L495",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_10_3_regras",
+      "community": 13,
+      "norm_label": "10.3. regras"
+    },
+    {
+      "label": "10.4. Auditoria",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L504",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_10_4_auditoria",
+      "community": 13,
+      "norm_label": "10.4. auditoria"
+    },
+    {
+      "label": "11. M\u00f3dulos futuros",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L519",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "community": 3,
+      "norm_label": "11. modulos futuros"
+    },
+    {
+      "label": "11.1. Sunday School \u2014 EBD",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L523",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_1_sunday_school_ebd",
+      "community": 3,
+      "norm_label": "11.1. sunday school \u2014 ebd"
+    },
+    {
+      "label": "11.2. Finance \u2014 Financeiro",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L546",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_2_finance_financeiro",
+      "community": 3,
+      "norm_label": "11.2. finance \u2014 financeiro"
+    },
+    {
+      "label": "11.3. Cell Groups \u2014 C\u00e9lulas",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L590",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_3_cell_groups_c\u00e9lulas",
+      "community": 3,
+      "norm_label": "11.3. cell groups \u2014 celulas"
+    },
+    {
+      "label": "11.4. Pastoral",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L602",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_4_pastoral",
+      "community": 3,
+      "norm_label": "11.4. pastoral"
+    },
+    {
+      "label": "11.5. Diaconia",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L613",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_5_diaconia",
+      "community": 3,
+      "norm_label": "11.5. diaconia"
+    },
+    {
+      "label": "11.6. Worship \u2014 Louvor",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L624",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_6_worship_louvor",
+      "community": 3,
+      "norm_label": "11.6. worship \u2014 louvor"
+    },
+    {
+      "label": "11.7. Media \u2014 M\u00eddia",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L636",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_7_media_m\u00eddia",
+      "community": 3,
+      "norm_label": "11.7. media \u2014 midia"
+    },
+    {
+      "label": "11.8. Inventory \u2014 Patrim\u00f4nio",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L646",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_8_inventory_patrim\u00f4nio",
+      "community": 3,
+      "norm_label": "11.8. inventory \u2014 patrimonio"
+    },
+    {
+      "label": "11.9. Outros m\u00f3dulos poss\u00edveis",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L658",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_11_9_outros_m\u00f3dulos_poss\u00edveis",
+      "community": 3,
+      "norm_label": "11.9. outros modulos possiveis"
+    },
+    {
+      "label": "12. Requisitos n\u00e3o funcionais",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L673",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_12_requisitos_n\u00e3o_funcionais",
+      "community": 11,
+      "norm_label": "12. requisitos nao funcionais"
+    },
+    {
+      "label": "12.1. Seguran\u00e7a",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L675",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_12_1_seguran\u00e7a",
+      "community": 11,
+      "norm_label": "12.1. seguranca"
+    },
+    {
+      "label": "12.2. LGPD",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L687",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_12_2_lgpd",
+      "community": 11,
+      "norm_label": "12.2. lgpd"
+    },
+    {
+      "label": "12.3. Desempenho",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L702",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_12_3_desempenho",
+      "community": 11,
+      "norm_label": "12.3. desempenho"
+    },
+    {
+      "label": "12.4. Responsividade",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L710",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_12_4_responsividade",
+      "community": 11,
+      "norm_label": "12.4. responsividade"
+    },
+    {
+      "label": "12.5. Disponibilidade e recupera\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L720",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_12_5_disponibilidade_e_recupera\u00e7\u00e3o",
+      "community": 11,
+      "norm_label": "12.5. disponibilidade e recuperacao"
+    },
+    {
+      "label": "13. Arquitetura proposta",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L730",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_13_arquitetura_proposta",
+      "community": 14,
+      "norm_label": "13. arquitetura proposta"
+    },
+    {
+      "label": "13.1. Estrat\u00e9gia",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L732",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_13_1_estrat\u00e9gia",
+      "community": 14,
+      "norm_label": "13.1. estrategia"
+    },
+    {
+      "label": "13.2. Tecnologias",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L748",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_13_2_tecnologias",
+      "community": 14,
+      "norm_label": "13.2. tecnologias"
+    },
+    {
+      "label": "13.3. Organiza\u00e7\u00e3o l\u00f3gica",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L762",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_13_3_organiza\u00e7\u00e3o_l\u00f3gica",
+      "community": 14,
+      "norm_label": "13.3. organizacao logica"
+    },
+    {
+      "label": "13.4. Banco de dados",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L776",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_13_4_banco_de_dados",
+      "community": 14,
+      "norm_label": "13.4. banco de dados"
+    },
+    {
+      "label": "14. Estrutura de telas",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L801",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_14_estrutura_de_telas",
+      "community": 1,
+      "norm_label": "14. estrutura de telas"
+    },
+    {
+      "label": "\u00c1rea p\u00fablica",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L803",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_\u00e1rea_p\u00fablica",
+      "community": 1,
+      "norm_label": "area publica"
+    },
+    {
+      "label": "Portal do membro",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L809",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_portal_do_membro",
+      "community": 1,
+      "norm_label": "portal do membro"
+    },
+    {
+      "label": "\u00c1rea administrativa",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L820",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_\u00e1rea_administrativa",
+      "community": 1,
+      "norm_label": "area administrativa"
+    },
+    {
+      "label": "15. Fases de desenvolvimento",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L841",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "community": 9,
+      "norm_label": "15. fases de desenvolvimento"
+    },
+    {
+      "label": "Fase 1 \u2014 Funda\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L843",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_fase_1_funda\u00e7\u00e3o",
+      "community": 9,
+      "norm_label": "fase 1 \u2014 fundacao"
+    },
+    {
+      "label": "Fase 2 \u2014 Members",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L855",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_fase_2_members",
+      "community": 9,
+      "norm_label": "fase 2 \u2014 members"
+    },
+    {
+      "label": "Fase 3 \u2014 Portal",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L867",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_fase_3_portal",
+      "community": 9,
+      "norm_label": "fase 3 \u2014 portal"
+    },
+    {
+      "label": "Fase 4 \u2014 Comunica\u00e7\u00e3o e agenda",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L877",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_fase_4_comunica\u00e7\u00e3o_e_agenda",
+      "community": 9,
+      "norm_label": "fase 4 \u2014 comunicacao e agenda"
+    },
+    {
+      "label": "Fase 5 \u2014 Valida\u00e7\u00e3o e publica\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L887",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_fase_5_valida\u00e7\u00e3o_e_publica\u00e7\u00e3o",
+      "community": 9,
+      "norm_label": "fase 5 \u2014 validacao e publicacao"
+    },
+    {
+      "label": "Evolu\u00e7\u00f5es posteriores",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L899",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_evolu\u00e7\u00f5es_posteriores",
+      "community": 9,
+      "norm_label": "evolucoes posteriores"
+    },
+    {
+      "label": "16. Estrat\u00e9gia de testes",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L915",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_16_estrat\u00e9gia_de_testes",
+      "community": 1,
+      "norm_label": "16. estrategia de testes"
+    },
+    {
+      "label": "17. Indicadores de sucesso do MVP",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L947",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_17_indicadores_de_sucesso_do_mvp",
+      "community": 1,
+      "norm_label": "17. indicadores de sucesso do mvp"
+    },
+    {
+      "label": "18. Decis\u00f5es e pend\u00eancias",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L964",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_18_decis\u00f5es_e_pend\u00eancias",
+      "community": 1,
+      "norm_label": "18. decisoes e pendencias"
+    },
+    {
+      "label": "19. Defini\u00e7\u00e3o final do MVP",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L983",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_proposta_original_19_defini\u00e7\u00e3o_final_do_mvp",
+      "community": 1,
+      "norm_label": "19. definicao final do mvp"
+    },
+    {
+      "label": "genova-church.md",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church",
+      "community": 2,
+      "norm_label": "genova-church.md"
+    },
+    {
+      "label": "PRD \u2014 Genova Church",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_prd_genova_church",
+      "community": 2,
+      "norm_label": "prd \u2014 genova church"
+    },
+    {
+      "label": "1. Anota\u00e7\u00f5es do dono (2026-12-13)",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_1_anota\u00e7\u00f5es_do_dono_2026_12_13",
+      "community": 2,
+      "norm_label": "1. anotacoes do dono (2026-12-13)"
+    },
+    {
+      "label": "2. Decis\u00f5es fechadas",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_2_decis\u00f5es_fechadas",
+      "community": 2,
+      "norm_label": "2. decisoes fechadas"
+    },
+    {
+      "label": "3. Recorte (provis\u00f3rio)",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_3_recorte_provis\u00f3rio",
+      "community": 2,
+      "norm_label": "3. recorte (provisorio)"
+    },
+    {
+      "label": "4. Pend\u00eancias",
+      "file_type": "document",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "docs_1_0_0_prd_genova_church_4_pend\u00eancias",
+      "community": 2,
+      "norm_label": "4. pendencias"
+    },
+    {
+      "label": "genova-church.md",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church",
+      "community": 2,
+      "norm_label": "genova-church.md"
+    },
+    {
+      "label": "PRD v11.0 \u2014 Sistema de Gest\u00e3o Eclesi\u00e1stica (~300 Membros)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "community": 0,
+      "norm_label": "prd v11.0 \u2014 sistema de gestao eclesiastica (~300 membros)"
+    },
+    {
+      "label": "1. Vis\u00e3o Geral do Produto e Contexto Operacional",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_1_vis\u00e3o_geral_do_produto_e_contexto_operacional",
+      "community": 0,
+      "norm_label": "1. visao geral do produto e contexto operacional"
+    },
+    {
+      "label": "2. Topologia de Infraestrutura (Produ\u00e7\u00e3o Custo Zero vs. Ambiente Local Docker)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_2_topologia_de_infraestrutura_produ\u00e7\u00e3o_custo_zero_vs_ambiente_local_docker",
+      "community": 0,
+      "norm_label": "2. topologia de infraestrutura (producao custo zero vs. ambiente local docker)"
+    },
+    {
+      "label": "3. Requisitos N\u00e3o-Funcionais de Acessibilidade (WCAG 2.2 AA)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_3_requisitos_n\u00e3o_funcionais_de_acessibilidade_wcag_2_2_aa",
+      "community": 0,
+      "norm_label": "3. requisitos nao-funcionais de acessibilidade (wcag 2.2 aa)"
+    },
+    {
+      "label": "4. Seguran\u00e7a, Autentica\u00e7\u00e3o, Sess\u00e3o e LGPD",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_4_seguran\u00e7a_autentica\u00e7\u00e3o_sess\u00e3o_e_lgpd",
+      "community": 0,
+      "norm_label": "4. seguranca, autenticacao, sessao e lgpd"
+    },
+    {
+      "label": "4.1 Autentica\u00e7\u00e3o, Sess\u00e3o e Chave Offline (Decis\u00f5es A1\u2013A8)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_4_1_autentica\u00e7\u00e3o_sess\u00e3o_e_chave_offline_decis\u00f5es_a1_a8",
+      "community": 0,
+      "norm_label": "4.1 autenticacao, sessao e chave offline (decisoes a1\u2013a8)"
+    },
+    {
+      "label": "4.2 LGPD e Prote\u00e7\u00e3o de Dados Sens\u00edveis (Decis\u00f5es F1\u2013F6)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L68",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_4_2_lgpd_e_prote\u00e7\u00e3o_de_dados_sens\u00edveis_decis\u00f5es_f1_f6",
+      "community": 0,
+      "norm_label": "4.2 lgpd e protecao de dados sensiveis (decisoes f1\u2013f6)"
+    },
+    {
+      "label": "5. Matriz de Permiss\u00f5es RBAC (Decis\u00e3o D5)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_5_matriz_de_permiss\u00f5es_rbac_decis\u00e3o_d5",
+      "community": 0,
+      "norm_label": "5. matriz de permissoes rbac (decisao d5)"
+    },
+    {
+      "label": "6. Regras de Neg\u00f3cio e Dom\u00ednio",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L101",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_6_regras_de_neg\u00f3cio_e_dom\u00ednio",
+      "community": 0,
+      "norm_label": "6. regras de negocio e dominio"
+    },
+    {
+      "label": "6.1 Dinheiro e Datas (Decis\u00f5es D2, D3, D4)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L103",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_6_1_dinheiro_e_datas_decis\u00f5es_d2_d3_d4",
+      "community": 0,
+      "norm_label": "6.1 dinheiro e datas (decisoes d2, d3, d4)"
+    },
+    {
+      "label": "6.2 Financeiro, Fundos, Estornos e Miss\u00f5es (Decis\u00f5es E1\u2013E6)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L107",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_6_2_financeiro_fundos_estornos_e_miss\u00f5es_decis\u00f5es_e1_e6",
+      "community": 0,
+      "norm_label": "6.2 financeiro, fundos, estornos e missoes (decisoes e1\u2013e6)"
+    },
+    {
+      "label": "6.3 Escalas de Culto e Importa\u00e7\u00e3o de Legado (Decis\u00f5es C6, C7)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L121",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_6_3_escalas_de_culto_e_importa\u00e7\u00e3o_de_legado_decis\u00f5es_c6_c7",
+      "community": 0,
+      "norm_label": "6.3 escalas de culto e importacao de legado (decisoes c6, c7)"
+    },
+    {
+      "label": "7. Arquitetura do Backend em Rust (`backend-rust/`)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L129",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_7_arquitetura_do_backend_em_rust_backend_rust",
+      "community": 0,
+      "norm_label": "7. arquitetura do backend em rust (`backend-rust/`)"
+    },
+    {
+      "label": "7.1 Separa\u00e7\u00e3o de Crates (Decis\u00e3o B6 \u2014 Cobertura Unit\u00e1ria 100% Nativa)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L131",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_7_1_separa\u00e7\u00e3o_de_crates_decis\u00e3o_b6_cobertura_unit\u00e1ria_100_nativa",
+      "community": 0,
+      "norm_label": "7.1 separacao de crates (decisao b6 \u2014 cobertura unitaria 100% nativa)"
+    },
+    {
+      "label": "8. Modelagem Estrita de Banco de Dados (Turso / libSQL)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L174",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_8_modelagem_estrita_de_banco_de_dados_turso_libsql",
+      "community": 0,
+      "norm_label": "8. modelagem estrita de banco de dados (turso / libsql)"
+    },
+    {
+      "label": "8.1 Migration `0001_schema_inicial_strict.sql`",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L178",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_8_1_migration_0001_schema_inicial_strict_sql",
+      "community": 0,
+      "norm_label": "8.1 migration `0001_schema_inicial_strict.sql`"
+    },
+    {
+      "label": "8.2 Migration `0002_indices_e_seed_inicial.sql`",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L403",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_8_2_migration_0002_indices_e_seed_inicial_sql",
+      "community": 0,
+      "norm_label": "8.2 migration `0002_indices_e_seed_inicial.sql`"
+    },
+    {
+      "label": "9. Arquitetura do Frontend em Vue.js 3 (`frontend-vue/`)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L409",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_9_arquitetura_do_frontend_em_vue_js_3_frontend_vue",
+      "community": 0,
+      "norm_label": "9. arquitetura do frontend em vue.js 3 (`frontend-vue/`)"
+    },
+    {
+      "label": "10. Ambiente Local Docker & Execu\u00e7\u00e3o Automatizada de Testes",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L421",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_10_ambiente_local_docker_execu\u00e7\u00e3o_automatizada_de_testes",
+      "community": 0,
+      "norm_label": "10. ambiente local docker & execucao automatizada de testes"
+    },
+    {
+      "label": "10.1 Estrutura `docker-compose.yml` na Raiz do Projeto",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L425",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_10_1_estrutura_docker_compose_yml_na_raiz_do_projeto",
+      "community": 0,
+      "norm_label": "10.1 estrutura `docker-compose.yml` na raiz do projeto"
+    },
+    {
+      "label": "10.2 Sequ\u00eancia de Execu\u00e7\u00e3o e Quality Gates (Obrigat\u00f3rios para Conclus\u00e3o)",
+      "file_type": "document",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L467",
+      "_origin": "ast",
+      "id": "docs_11_0_0_prd_genova_church_10_2_sequ\u00eancia_de_execu\u00e7\u00e3o_e_quality_gates_obrigat\u00f3rios_para_conclus\u00e3o",
+      "community": 0,
+      "norm_label": "10.2 sequencia de execucao e quality gates (obrigatorios para conclusao)"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_design",
+      "community": 12,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design: [Change Name]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_design_design_change_name",
+      "community": 12,
+      "norm_label": "design: [change name]"
+    },
+    {
+      "label": "Context & Constraints",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_design_context_constraints",
+      "community": 12,
+      "norm_label": "context & constraints"
+    },
+    {
+      "label": "Technical Decisions",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_design_technical_decisions",
+      "community": 12,
+      "norm_label": "technical decisions"
+    },
+    {
+      "label": "Contracts & Data Model",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_design_contracts_data_model",
+      "community": 12,
+      "norm_label": "contracts & data model"
+    },
+    {
+      "label": "Risks & Mitigations",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_design_risks_mitigations",
+      "community": 12,
+      "norm_label": "risks & mitigations"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_proposal",
+      "community": 10,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal: [Change Name]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_proposal_proposal_change_name",
+      "community": 10,
+      "norm_label": "proposal: [change name]"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_proposal_why",
+      "community": 10,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_proposal_what_changes",
+      "community": 10,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Out of Scope",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_proposal_out_of_scope",
+      "community": 10,
+      "norm_label": "out of scope"
+    },
+    {
+      "label": "Capabilities & Impact",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_proposal_capabilities_impact",
+      "community": 10,
+      "norm_label": "capabilities & impact"
+    },
+    {
+      "label": "Success Criteria",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_proposal_success_criteria",
+      "community": 10,
+      "norm_label": "success criteria"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec",
+      "community": 8,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Delta Spec: [Capability Name]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec_delta_spec_capability_name",
+      "community": 8,
+      "norm_label": "delta spec: [capability name]"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec_added_requirements",
+      "community": 8,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: [Nome do requisito]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec_requirement_nome_do_requisito",
+      "community": 8,
+      "norm_label": "requirement: [nome do requisito]"
+    },
+    {
+      "label": "Scenario: [Caminho feliz]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec_scenario_caminho_feliz",
+      "community": 8,
+      "norm_label": "scenario: [caminho feliz]"
+    },
+    {
+      "label": "Scenario: [Caso de borda / erro]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec_scenario_caso_de_borda_erro",
+      "community": 8,
+      "norm_label": "scenario: [caso de borda / erro]"
+    },
+    {
+      "label": "MODIFIED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec_modified_requirements",
+      "community": 8,
+      "norm_label": "modified requirements"
+    },
+    {
+      "label": "REMOVED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_spec_removed_requirements",
+      "community": 8,
+      "norm_label": "removed requirements"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks",
+      "community": 4,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks: [Change Name]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "community": 4,
+      "norm_label": "tasks: [change name]"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_0_branch",
+      "community": 4,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. [Nome do Grupo 1]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_1_nome_do_grupo_1",
+      "community": 4,
+      "norm_label": "1. [nome do grupo 1]"
+    },
+    {
+      "label": "1.3 Commit Grupo 1",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_1_3_commit_grupo_1",
+      "community": 4,
+      "norm_label": "1.3 commit grupo 1"
+    },
+    {
+      "label": "2. [Nome do Grupo 2]",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_2_nome_do_grupo_2",
+      "community": 4,
+      "norm_label": "2. [nome do grupo 2]"
+    },
+    {
+      "label": "2.2 Commit Grupo 2",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_2_2_commit_grupo_2",
+      "community": 4,
+      "norm_label": "2.2 commit grupo 2"
+    },
+    {
+      "label": "3. Execute Tests (Unit / Integration / E2E)",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_3_execute_tests_unit_integration_e2e",
+      "community": 4,
+      "norm_label": "3. execute tests (unit / integration / e2e)"
+    },
+    {
+      "label": "4. Pre-PR Checklist",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_4_pre_pr_checklist",
+      "community": 4,
+      "norm_label": "4. pre-pr checklist"
+    },
+    {
+      "label": "5. Create PR",
+      "file_type": "document",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "openspec_schemas_genova_flow_templates_tasks_5_create_pr",
+      "community": 4,
+      "norm_label": "5. create pr"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "docs_11_0_0_prd_genova_church",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "readme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_comandos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_conven\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_fluxo_de_especifica\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_prop\u00f3sito",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_regras_de_opera\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_restri\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "agents_genova_church_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_11_0_0_prd_genova_church",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "readme_genova_church",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "readme_genova_church",
+      "target": "readme_como_executar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "readme_genova_church",
+      "target": "readme_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "readme_genova_church",
+      "target": "readme_regras_de_dom\u00ednio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "readme_genova_church",
+      "target": "readme_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L477",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_10_administra\u00e7\u00e3o_e_permiss\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L519",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L673",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_12_requisitos_n\u00e3o_funcionais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L730",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_13_arquitetura_proposta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L801",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_14_estrutura_de_telas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L841",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L915",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_16_estrat\u00e9gia_de_testes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L947",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_17_indicadores_de_sucesso_do_mvp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L964",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_18_decis\u00f5es_e_pend\u00eancias",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L983",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_19_defini\u00e7\u00e3o_final_do_mvp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_1_vis\u00e3o_do_produto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_2_p\u00fablico_e_atores",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_3_escopo_do_produto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_4_identidade_visual_e_experi\u00eancia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_5_m\u00f3dulo_de_autentica\u00e7\u00e3o_e_usu\u00e1rios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L247",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_6_m\u00f3dulo_members_secretaria_e_membros",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L328",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_7_portal_do_membro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L370",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_8_m\u00f3dulo_notices_comunicados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L420",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_9_m\u00f3dulo_events_agenda_e_eventos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_prd_genova_church",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_prd_genova_church",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_sistema_de_gest\u00e3o_e_relacionamento_da_igreja",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_1_vis\u00e3o_do_produto",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_1_1_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_1_vis\u00e3o_do_produto",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_1_2_problemas_que_pretende_resolver",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_1_vis\u00e3o_do_produto",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_1_3_princ\u00edpios_do_produto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_3_escopo_do_produto",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_3_1_mvp_primeira_vers\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_3_escopo_do_produto",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_3_2_crit\u00e9rio_de_conclus\u00e3o_do_mvp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_3_1_mvp_primeira_vers\u00e3o",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_fora_do_mvp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_4_identidade_visual_e_experi\u00eancia",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_4_1_dire\u00e7\u00e3o_visual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_4_identidade_visual_e_experi\u00eancia",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_4_2_regras_de_experi\u00eancia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_4_1_dire\u00e7\u00e3o_visual",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_paleta_inicial",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L157",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_5_m\u00f3dulo_de_autentica\u00e7\u00e3o_e_usu\u00e1rios",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_5_1_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_5_m\u00f3dulo_de_autentica\u00e7\u00e3o_e_usu\u00e1rios",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_5_2_cadastro_inicial",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L199",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_5_m\u00f3dulo_de_autentica\u00e7\u00e3o_e_usu\u00e1rios",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_5_3_fluxo_de_primeiro_acesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L215",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_5_m\u00f3dulo_de_autentica\u00e7\u00e3o_e_usu\u00e1rios",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_5_4_funcionalidades",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L227",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_5_m\u00f3dulo_de_autentica\u00e7\u00e3o_e_usu\u00e1rios",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_5_5_crit\u00e9rios_de_aceite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L169",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_5_2_cadastro_inicial",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_entidade_membro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L183",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_5_2_cadastro_inicial",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_entidade_usu\u00e1rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L251",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_m\u00f3dulo_members_secretaria_e_membros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_6_1_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L255",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_m\u00f3dulo_members_secretaria_e_membros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_6_2_funcionalidades",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L308",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_m\u00f3dulo_members_secretaria_e_membros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_6_3_crit\u00e9rios_de_aceite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L257",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_2_funcionalidades",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_cadastro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L303",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_2_funcionalidades",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_exporta\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L275",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_2_funcionalidades",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_fam\u00edlia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L281",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_2_funcionalidades",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_importa\u00e7\u00e3o_csv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L266",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_6_2_funcionalidades",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_listagem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L332",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_7_portal_do_membro",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_7_1_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L336",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_7_portal_do_membro",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_7_2_painel_inicial",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L348",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_7_portal_do_membro",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_7_3_perfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L358",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_7_portal_do_membro",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_7_4_crit\u00e9rios_de_aceite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L374",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_8_m\u00f3dulo_notices_comunicados",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_8_1_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L378",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_8_m\u00f3dulo_notices_comunicados",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_8_2_funcionalidades",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L408",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_8_m\u00f3dulo_notices_comunicados",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_8_3_crit\u00e9rios_de_aceite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L424",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_9_m\u00f3dulo_events_agenda_e_eventos",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_9_1_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L428",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_9_m\u00f3dulo_events_agenda_e_eventos",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_9_2_funcionalidades",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L453",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_9_m\u00f3dulo_events_agenda_e_eventos",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_9_3_regras",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L461",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_9_m\u00f3dulo_events_agenda_e_eventos",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_9_4_crit\u00e9rios_de_aceite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L481",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_10_administra\u00e7\u00e3o_e_permiss\u00f5es",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_10_1_objetivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L485",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_10_administra\u00e7\u00e3o_e_permiss\u00f5es",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_10_2_perfis_iniciais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L495",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_10_administra\u00e7\u00e3o_e_permiss\u00f5es",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_10_3_regras",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L504",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_10_administra\u00e7\u00e3o_e_permiss\u00f5es",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_10_4_auditoria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L523",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_1_sunday_school_ebd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L546",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_2_finance_financeiro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L590",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_3_cell_groups_c\u00e9lulas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L602",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_4_pastoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L613",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_5_diaconia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L624",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_6_worship_louvor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L636",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_7_media_m\u00eddia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L646",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_8_inventory_patrim\u00f4nio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L658",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_11_m\u00f3dulos_futuros",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_11_9_outros_m\u00f3dulos_poss\u00edveis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L675",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_12_requisitos_n\u00e3o_funcionais",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_12_1_seguran\u00e7a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L687",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_12_requisitos_n\u00e3o_funcionais",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_12_2_lgpd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L702",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_12_requisitos_n\u00e3o_funcionais",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_12_3_desempenho",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L710",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_12_requisitos_n\u00e3o_funcionais",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_12_4_responsividade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L720",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_12_requisitos_n\u00e3o_funcionais",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_12_5_disponibilidade_e_recupera\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L732",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_13_arquitetura_proposta",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_13_1_estrat\u00e9gia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L748",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_13_arquitetura_proposta",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_13_2_tecnologias",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L762",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_13_arquitetura_proposta",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_13_3_organiza\u00e7\u00e3o_l\u00f3gica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L776",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_13_arquitetura_proposta",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_13_4_banco_de_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L809",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_14_estrutura_de_telas",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_portal_do_membro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L820",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_14_estrutura_de_telas",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_\u00e1rea_administrativa",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L803",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_14_estrutura_de_telas",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_\u00e1rea_p\u00fablica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L899",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_evolu\u00e7\u00f5es_posteriores",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L843",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_fase_1_funda\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L855",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_fase_2_members",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L867",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_fase_3_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L877",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_fase_4_comunica\u00e7\u00e3o_e_agenda",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church-proposta-original.md",
+      "source_location": "L887",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_proposta_original_15_fases_de_desenvolvimento",
+      "target": "docs_1_0_0_prd_genova_church_proposta_original_fase_5_valida\u00e7\u00e3o_e_publica\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church",
+      "target": "docs_11_0_0_prd_genova_church",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church",
+      "target": "docs_1_0_0_prd_genova_church_prd_genova_church",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_prd_genova_church",
+      "target": "docs_1_0_0_prd_genova_church_1_anota\u00e7\u00f5es_do_dono_2026_12_13",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_prd_genova_church",
+      "target": "docs_1_0_0_prd_genova_church_2_decis\u00f5es_fechadas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_prd_genova_church",
+      "target": "docs_1_0_0_prd_genova_church_3_recorte_provis\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/1.0.0/prd/genova-church.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "docs_1_0_0_prd_genova_church_prd_genova_church",
+      "target": "docs_1_0_0_prd_genova_church_4_pend\u00eancias",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church",
+      "target": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_10_ambiente_local_docker_execu\u00e7\u00e3o_automatizada_de_testes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_1_vis\u00e3o_geral_do_produto_e_contexto_operacional",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_2_topologia_de_infraestrutura_produ\u00e7\u00e3o_custo_zero_vs_ambiente_local_docker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_3_requisitos_n\u00e3o_funcionais_de_acessibilidade_wcag_2_2_aa",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_4_seguran\u00e7a_autentica\u00e7\u00e3o_sess\u00e3o_e_lgpd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_5_matriz_de_permiss\u00f5es_rbac_decis\u00e3o_d5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_6_regras_de_neg\u00f3cio_e_dom\u00ednio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_7_arquitetura_do_backend_em_rust_backend_rust",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_8_modelagem_estrita_de_banco_de_dados_turso_libsql",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L409",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_prd_v11_0_sistema_de_gest\u00e3o_eclesi\u00e1stica_300_membros",
+      "target": "docs_11_0_0_prd_genova_church_9_arquitetura_do_frontend_em_vue_js_3_frontend_vue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_4_seguran\u00e7a_autentica\u00e7\u00e3o_sess\u00e3o_e_lgpd",
+      "target": "docs_11_0_0_prd_genova_church_4_1_autentica\u00e7\u00e3o_sess\u00e3o_e_chave_offline_decis\u00f5es_a1_a8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_4_seguran\u00e7a_autentica\u00e7\u00e3o_sess\u00e3o_e_lgpd",
+      "target": "docs_11_0_0_prd_genova_church_4_2_lgpd_e_prote\u00e7\u00e3o_de_dados_sens\u00edveis_decis\u00f5es_f1_f6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_6_regras_de_neg\u00f3cio_e_dom\u00ednio",
+      "target": "docs_11_0_0_prd_genova_church_6_1_dinheiro_e_datas_decis\u00f5es_d2_d3_d4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_6_regras_de_neg\u00f3cio_e_dom\u00ednio",
+      "target": "docs_11_0_0_prd_genova_church_6_2_financeiro_fundos_estornos_e_miss\u00f5es_decis\u00f5es_e1_e6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_6_regras_de_neg\u00f3cio_e_dom\u00ednio",
+      "target": "docs_11_0_0_prd_genova_church_6_3_escalas_de_culto_e_importa\u00e7\u00e3o_de_legado_decis\u00f5es_c6_c7",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L131",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_7_arquitetura_do_backend_em_rust_backend_rust",
+      "target": "docs_11_0_0_prd_genova_church_7_1_separa\u00e7\u00e3o_de_crates_decis\u00e3o_b6_cobertura_unit\u00e1ria_100_nativa",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L178",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_8_modelagem_estrita_de_banco_de_dados_turso_libsql",
+      "target": "docs_11_0_0_prd_genova_church_8_1_migration_0001_schema_inicial_strict_sql",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L403",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_8_modelagem_estrita_de_banco_de_dados_turso_libsql",
+      "target": "docs_11_0_0_prd_genova_church_8_2_migration_0002_indices_e_seed_inicial_sql",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L425",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_10_ambiente_local_docker_execu\u00e7\u00e3o_automatizada_de_testes",
+      "target": "docs_11_0_0_prd_genova_church_10_1_estrutura_docker_compose_yml_na_raiz_do_projeto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.0.0/prd/genova-church.md",
+      "source_location": "L467",
+      "weight": 1.0,
+      "source": "docs_11_0_0_prd_genova_church_10_ambiente_local_docker_execu\u00e7\u00e3o_automatizada_de_testes",
+      "target": "docs_11_0_0_prd_genova_church_10_2_sequ\u00eancia_de_execu\u00e7\u00e3o_e_quality_gates_obrigat\u00f3rios_para_conclus\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_design",
+      "target": "openspec_schemas_genova_flow_templates_design_design_change_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_design_design_change_name",
+      "target": "openspec_schemas_genova_flow_templates_design_context_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_design_design_change_name",
+      "target": "openspec_schemas_genova_flow_templates_design_contracts_data_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_design_design_change_name",
+      "target": "openspec_schemas_genova_flow_templates_design_risks_mitigations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_design_design_change_name",
+      "target": "openspec_schemas_genova_flow_templates_design_technical_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_proposal",
+      "target": "openspec_schemas_genova_flow_templates_proposal_proposal_change_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_proposal_proposal_change_name",
+      "target": "openspec_schemas_genova_flow_templates_proposal_capabilities_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_proposal_proposal_change_name",
+      "target": "openspec_schemas_genova_flow_templates_proposal_out_of_scope",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_proposal_proposal_change_name",
+      "target": "openspec_schemas_genova_flow_templates_proposal_success_criteria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_proposal_proposal_change_name",
+      "target": "openspec_schemas_genova_flow_templates_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/proposal.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_proposal_proposal_change_name",
+      "target": "openspec_schemas_genova_flow_templates_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_spec",
+      "target": "openspec_schemas_genova_flow_templates_spec_delta_spec_capability_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_spec_delta_spec_capability_name",
+      "target": "openspec_schemas_genova_flow_templates_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_spec_delta_spec_capability_name",
+      "target": "openspec_schemas_genova_flow_templates_spec_modified_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_spec_delta_spec_capability_name",
+      "target": "openspec_schemas_genova_flow_templates_spec_removed_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_spec_added_requirements",
+      "target": "openspec_schemas_genova_flow_templates_spec_requirement_nome_do_requisito",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_spec_requirement_nome_do_requisito",
+      "target": "openspec_schemas_genova_flow_templates_spec_scenario_caminho_feliz",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_spec_requirement_nome_do_requisito",
+      "target": "openspec_schemas_genova_flow_templates_spec_scenario_caso_de_borda_erro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks",
+      "target": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "target": "openspec_schemas_genova_flow_templates_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "target": "openspec_schemas_genova_flow_templates_tasks_1_nome_do_grupo_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "target": "openspec_schemas_genova_flow_templates_tasks_2_nome_do_grupo_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "target": "openspec_schemas_genova_flow_templates_tasks_3_execute_tests_unit_integration_e2e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "target": "openspec_schemas_genova_flow_templates_tasks_4_pre_pr_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_tasks_change_name",
+      "target": "openspec_schemas_genova_flow_templates_tasks_5_create_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_1_nome_do_grupo_1",
+      "target": "openspec_schemas_genova_flow_templates_tasks_1_3_commit_grupo_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/schemas/genova-flow/templates/tasks.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_schemas_genova_flow_templates_tasks_2_nome_do_grupo_2",
+      "target": "openspec_schemas_genova_flow_templates_tasks_2_2_commit_grupo_2",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
