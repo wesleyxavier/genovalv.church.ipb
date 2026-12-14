@@ -26,6 +26,9 @@ export interface OutboxItem {
 
 type Registro = OutboxItem & { payload: Cifrado }
 export type Sender = (request: OutboxRequest, idempotencyKey: string) => Promise<unknown>
+/** Chamado quando o servidor aceita um item, antes de ele sair da fila. */
+export type OuvinteEnvio = (item: OutboxItem, request: OutboxRequest, resposta: unknown) => unknown
+export type OutboxDetalhe = OutboxItem & { request: OutboxRequest }
 
 export interface OutboxDeps {
   db: DbProvider
@@ -38,12 +41,18 @@ export interface OutboxDeps {
 export class OutboxQueue {
   private emAndamento: Promise<void> | null = null
   private readonly ouvintes = new Set<() => void>()
+  private readonly ouvintesEnvio = new Set<OuvinteEnvio>()
 
   constructor(private readonly deps: OutboxDeps) {}
 
   onChange(ouvinte: () => void): () => void {
     this.ouvintes.add(ouvinte)
     return () => this.ouvintes.delete(ouvinte)
+  }
+
+  onSent(ouvinte: OuvinteEnvio): () => void {
+    this.ouvintesEnvio.add(ouvinte)
+    return () => this.ouvintesEnvio.delete(ouvinte)
   }
 
   async enqueue(type: string, request: OutboxRequest): Promise<OutboxItem> {
@@ -63,11 +72,19 @@ export class OutboxQueue {
 
   /** Itens do usuário atual, na ordem de criação. */
   async list(): Promise<OutboxItem[]> {
-    return (await this.registros()).map((registro) => {
-      const item: Partial<Registro> = { ...registro }
-      delete item.payload
-      return item as OutboxItem
-    })
+    return (await this.registros()).map(semPayload)
+  }
+
+  /** Itens com o pedido decifrado, para a tela de envios pendentes. */
+  async detalhes(): Promise<OutboxDetalhe[]> {
+    const key = this.deps.key()
+    if (!key) return []
+    return Promise.all(
+      (await this.registros()).map(async (registro) => ({
+        ...semPayload(registro),
+        request: await decryptJson<OutboxRequest>(key, registro.payload),
+      })),
+    )
   }
 
   async count(): Promise<number> {
@@ -93,16 +110,33 @@ export class OutboxQueue {
   private async enviar(sender: Sender): Promise<void> {
     const key = this.deps.key()
     if (!key) return
-    for (const registro of await this.registros()) {
-      if (registro.status !== 'pendente') continue
+    const vistos = new Set<string>()
+    // Relê a fila: um item enfileirado durante o envio entra nesta mesma rodada.
+    for (;;) {
+      const registro = (await this.registros()).find((r) => r.status === 'pendente' && !vistos.has(r.id))
+      if (!registro) return
+      vistos.add(registro.id)
       try {
-        await sender(await decryptJson<OutboxRequest>(key, registro.payload), registro.id)
+        const request = await decryptJson<OutboxRequest>(key, registro.payload)
+        const resposta = await sender(request, registro.id)
+        await this.avisarEnvio(semPayload(registro), request, resposta)
         await this.discard(registro.id)
       } catch (error) {
         // Sem rede, sessão expirada ou erro do servidor: para e tenta depois.
         if (isRetriable(error)) return
         const code = (error as { code?: string }).code ?? 'ERR_INTERNO'
         await this.salvar({ ...registro, status: 'falhou', errorCode: code })
+      }
+    }
+  }
+
+  /** Uma falha do ouvinte não devolve à fila o que o servidor já aceitou. */
+  private async avisarEnvio(item: OutboxItem, request: OutboxRequest, resposta: unknown): Promise<void> {
+    for (const ouvinte of this.ouvintesEnvio) {
+      try {
+        await ouvinte(item, request, resposta)
+      } catch {
+        // o cache local é reconstruído na próxima leitura online
       }
     }
   }
@@ -121,4 +155,10 @@ export class OutboxQueue {
   private notificar(): void {
     this.ouvintes.forEach((ouvinte) => ouvinte())
   }
+}
+
+function semPayload(registro: Registro): OutboxItem {
+  const item: Partial<Registro> = { ...registro }
+  delete item.payload
+  return item as OutboxItem
 }

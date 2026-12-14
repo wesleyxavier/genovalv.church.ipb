@@ -3,6 +3,7 @@
 
 mod auth;
 mod domain;
+mod ebd;
 mod hrana;
 mod membros;
 mod pipeline;

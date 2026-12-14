@@ -1,16 +1,16 @@
 # Graph Report - mvp-gestao-eclesiastica  (2026-12-14)
 
 ## Corpus Check
-- 239 files · ~145,287 words
+- 260 files · ~207,532 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1818 nodes · 3680 edges · 132 communities (130 shown, 2 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 58 edges (avg confidence: 0.79)
+- 2171 nodes · 4844 edges · 127 communities (125 shown, 2 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 90 edges (avg confidence: 0.79)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c455f95c`
+- Built from commit: `200d7927`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -64,7 +64,11 @@
 - package.json
 - app-entrypoint.sh
 - mod.rs
+- mod.rs
+- mod.rs
+- ebd.rs
 - membros.rs
+- dto.rs
 - dto.rs
 - devDependencies
 - useAcesso.viewmodel.ts
@@ -99,51 +103,46 @@
 - Tabs.vue
 - .header
 - mod.rs
-- FakeStorage
 - QueryResult
 - platform.rs
 - domain.rs
-- codec.rs
 - UuidV7Gen
-- RandomPort
 - ClockPort
 - FormField.vue
 - DataTable.vue
-- .find
-- Ficha
 
 ## God Nodes (most connected - your core abstractions)
-1. `AppError` - 83 edges
-2. `AppState` - 50 edges
-3. `HttpRequest` - 44 edges
-4. `Stmt` - 36 edges
-5. `Router` - 33 edges
-6. `DbError` - 31 edges
-7. `HttpResponse` - 29 edges
-8. `StorageError` - 27 edges
-9. `Session` - 25 edges
-10. `RequestContext` - 24 edges
+1. `AppError` - 114 edges
+2. `AppState` - 59 edges
+3. `HttpRequest` - 48 edges
+4. `Stmt` - 41 edges
+5. `RequestContext` - 35 edges
+6. `HttpResponse` - 34 edges
+7. `DbError` - 33 edges
+8. `Router` - 33 edges
+9. `Session` - 32 edges
+10. `Row` - 29 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Permissao` --references--> `Acao`  [EXTRACTED]
   backend-rust/crates/core/src/domain/rbac/mod.rs → frontend-vue/src/shared/session/session.ts
 - `stmt_e_row()` --calls--> `row()`  [INFERRED]
   backend-rust/crates/core/tests/suite/domain.rs → backend-rust/crates/core/src/testing/mod.rs
+- `idempotencia_executa_uma_vez()` --calls--> `req()`  [INFERRED]
+  backend-rust/crates/worker/tests/fundacao_it.rs → backend-rust/crates/core/tests/suite/ebd.rs
 - `capturar()` --references--> `Page`  [EXTRACTED]
   e2e/fixtures/test.ts → frontend-vue/src/shared/http/apiClient.ts
 - `titulo()` --references--> `Page`  [EXTRACTED]
-  e2e/specs/membros.spec.ts → frontend-vue/src/shared/http/apiClient.ts
-- `session_auth()` --calls--> `fmt_utc()`  [INFERRED]
-  backend-rust/crates/core/src/application/auth/guard.rs → backend-rust/crates/core/src/domain/shared/tempo.rs
+  e2e/specs/ebd.spec.ts → frontend-vue/src/shared/http/apiClient.ts
 
 ## Import Cycles
 - 1-file cycle: `backend-rust/crates/core/tests/suite/rbac.rs -> backend-rust/crates/core/tests/suite/rbac.rs`
 
-## Communities (132 total, 2 thin omitted)
+## Communities (127 total, 2 thin omitted)
 
 ### Community 0 - "PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)"
-Cohesion: 0.23
-Nodes (5): HttpResponse, Self, T, Value, ToString
+Cohesion: 0.12
+Nodes (9): HttpResponse, Paginacao, Result, Self, String, T, Value, Vec (+1 more)
 
 ### Community 1 - "genova-church-proposta-original.md"
 Cohesion: 0.25
@@ -227,7 +226,7 @@ Nodes (29): ADDED Requirements, Delta Spec: ebd, Requirement: Chamada dominical,
 
 ### Community 21 - "Contracts & Data Model"
 Cohesion: 0.05
-Nodes (37): Ambiente Docker, Auth e sessão, Comandos dos gates (frontend), Como adicionar um módulo no frontend, Como um módulo entra no backend, Context & Constraints, Contracts & Data Model, Contrato com o frontend (+29 more)
+Nodes (39): Ambiente Docker, Auth e sessão, Comandos dos gates (frontend), Como adicionar um módulo no frontend, Como um módulo entra no backend, Context & Constraints, Contracts & Data Model, Contrato com o frontend (+31 more)
 
 ### Community 22 - "ADDED Requirements"
 Cohesion: 0.07
@@ -270,56 +269,56 @@ Cohesion: 0.50
 Nodes (4): 8.1. Objetivo, 8.2. Funcionalidades, 8.3. Critérios de aceite, 8. Módulo Notices — Comunicados
 
 ### Community 32 - "mod.rs"
-Cohesion: 0.13
-Nodes (20): affected(), CallKind, DbCall, FakeDb, FakeMailer, FakeRandom, FakeTransport, FixedClock (+12 more)
+Cohesion: 0.16
+Nodes (19): QueryResult, affected(), CallKind, DbCall, FakeDb, FakeMailer, FakeRandom, FakeTransport (+11 more)
 
 ### Community 33 - "AppState"
-Cohesion: 0.14
-Nodes (20): rotina_diaria(), Result, AnonimizarMembroUseCase, AtualizarMembroUseCase, CadastrarMembroUseCase, DetalharMembroUseCase, ExportarDadosLgpdUseCase, InativarMembroUseCase (+12 more)
+Cohesion: 0.11
+Nodes (24): rotina_diaria(), Result, AnonimizarMembroUseCase, AtualizarMembroUseCase, CadastrarMembroUseCase, DetalharMembroUseCase, ExportarDadosLgpdUseCase, Ficha (+16 more)
 
 ### Community 34 - "StorageError"
-Cohesion: 0.09
-Nodes (32): FileStoragePort, ObjectMeta, ObjectStorePort, PresignedUrl, DateTime, String, Utc, Vec (+24 more)
+Cohesion: 0.08
+Nodes (36): FileStoragePort, ObjectMeta, ObjectStorePort, PresignedUrl, DateTime, String, Utc, Vec (+28 more)
 
 ### Community 35 - "Stmt"
-Cohesion: 0.13
-Nodes (24): DbError, DbValue, Row, From, Into, Option, Rc, Result (+16 more)
+Cohesion: 0.12
+Nodes (27): DbError, DbValue, Row, From, Into, Option, Rc, Result (+19 more)
 
 ### Community 36 - "Router"
-Cohesion: 0.26
-Nodes (7): Access, Idem, Route, Self, Acao, Handler, PublicHandler
+Cohesion: 0.18
+Nodes (11): Method, Access, Idem, Route, BTreeMap, Option, Self, String (+3 more)
 
 ### Community 37 - "AppError"
-Cohesion: 0.18
-Nodes (9): AppError, FieldError, From, Into, Self, String, Value, Vec (+1 more)
+Cohesion: 0.17
+Nodes (10): professor_invalido(), AppError, FieldError, From, Into, Self, String, Value (+2 more)
 
 ### Community 38 - "mod.rs"
-Cohesion: 0.06
-Nodes (33): DbPort, IdempotencyOutcome, IdempotencyPort, String, Rc, Result, SqlIdempotency, db() (+25 more)
+Cohesion: 0.05
+Nodes (63): DbPort, db(), db_em(), Igreja, migrate(), migrated(), ReqwestTransport, Option (+55 more)
 
 ### Community 39 - "domain.rs"
-Cohesion: 0.09
-Nodes (49): Competencia, data_iso_valida(), hoje_sao_paulo(), parse_utc(), DateTime, Option, Result, Self (+41 more)
+Cohesion: 0.18
+Nodes (32): Fakes, acao(), anonimizacao_apaga_vinculos_e_protege(), atualizacao_respeita_perfil_protegido(), atualizar(), cadastro(), cadastro_cpf_duplicado_e_falha_de_banco(), cadastro_grava_consentimento_e_nao_devolve_pii() (+24 more)
 
 ### Community 40 - "UuidV7Gen"
-Cohesion: 0.08
-Nodes (24): db, encryptedCache, outbox, ChaveIndisponivelError, Cifrado, decryptJson(), EncryptedCache, encryptJson() (+16 more)
+Cohesion: 0.09
+Nodes (17): ChaveIndisponivelError, Cifrado, decryptJson(), EncryptedCache, encryptJson(), importKey(), createDbProvider(), DbProvider (+9 more)
 
 ### Community 41 - "auth.rs"
 Cohesion: 0.20
 Nodes (17): aceite(), convite(), convite_cria_envia_e_aceita_uma_vez(), convites_desabilitados_sem_prod_cloud(), dev_auth_fora_de_dev_responde_500_sem_tocar_no_banco(), dev_auth_precedencia_e_recusas(), dev_usuarios_lista_ativos(), enviar() (+9 more)
 
 ### Community 42 - "lib.rs"
-Cohesion: 0.24
-Nodes (17): converter_request(), converter_response(), dev_auth(), escolher_storage(), fetch(), montar_estado(), Option, Rc (+9 more)
+Cohesion: 0.07
+Nodes (48): AGORA, alunos, Ambiente, classe, fakeRepo(), pacote(), pessoas, registrada() (+40 more)
 
 ### Community 43 - "pipeline.rs"
-Cohesion: 0.22
-Nodes (17): app(), autenticacao_rbac_e_params(), chave_de_idempotencia_invalida_ou_ausente(), chave_nova_executa_e_salva_ou_libera(), chave_repetida_reutilizada_ou_em_andamento(), com_chave(), como(), enviar() (+9 more)
+Cohesion: 0.35
+Nodes (14): app(), autenticacao_rbac_e_params(), chave_de_idempotencia_invalida_ou_ausente(), chave_nova_executa_e_salva_ou_libera(), chave_repetida_reutilizada_ou_em_andamento(), com_chave(), como(), enviar() (+6 more)
 
 ### Community 44 - "hrana.mjs"
-Cohesion: 0.27
-Nodes (10): arg(), base, column(), execute(), pipeline(), waitForHealth(), main(), membros (+2 more)
+Cohesion: 0.21
+Nodes (11): arg(), base, column(), execute(), pipeline(), waitForHealth(), main(), classes (+3 more)
 
 ### Community 45 - "dto.rs"
 Cohesion: 0.60
@@ -329,25 +328,41 @@ Nodes (4): AceitarConviteDto, CriarConviteDto, String, UsuarioDev
 Cohesion: 0.40
 Nodes (4): dependencies, wrangler, name, private
 
+### Community 49 - "mod.rs"
+Cohesion: 0.16
+Nodes (24): Aluno, ChamadaRegistrada, classe_visivel(), ClasseComAlunos, ConsultarChamadaUseCase, DetalharClasseUseCase, FolhaChamada, ListarClassesUseCase (+16 more)
+
+### Community 53 - "mod.rs"
+Cohesion: 0.07
+Nodes (51): Aluno, Campo, Chamada, ChamadaEntrada, Classe, ClasseDetalhe, ClasseEntrada, DadosChamada (+43 more)
+
 ### Community 57 - "mod.rs"
 Cohesion: 0.06
-Nodes (57): Acesso, Alcance, Contribuicao, DadosMembro, Exportacao, Filtro, MembroBasico, MembroCompleto (+49 more)
+Nodes (61): Acesso, Alcance, Contribuicao, DadosMembro, Exportacao, Filtro, MembroBasico, MembroCompleto (+53 more)
+
+### Community 61 - "ebd.rs"
+Cohesion: 0.08
+Nodes (27): bloqueado, route, createAppRouter(), db, encryptedCache, outbox, registrarServiceWorker(), app (+19 more)
 
 ### Community 65 - "membros.rs"
 Cohesion: 0.09
-Nodes (25): { t }, basico, completa, Exportacao, dadosDe(), formatarCpf(), formatarTelefone(), formularioDe() (+17 more)
+Nodes (22): emit, { itens, enviando, descartando, carregar, enviar, confirmarDescarte, encerrar }, { t, te }, CONTADORES, classeId, route, router, { t } (+14 more)
+
+### Community 71 - "dto.rs"
+Cohesion: 0.24
+Nodes (24): chamada_sem_chave_turma_alheia_ou_aluno_de_fora_nao_grava(), chave_nova(), codigo(), consultar_chamada_vazia_ou_registrada(), consultas_de_chamada(), corpo_chamada(), criar_e_atualizar_classe(), detalhar_traz_alunos_e_turma_alheia_nao_existe() (+16 more)
 
 ### Community 79 - "dto.rs"
-Cohesion: 0.07
-Nodes (24): createSaudeRepository(), variantes, createMembrosRepository(), VINCULOS, abas, basicos, dados, { ficha, completa, acoes, carregando, erro, aba, pendente, ciente, podeConfirmar, enviando, carregar, confirmar } (+16 more)
+Cohesion: 0.04
+Nodes (63): createAuthRepository(), createEbdRepository(), createSaudeRepository(), variantes, { t }, basico, completa, AcaoSituacao (+55 more)
 
 ### Community 82 - "devDependencies"
 Cohesion: 0.06
 Nodes (35): dependencies, vue, vue-i18n, vue-router, devDependencies, eslint, @eslint/js, eslint-plugin-vue (+27 more)
 
 ### Community 83 - "useAcesso.viewmodel.ts"
-Cohesion: 0.07
-Nodes (26): bloqueado, route, sessaoDeps, criar(), { polite, assertive }, useAcessoViewModel(), useBloqueioViewModel(), useLogoutViewModel() (+18 more)
+Cohesion: 0.12
+Nodes (13): { t }, sessaoDeps, route, router, { t, te }, { usuarios, carregando, erro, entrando, carregar, entrar }, online, { reconectando, reconectar } (+5 more)
 
 ### Community 84 - "hrana.rs"
 Cohesion: 0.11
@@ -358,56 +373,56 @@ Cohesion: 0.11
 Nodes (24): AceitarConviteUseCase, CriarConviteUseCase, Result, Uuid, autenticar(), Credenciais, dev_auth(), Option (+16 more)
 
 ### Community 86 - "value_objects.rs"
-Cohesion: 0.17
-Nodes (9): Cpf, dv_ok(), Email, MoneyCentavos, Result, Self, String, Uuid (+1 more)
+Cohesion: 0.09
+Nodes (27): Cpf, dv_ok(), Email, MoneyCentavos, Result, Self, String, Uuid (+19 more)
 
 ### Community 87 - "compilerOptions"
 Cohesion: 0.10
 Nodes (19): compilerOptions, isolatedModules, jsx, lib, module, moduleResolution, noEmit, noFallthroughCasesInSwitch (+11 more)
 
 ### Community 88 - "Router"
-Cohesion: 0.16
-Nodes (11): register(), register_dev(), register(), register(), register(), register(), register(), register() (+3 more)
+Cohesion: 0.15
+Nodes (11): register(), register(), register(), register(), health(), register(), HandlerFuture, register() (+3 more)
 
 ### Community 89 - "AppShell.vue"
-Cohesion: 0.10
-Nodes (18): barra, contraste, gaveta, itens, nome, online, perfil, route (+10 more)
+Cohesion: 0.09
+Nodes (19): barra, contraste, gaveta, itens, nome, online, perfil, route (+11 more)
 
 ### Community 90 - "session.ts"
-Cohesion: 0.13
-Nodes (23): AuthRepository, createAuthRepository(), SessaoDto, UsuarioDev, carregarSessao(), SessaoDeps, entrarComoUsuarioDev(), listarUsuariosDev() (+15 more)
+Cohesion: 0.09
+Nodes (32): AuthRepository, SessaoDto, UsuarioDev, carregarSessao(), SessaoDeps, entrarComoUsuarioDev(), listarUsuariosDev(), clear() (+24 more)
 
 ### Community 91 - "Inicio.page.vue"
-Cohesion: 0.28
-Nodes (9): SaudeRepository, EstadoSistema, verificarSistema(), InicioContexto, useInicioViewModel(), filtrarMenu(), itensDaBarraInferior(), Registry (+1 more)
+Cohesion: 0.14
+Nodes (15): SaudeRepository, EstadoSistema, verificarSistema(), InicioContexto, useInicioViewModel(), formatarDataHora(), filtrarMenu(), itensDaBarraInferior() (+7 more)
 
 ### Community 92 - "helpers.spec.ts"
 Cohesion: 0.16
-Nodes (14): enviar(), emit, id, painel, props, { t }, useFocusTrap(), destinoSeguro() (+6 more)
+Nodes (12): emit, painel, props, { t }, emit, id, painel, props (+4 more)
 
 ### Community 93 - "components.spec.ts"
-Cohesion: 0.11
-Nodes (17): i18n, createAppRouter(), registrarServiceWorker(), app, router, Destino, protegerRota(), global (+9 more)
+Cohesion: 0.12
+Nodes (14): global, i18n, emit, paginas, props, { t }, aoTeclar(), base (+6 more)
 
 ### Community 94 - "HttpRequest"
-Cohesion: 0.13
-Nodes (16): Atendimento, chave_idempotencia(), HandlerFuture, Option, Result, String, Uuid, security_headers() (+8 more)
+Cohesion: 0.17
+Nodes (13): Atendimento, chave_idempotencia(), HandlerFuture, Option, Result, String, Uuid, security_headers() (+5 more)
 
 ### Community 95 - "main.ts"
-Cohesion: 0.22
-Nodes (8): messages, registry, cores, descricoes, { nome, perfil, atalhos, sessaoAte, aparelhoAte, sistema, verificar }, { t }, tons, montarRegistry()
+Cohesion: 0.25
+Nodes (10): Competencia, data_iso_valida(), hoje_sao_paulo(), DateTime, Result, Self, String, Utc (+2 more)
 
 ### Community 96 - "AppIcon.vue"
-Cohesion: 0.20
-Nodes (9): { t }, { t }, IconName, props, tons, id, tons, route (+1 more)
+Cohesion: 0.12
+Nodes (18): { t }, { t }, ebdDeps, { classes, origem, carregando, semPacote, erro, mostrarInativas, inativas, gerencia, registra, carregar }, { t }, tons, cores, descricoes (+10 more)
 
 ### Community 97 - "Bloqueado.page.vue"
-Cohesion: 0.15
-Nodes (21): { t }, AcaoSituacao, Cadastro, Consulta, Contribuicao, DadosMembro, Ficha, FichaCompleta (+13 more)
+Cohesion: 0.30
+Nodes (14): atualizar(), consultar(), criar(), desmatricular(), detalhar(), historico(), id_do_caminho(), listar() (+6 more)
 
 ### Community 98 - "module.ts"
-Cohesion: 0.29
-Nodes (3): AppModule, RouteMeta, vue-router
+Cohesion: 0.25
+Nodes (6): IdempotencyOutcome, IdempotencyPort, String, Rc, Result, SqlIdempotency
 
 ### Community 99 - "RequestContext"
 Cohesion: 0.20
@@ -418,8 +433,8 @@ Cohesion: 0.25
 Nodes (18): anonimizar(), atualizar(), criar(), detalhar(), exportar(), filtro(), id_do_caminho(), inativar() (+10 more)
 
 ### Community 101 - "carregar-sessao.ts"
-Cohesion: 0.16
-Nodes (12): AcessoContexto, MembrosRepository, ExportacaoContexto, FichaContexto, FormContexto, ListaContexto, useMembrosListViewModel(), colunas (+4 more)
+Cohesion: 0.13
+Nodes (26): LogoutContexto, EbdDeps, ChamadaContexto, ClasseContexto, ClasseFormContexto, ClassesContexto, FolhaContexto, PendenciasContexto (+18 more)
 
 ### Community 102 - "Perfil"
 Cohesion: 0.27
@@ -430,112 +445,92 @@ Cohesion: 0.17
 Nodes (8): App, rotas(), Self, tabela_de_rotas_da_fundacao(), enviar(), requisicao(), upload(), upload_e_download_por_url_assinada()
 
 ### Community 104 - "local_storage.rs"
-Cohesion: 0.15
-Nodes (17): aceitar_convite(), cookie(), criar_convite(), dev_usuarios(), logout(), me(), HandlerFuture, String (+9 more)
+Cohesion: 0.17
+Nodes (17): aceitar_convite(), cookie(), criar_convite(), dev_usuarios(), logout(), me(), register(), register_dev() (+9 more)
 
 ### Community 105 - "test.ts"
-Cohesion: 0.17
-Nodes (11): capturar(), EVIDENCIAS, Fixtures, Perfil, test, MENU, MODULOS, cadastrar() (+3 more)
+Cohesion: 0.10
+Nodes (22): capturar(), EVIDENCIAS, Fixtures, Perfil, test, aluno(), ALUNOS, criadas (+14 more)
 
 ### Community 106 - "package.json"
 Cohesion: 0.20
 Nodes (9): devDependencies, @axe-core/playwright, @playwright/test, @types/node, name, private, scripts, test (+1 more)
-
-### Community 107 - "Drawer.vue"
-Cohesion: 0.25
-Nodes (5): { t }, emit, painel, props, { t }
 
 ### Community 108 - "executar"
 Cohesion: 0.38
 Nodes (5): executar(), ResumoRotina, Result, rotina(), Result
 
 ### Community 109 - "auth_it.rs"
-Cohesion: 0.32
-Nodes (5): cookie(), me(), String, sessao_chave_offline_e_logout(), Duration
+Cohesion: 0.28
+Nodes (6): convite_de_uso_unico(), cookie(), me(), String, sessao_chave_offline_e_logout(), Duration
 
 ### Community 110 - "App.vue"
-Cohesion: 0.28
-Nodes (20): Igreja, anonimizacao_preserva_historico(), auditorias(), cadastrar(), cadastro_cpf_unico_por_igreja_e_busca_literal(), como(), consultar(), corpo() (+12 more)
+Cohesion: 0.22
+Nodes (8): parse_utc(), Option, Self, seq_ids(), uuid_v7(), chamada_valida_limita_o_futuro_e_recusa_valores_invalidos(), retencao_por_vinculo_e_termo(), validacao_normaliza_e_acumula_erros_por_campo()
 
 ### Community 111 - "sair.ts"
-Cohesion: 0.33
-Nodes (7): clear(), count(), flush(), ResultadoSaida, sair(), SairDeps, LogoutContexto
+Cohesion: 0.11
+Nodes (36): OutboxDetalhe, OutboxItem, OutboxRequest, OuvinteEnvio, Registro, Sender, SairDeps, caminhoChamada() (+28 more)
 
 ### Community 112 - "Tabs.vue"
-Cohesion: 0.40
-Nodes (5): aoTeclar(), base, emit, lista, props
+Cohesion: 0.60
+Nodes (4): FixedClock, DateTime, Utc, Default
+
+### Community 113 - ".header"
+Cohesion: 0.50
+Nodes (3): emit, id, { t }
 
 ### Community 114 - "mod.rs"
-Cohesion: 0.25
-Nodes (17): Stmt, apagar_sessao(), criar_convite(), criar_sessao(), limpar_sessoes_expiradas(), membro_ativo(), NovaSessao, renovar_sessao() (+9 more)
-
-### Community 120 - "FakeStorage"
-Cohesion: 0.26
-Nodes (7): IdentityProviderPort, ProviderError, FakeIdentityProvider, FakeStorage, BTreeMap, Option, Result
+Cohesion: 0.27
+Nodes (16): Stmt, apagar_sessao(), criar_convite(), criar_sessao(), limpar_sessoes_expiradas(), membro_ativo(), NovaSessao, renovar_sessao() (+8 more)
 
 ### Community 121 - "QueryResult"
-Cohesion: 0.40
-Nodes (8): QueryResult, decode_result(), HranaDb<T>, Result, Value, Vec, rows(), nome()
+Cohesion: 0.25
+Nodes (13): decode_error(), decode_result(), decode_value(), encode_stmt(), encode_value(), erro_sql(), protocolo(), Result (+5 more)
 
 ### Community 122 - "platform.rs"
-Cohesion: 0.21
-Nodes (9): IdPort, LogEvent, LogLevel, Option, String, Uuid, TelemetryLogger, WorkersLogsLogger (+1 more)
+Cohesion: 0.17
+Nodes (11): IdentityProviderPort, LogEvent, LogLevel, ProviderError, Option, String, Uuid, TelemetryLogger (+3 more)
 
 ### Community 123 - "domain.rs"
 Cohesion: 0.18
 Nodes (5): competencia_usa_sao_paulo(), instante(), DateTime, Utc, stmt_e_row()
 
-### Community 124 - "codec.rs"
-Cohesion: 0.36
-Nodes (8): decode_error(), decode_value(), encode_stmt(), encode_value(), erro_sql(), protocolo(), Result, Value
-
 ### Community 125 - "UuidV7Gen"
-Cohesion: 0.38
-Nodes (5): Rc, Uuid, UuidV7Gen, seq_ids(), uuid_v7()
-
-### Community 126 - "RandomPort"
-Cohesion: 0.29
-Nodes (5): RandomPort, Vec, WorkerRandom, OsRandom, Vec
+Cohesion: 0.24
+Nodes (7): Rc, Uuid, UuidV7Gen, IdPort, RandomPort, OsRandom, Vec
 
 ### Community 127 - "ClockPort"
-Cohesion: 0.33
-Nodes (4): ClockPort, DateTime, Utc, WorkerClock
+Cohesion: 0.22
+Nodes (6): ClockPort, DateTime, Utc, Vec, WorkerClock, WorkerRandom
 
 ### Community 128 - "FormField.vue"
-Cohesion: 0.33
-Nodes (5): attrs, describedBy, gerado, id, props
+Cohesion: 0.14
+Nodes (13): tradutor, enviar(), { form, opcoes, erros, erro, carregando, salvando, carregar, salvar }, route, router, { t }, enviar(), attrs (+5 more)
 
 ### Community 129 - "DataTable.vue"
 Cohesion: 0.33
 Nodes (5): Column, props, { t }, valor(), queryString()
 
-### Community 130 - ".find"
-Cohesion: 0.70
-Nodes (3): BTreeMap, Option, String
-
-### Community 131 - "Ficha"
-Cohesion: 0.50
-Nodes (4): Ficha, MembroBasico, Vinculos, Box
-
 ## Knowledge Gaps
-- **511 isolated node(s):** `name`, `private`, `wrangler`, `base`, `EVIDENCIAS` (+506 more)
+- **553 isolated node(s):** `EbdRepository`, `name`, `private`, `wrangler`, `base` (+548 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `AppError` connect `AppError` to `AppState`, `StorageError`, `RequestContext`, `Stmt`, `routes.rs`, `domain.rs`, `local_storage.rs`, `executar`, `sessao.rs`, `value_objects.rs`, `mod.rs`, `HttpRequest`?**
-  _High betweenness centrality (0.123) - this node is a cross-community bridge._
-- **Why does `AppState` connect `AppState` to `StorageError`, `RequestContext`, `Router`, `routes.rs`, `mod.rs`, `App`, `local_storage.rs`, `domain.rs`, `lib.rs`, `executar`, `App.vue`, `sessao.rs`, `HttpRequest`, `platform.rs`, `RandomPort`, `ClockPort`?**
-  _High betweenness centrality (0.071) - this node is a cross-community bridge._
-- **Why does `Acao` connect `Router` to `session.ts`, `Inicio.page.vue`, `Perfil`, `module.ts`?**
-  _High betweenness centrality (0.061) - this node is a cross-community bridge._
-- **What connects `name`, `private`, `wrangler` to the rest of the system?**
-  _511 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `AppError` connect `AppError` to `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)`, `AppState`, `StorageError`, `RequestContext`, `Stmt`, `Bloqueado.page.vue`, `routes.rs`, `local_storage.rs`, `executar`, `mod.rs`, `sessao.rs`, `mod.rs`, `value_objects.rs`, `mod.rs`, `HttpRequest`, `main.ts`?**
+  _High betweenness centrality (0.177) - this node is a cross-community bridge._
+- **Why does `AppState` connect `AppState` to `module.ts`, `RequestContext`, `StorageError`, `Router`, `mod.rs`, `App`, `local_storage.rs`, `routes.rs`, `domain.rs`, `executar`, `mod.rs`, `sessao.rs`, `value_objects.rs`, `platform.rs`, `UuidV7Gen`, `HttpRequest`, `ClockPort`?**
+  _High betweenness centrality (0.068) - this node is a cross-community bridge._
+- **Why does `Acao` connect `Router` to `Inicio.page.vue`, `ebd.rs`, `Perfil`?**
+  _High betweenness centrality (0.054) - this node is a cross-community bridge._
+- **What connects `EbdRepository`, `name`, `private` to the rest of the system?**
+  _553 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `PRD v11.0 — Sistema de Gestão Eclesiástica (~300 Membros)` be split into smaller, more focused modules?**
+  _Cohesion score 0.12307692307692308 - nodes in this community are weakly interconnected._
 - **Should `PRD — Genova Church` be split into smaller, more focused modules?**
   _Cohesion score 0.047619047619047616 - nodes in this community are weakly interconnected._
 - **Should `Genova Church — Instruções para Agentes de IA` be split into smaller, more focused modules?**
   _Cohesion score 0.05263157894736842 - nodes in this community are weakly interconnected._
-- **Should `ADDED Requirements` be split into smaller, more focused modules?**
-  _Cohesion score 0.05405405405405406 - nodes in this community are weakly interconnected._

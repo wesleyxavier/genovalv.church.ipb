@@ -1,9 +1,10 @@
 import type { RouteRecordRaw } from 'vue-router'
-import type { AppModule, MenuItem } from '@/shared/types/module'
+import type { AppModule, MenuItem, Sincronizador } from '@/shared/types/module'
 
 export interface Registry {
   routes: RouteRecordRaw[]
   menu: MenuItem[]
+  sincronizadores: Sincronizador[]
   messages: Record<string, unknown>
 }
 
@@ -22,6 +23,7 @@ export function montarRegistry(
   return {
     routes: lista.flatMap((m) => m.routes),
     menu: lista.flatMap((m) => m.menu ?? []).sort((a, b) => a.order - b.order),
+    sincronizadores: lista.flatMap((m) => m.sincronizar ?? []),
     messages,
   }
 }

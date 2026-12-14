@@ -1,15 +1,43 @@
 import type { AppModule } from '@/shared/types/module'
 
-/** Provisório: a fase deste módulo troca o componente e acrescenta rotas. */
 export default {
   id: 'ebd',
   routes: [
     {
       path: '/ebd',
       name: 'ebd',
-      component: () => import('@/shared/components/organisms/ModuloEmBreve.page.vue'),
-      props: { icon: 'book' },
+      component: () => import('./views/Classes.page.vue'),
       meta: { titleKey: 'ebd.title', acao: 'EbdConsultar' },
+    },
+    {
+      path: '/ebd/nova',
+      name: 'ebd-nova',
+      component: () => import('./views/ClasseForm.page.vue'),
+      meta: { titleKey: 'ebd.form.tituloNova', acao: 'EbdGerenciar' },
+    },
+    {
+      path: '/ebd/:id',
+      name: 'ebd-classe',
+      component: () => import('./views/Classe.page.vue'),
+      meta: { titleKey: 'ebd.classe.title', acao: 'EbdConsultar' },
+    },
+    {
+      path: '/ebd/:id/editar',
+      name: 'ebd-editar',
+      component: () => import('./views/ClasseForm.page.vue'),
+      meta: { titleKey: 'ebd.form.tituloEditar', acao: 'EbdGerenciar' },
+    },
+    {
+      path: '/ebd/:id/chamada',
+      name: 'ebd-chamada',
+      component: () => import('./views/Chamada.page.vue'),
+      meta: { titleKey: 'ebd.chamada.title', acao: 'EbdRegistrarChamada' },
+    },
+    {
+      path: '/ebd/:id/folha',
+      name: 'ebd-folha',
+      component: () => import('./views/Folha.page.vue'),
+      meta: { titleKey: 'ebd.folha.title', acao: 'EbdConsultar' },
     },
   ],
   menu: [
@@ -22,4 +50,9 @@ export default {
       acao: 'EbdConsultar',
     },
   ],
+  // Professores abrem a aplicação com rede: as turmas já ficam guardadas para o domingo.
+  sincronizar: {
+    acao: 'EbdRegistrarChamada',
+    executar: async () => (await import('./deps')).sincronizarEbd(),
+  },
 } satisfies AppModule

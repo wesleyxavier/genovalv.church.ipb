@@ -12,10 +12,17 @@ export interface MenuItem {
   acao?: Acao
 }
 
+/** Trabalho do módulo ao abrir a aplicação e quando a conexão volta. */
+export interface Sincronizador {
+  acao: Acao
+  executar: () => Promise<unknown>
+}
+
 export interface AppModule {
   id: string
   routes: RouteRecordRaw[]
   menu?: MenuItem[]
+  sincronizar?: Sincronizador
 }
 
 declare module 'vue-router' {

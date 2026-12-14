@@ -345,3 +345,16 @@ docker compose --profile tools run --rm -w /workspace/e2e tools sh -c "npm ci &&
 - **D68 Proteções:** somente Admin altera qualquer `perfil`. A regra do último Admin é uma condição do próprio `UPDATE`, sem corrida. Inativar um inativo não recalcula a retenção. A anonimização remove também as matrículas da EBD (vínculo atual). A rotina diária anonimiza `retencao_ate < agora` em uma única transação (1 subrequest).
 - **D69 Validação:** telefone gravado somente com dígitos (10 a 13, com DDD). Códigos novos por campo: `ERR_NOME_INVALIDO`, `ERR_NOME_EXIBICAO_INVALIDO`, `ERR_TELEFONE_INVALIDO`, `ERR_DATA_BATISMO_INVALIDA`, `ERR_PERFIL_INVALIDO`, `ERR_VINCULO_INVALIDO`.
 - **D70 Telas:** o perfil do membro (mockup, tela 4) é a própria ficha, aberta por "Meu cadastro" na lista, sem item novo no menu. As abas são "Dados", "Vínculos" e "Privacidade": não há família no schema (D11), e o histórico sai pela exportação auditada. Perfis restritos veem a ficha básica sem abas.
+
+## Implementação da Fase 3 (EBD online e offline)
+
+### Decisões novas
+- **D71 Acesso:** os `GET` da EBD exigem `EbdConsultar`. O `PUT` da chamada e o `GET /api/ebd/offline-pacote` exigem `EbdRegistrarChamada`. O professor vê somente as próprias classes ativas. Quem gerencia vê as inativas pela opção "Mostrar classes inativas".
+- **D72 Professor e alunos:** qualquer membro ativo pode ser professor. A tela lista primeiro o perfil `ProfessorEBD` e avisa que o perfil é necessário para registrar a chamada no próprio celular. Alunos inativos não aparecem. Presença exige matrícula vigente (`ERR_ALUNO_NAO_MATRICULADO`).
+- **D73 Instantes em milissegundos:** o LWW da EBD usa `YYYY-MM-DDTHH:MM:SS.mmmZ` (exceção à D49), porque duas marcações podem ocorrer no mesmo segundo. O cliente grava `max(agora, último visto + 1 ms)`. O servidor limita instantes futuros ao próprio relógio. Risco aceito: um aparelho com relógio atrasado perde a disputa.
+- **D74 Snapshot completo:** o envio leva todos os alunos. Aluno nunca marcado vai como ausente no instante `1970-01-01`, e perde para qualquer marcação real. Campo numérico vai somente quando informado. Por isso, um novo salvamento substitui os itens recusados da mesma classe e data.
+- **D75 Caminho único:** todo salvamento passa pela Outbox, também on-line. A chave de idempotência nasce antes da fila. Recusa 4xx imediata volta para o formulário e o item é descartado. Recusa em segundo plano fica como "Falha no envio", com abrir, tentar de novo e descartar (conclui a pendência de tela da D59).
+- **D76 Outbox:** ganha `onSent` (atualiza o cache antes de apagar o item), `detalhes()` (lista decifrada) e releitura da fila durante o envio.
+- **D77 Sincronização:** `AppModule.sincronizar` permite que o módulo rode antes do flush quando o app abre ou volta a ficar on-line. A EBD usa o hook para baixar o pacote offline (chamadas dos últimos 35 dias) de quem tem `EbdRegistrarChamada`.
+- **D78 Oferta:** valor maior que zero cria ou atualiza a oferta `PENDENTE`; zero apaga a pendente. Oferta `CONFIRMADA` não muda, e o envio devolve `WARN_OFERTA_JA_CONFIRMADA` somente se o valor enviado for diferente.
+- **D79 Folha A4:** folha em branco para preenchimento à mão, impressa pelo navegador (D32), com alunos, cinco linhas de visitantes, totais e assinatura.

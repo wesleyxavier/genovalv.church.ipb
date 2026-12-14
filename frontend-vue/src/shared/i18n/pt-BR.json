@@ -70,6 +70,13 @@
     "ERR_COMPETENCIA_INVALIDA": "Competência inválida.",
     "ERR_COMPETENCIA_FECHADA": "A competência já foi fechada.",
     "ERR_LANCAMENTO_IMUTAVEL": "Lançamentos não podem ser alterados. Faça um estorno.",
+    "ERR_CLASSE_NOME_INVALIDO": "Informe o nome da classe, de 2 a 80 caracteres.",
+    "ERR_FAIXA_ETARIA_INVALIDA": "A faixa etária aceita até 40 caracteres.",
+    "ERR_PROFESSOR_INVALIDO": "Escolha um professor ativo.",
+    "ERR_ALUNO_INVALIDO": "O membro precisa estar ativo para ser matriculado.",
+    "ERR_ALUNO_NAO_MATRICULADO": "Um aluno marcado não está mais matriculado nesta classe.",
+    "ERR_DATA_AULA_INVALIDA": "Data da aula inválida.",
+    "ERR_DATA_AULA_FUTURA": "A data da aula não pode ser futura.",
     "ERR_CONVITE_INVALIDO": "Convite inválido ou expirado.",
     "ERR_MEMBRO_SEM_EMAIL": "O membro não tem e-mail cadastrado.",
     "ERR_ENVIO_CONVITE": "Não foi possível enviar o convite."

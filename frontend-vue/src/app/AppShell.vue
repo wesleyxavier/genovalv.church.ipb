@@ -45,8 +45,15 @@ function sairPelaGaveta() {
   void sair()
 }
 
-// Sincroniza a Outbox ao abrir a aplicação e quando a conexão volta.
-watch(online, (agora) => agora && void outbox.flush(enviarMutacao), { immediate: true })
+// Ao abrir a aplicação e quando a conexão volta: os módulos preparam os dados offline e a
+// Outbox é enviada. Os módulos vêm antes, para observarem o resultado do envio.
+async function sincronizar() {
+  for (const tarefa of registry.sincronizadores) {
+    if (session.pode(tarefa.acao)) await tarefa.executar().catch(() => undefined)
+  }
+  await outbox.flush(enviarMutacao)
+}
+watch(online, (agora) => agora && void sincronizar(), { immediate: true })
 </script>
 
 <template>

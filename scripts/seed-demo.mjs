@@ -69,4 +69,34 @@ await pipeline(
     ),
   ),
 )
-console.log(`seed-demo: ${usuarios.length} usuarios e ${membros.length} membros ficticios garantidos`)
+// Classes fictícias da EBD. A primeira é do usuário Professor da EBD.
+const membro = (n) => `01930000-0000-7000-8000-0000000002${n}`
+const faixa = (de, ate) => Array.from({ length: ate - de + 1 }, (_, i) => de + i).filter((n) => n % 11 !== 0)
+export const classes = [
+  { n: 1, nome: 'Adultos', faixa: '18 a 60 anos', professor: usuarios[2].id, alunos: faixa(10, 17) },
+  { n: 2, nome: 'Jovens', faixa: '13 a 17 anos', professor: usuarios[0].id, alunos: faixa(18, 23) },
+  { n: 3, nome: 'Crianças', faixa: '6 a 12 anos', professor: membro(24), alunos: faixa(25, 29) },
+].map((c) => ({ ...c, id: `01930000-0000-7000-8000-00000000030${c.n}` }))
+
+await pipeline(
+  classes.map((c) =>
+    execute(
+      `INSERT OR IGNORE INTO ebd_classes (id, church_id, nome, faixa_etaria, professor_id, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?)`,
+      [c.id, CHURCH_ID, c.nome, c.faixa, c.professor, AT, AT],
+    ),
+  ),
+)
+await pipeline(
+  classes.flatMap((c) =>
+    c.alunos.map((n) =>
+      execute(
+        `INSERT OR IGNORE INTO ebd_matriculas (classe_id, membro_id, church_id, created_at) VALUES (?, ?, ?, ?)`,
+        [c.id, membro(n), CHURCH_ID, AT],
+      ),
+    ),
+  ),
+)
+console.log(
+  `seed-demo: ${usuarios.length} usuarios, ${membros.length} membros e ${classes.length} classes ficticios garantidos`,
+)

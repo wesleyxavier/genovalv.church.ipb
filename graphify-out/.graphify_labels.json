@@ -119,16 +119,11 @@
   "117": "playwright.config.ts",
   "118": "eslint.config.js",
   "119": "sw.template.js",
-  "120": "FakeStorage",
   "121": "QueryResult",
   "122": "platform.rs",
   "123": "domain.rs",
-  "124": "codec.rs",
   "125": "UuidV7Gen",
-  "126": "RandomPort",
   "127": "ClockPort",
   "128": "FormField.vue",
-  "129": "DataTable.vue",
-  "130": ".find",
-  "131": "Ficha"
+  "129": "DataTable.vue"
 }

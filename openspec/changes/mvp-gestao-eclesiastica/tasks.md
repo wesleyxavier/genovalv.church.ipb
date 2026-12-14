@@ -45,13 +45,13 @@
 - [x] 2.8 Commit local `feat(membros): ...` (sem push)
 
 ## 3. Fase 3 - EBD online e offline (spec `ebd`)
-- [ ] 3.1 Domain e SQL de classes, matrículas, chamada com LWW por campo e oferta pendente
-- [ ] 3.2 Use cases e rotas, incluindo `offline-pacote` e `Idempotency-Key` obrigatória
-- [ ] 3.3 Frontend: cards de classes, matrículas, chamada, estado offline, itens falhos, folha A4
-- [ ] 3.4 Integrar chamada com cache cifrado e Outbox; sincronizar no evento `online`
-- [ ] 3.5 Testes unitários, integração (LWW, transação, oferta confirmada) e Vitest 100%
-- [ ] 3.6 E2E `ebd.spec.ts`: offline e sync sem duplicar, F5 offline, logout bloqueado, IndexedDB sem texto claro, `axe`, screenshots `ebd-*`
-- [ ] 3.7 Commit local `feat(ebd): ...` (sem push)
+- [x] 3.1 Domain e SQL de classes, matrículas, chamada com LWW por campo e oferta pendente
+- [x] 3.2 Use cases e rotas, incluindo `offline-pacote` e `Idempotency-Key` obrigatória
+- [x] 3.3 Frontend: cards de classes, matrículas, chamada, estado offline, itens falhos, folha A4
+- [x] 3.4 Integrar chamada com cache cifrado e Outbox; sincronizar no evento `online`
+- [x] 3.5 Testes unitários, integração (LWW, transação, oferta confirmada) e Vitest 100%
+- [x] 3.6 E2E `ebd.spec.ts`: offline e sync sem duplicar, F5 offline, logout bloqueado, IndexedDB sem texto claro, `axe`, screenshots `ebd-*`
+- [x] 3.7 Commit local `feat(ebd): ...` (sem push)
 
 ## 4. Fase 4 - Escalas e Células (specs `escalas`, `celulas`)
 - [ ] 4.1 Domain `Culto`, `EscalaItem`, `ConflitoEscalaPolicy`, SQL com inserção condicional e vínculos de ministério

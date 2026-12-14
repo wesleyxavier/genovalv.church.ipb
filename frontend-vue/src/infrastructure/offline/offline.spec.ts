@@ -123,4 +123,32 @@ describe('OutboxQueue', () => {
     await expect(outbox.enqueue('a', pedido)).rejects.toBeInstanceOf(ChaveIndisponivelError)
     expect(await outbox.count()).toBe(1)
   })
+
+  it('entrega a resposta aos ouvintes e decifra os itens', async () => {
+    const outbox = fila()
+    const item = await outbox.enqueue('a', pedido)
+    expect(await outbox.detalhes()).toEqual([{ ...item, request: pedido }])
+    const ouvinte = vi.fn()
+    const parar = outbox.onSent(ouvinte)
+    outbox.onSent(() => {
+      throw new Error('ouvinte com falha')
+    })
+    await outbox.flush(async () => 'resposta')
+    expect(ouvinte).toHaveBeenCalledExactlyOnceWith(item, pedido, 'resposta')
+    expect(await outbox.count()).toBe(0)
+    parar()
+    key = null
+    expect(await outbox.detalhes()).toEqual([])
+  })
+
+  it('envia na mesma rodada o item enfileirado durante o envio', async () => {
+    const outbox = fila()
+    await outbox.enqueue('a', pedido)
+    const sender = vi.fn(async () => {
+      if (sender.mock.calls.length === 1) await outbox.enqueue('b', pedido)
+    })
+    await outbox.flush(sender)
+    expect(sender).toHaveBeenCalledTimes(2)
+    expect(await outbox.count()).toBe(0)
+  })
 })

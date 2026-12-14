@@ -96,9 +96,28 @@
     }
   }
 
+  /* Folhas e relatórios em A4, sem menu nem controles (design D32). */
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
   @media print {
     .no-print {
       display: none !important;
+    }
+
+    body {
+      background: #fff;
+    }
+
+    main {
+      padding: 0 !important;
+    }
+
+    .folha {
+      border: 0;
+      padding: 0;
     }
   }
 }
