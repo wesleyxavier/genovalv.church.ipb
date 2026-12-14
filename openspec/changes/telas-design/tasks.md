@@ -28,4 +28,4 @@
 - [x] 5.1 README, `graphify update .`, merge de `origin/develop`
 
 ## 6. Create PR
-- [ ] 6.1 Perguntar antes de push e PR
+- [x] 6.1 Autorizado pelo dono: entra no PR 1 (um PR só)
