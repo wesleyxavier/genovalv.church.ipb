@@ -1,0 +1,267 @@
+# Design: mvp-gestao-eclesiastica
+
+## Context & Constraints
+- **Referências:** `AGENTS.md`, `docs/11.0.0/prd/genova-church.md` (prevalece), `docs/11.0.0/design/mockup-telas.webp`. O grafo atual contém somente docs; `memorygraph` não tem decisões deste projeto.
+- **Restrições:** `core` sem `worker-rs`; zero PII em logs; autorização no backend; `church_id` em toda query; Rust e Node somente em containers; repositório público; limites Cloudflare Free (10 ms CPU, 50 subrequests).
+- Os contratos deste documento são compartilhados. As Fases 2 a 6 os reutilizam e não os alteram sem registrar o motivo aqui.
+
+## Referência visual
+
+### Layout e navegação (mockup)
+- **Shell:** topbar `brand` com logo (livro e cruz em gold, "Genova" branco, "Church" gold) e avatar de iniciais. Sidebar vertical `green` com ícone + rótulo. O item ativo tem fundo mais claro e barra lateral gold.
+- **Conteúdo:** fundo `cream`, cards `surface` com borda `line`, raio 8–12 px, `<h1>` à esquerda e ação primária (`+ Novo ...`) à direita.
+- **Componentes:** tabela com busca, filtro e paginação; ficha com avatar, nome, botão "Editar" e abas; cards de classe EBD (ícone, nome, faixa etária, professor, total de alunos); chamada como lista com iniciais e toggle presente/ausente com total no rodapé; importação em stepper "1 Arquivo, 2 Conferência, 3 Concluir" com área de drop; financeiro com cards Entradas (verde) e Saídas (laranja); células em lista com dia, horário, anfitrião e total.
+- **Acesso:** painel dividido (marca em `green` à esquerda, formulário à direita).
+- **Menu:** Início, Membros, EBD, Escalas, Células, Financeiro, Importação, Sair. Itens filtrados pelas permissões de `/api/auth/me`.
+- **Mobile (< 768 px):** sidebar vira drawer acionado por botão, com focus trap e `Esc`; tabelas rolam em contêiner focável; cards em coluna única.
+
+### Tokens (Tailwind `theme.colors`, também como CSS variables)
+| Token | Hex | Uso |
+| --- | --- | --- |
+| brand | `#0D4B3B` | topbar, botão primário (texto branco) |
+| green | `#103F35` | sidebar |
+| accent | `#247A67` | links e ícones sobre `surface`/`cream` |
+| accent-strong | `#1F6B5A` | texto sobre `accent-soft` (accent puro fica abaixo de 4.5:1) |
+| accent-soft | `#E7F2EB` | fundo de destaque e badge de sucesso |
+| gold | `#C99524` | decorativo, ícones, barra ativa; nunca texto pequeno |
+| gold-on-dark | `#E0B04A` | texto gold sobre `brand`/`green` |
+| gold-ink | `#7A5A0F` | texto gold sobre `surface`/`gold-soft` |
+| gold-soft | `#FFF4D8` | badge de pendência e avisos |
+| cream / surface | `#F5F5EF` / `#FFFFFF` | página / cards |
+| ink / muted | `#17352D` / `#52645B` | texto / texto secundário |
+| line | `#DAE3DA` | divisórias decorativas |
+| line-strong | `#6E8378` | borda de input (3:1 não textual) |
+| danger | `#A32D22` | erro e saídas financeiras em texto |
+
+Tema Alto Contraste: classe `.hc` no `<html>` com preto, branco e amarelo; preferência em `localStorage`. Status nunca depende só de cor (ícone + texto).
+
+## Contracts & Data Model
+
+### Estrutura de pastas
+```text
+/
+├── docker-compose.yml  Dockerfile.dev  Dockerfile.tools  .gitattributes (*.sh eol=lf)
+├── scripts/            app-entrypoint.sh, seed-demo.mjs, quality-gates.sh
+├── backend-rust/
+│   ├── Cargo.toml  wrangler.toml
+│   ├── migrations/     0001_..., 0002_..., 0003_vinculos_e_invariantes.sql
+│   ├── scripts/migrate.mjs
+│   ├── crates/core/src/
+│   │   ├── domain/{shared,rbac,membros,ebd,celulas,escalas,financeiro,importacao}/
+│   │   ├── application/{ports,auth,membros,ebd,celulas,escalas,financeiro,importacao,rotina}/
+│   │   ├── infrastructure/{hrana,sql/<modulo>}/   # codec Hrana e repositórios SQL sobre DbPort
+│   │   ├── presentation/{http,router,<modulo>/{routes,dto}}/
+│   │   └── testing/    # fakes: FakeDb, FixedClock, SeqIds, FakeStorage
+│   └── crates/worker/{src/{lib,transport,storage,telemetry}.rs, tests/<modulo>_it.rs}
+├── frontend-vue/src/
+│   ├── app/            router, module-registry, AppShell
+│   ├── shared/         components/{atoms,molecules,organisms}, composables, helpers, http
+│   ├── modules/<modulo>/{index.ts,views,viewmodels,use-cases,repository,components,i18n/pt-BR.json}
+│   └── infrastructure/{offline,workers}
+└── e2e/                specs/<modulo>.spec.ts, fixtures, playwright.config.ts
+```
+Módulos: `membros`, `ebd`, `escalas`, `celulas`, `financeiro`, `importacao`. A Fase 1 cria todas as pastas backend com `register()` vazio e a matriz RBAC completa. As fases seguintes editam somente o próprio módulo.
+
+### DbPort
+```rust
+pub enum DbValue { Null, Integer(i64), Text(String) }
+pub struct Stmt { pub sql: String, pub args: Vec<DbValue> }
+pub struct QueryResult { pub rows: Vec<Row>, pub rows_affected: u64 } // Row::text/int/opt_text por nome de coluna
+
+#[async_trait(?Send)]
+pub trait DbPort {
+    async fn query(&self, stmt: Stmt) -> Result<QueryResult, DbError>;
+    async fn batch(&self, stmts: Vec<Stmt>) -> Result<Vec<QueryResult>, DbError>;       // 1 round trip, sem atomicidade
+    async fn transaction(&self, stmts: Vec<Stmt>) -> Result<Vec<QueryResult>, DbError>; // atômico
+}
+pub enum DbError { Unique(String), Check(String), ForeignKey, Trigger(String), Unavailable, Protocol(String) }
+```
+- `HranaDb<T: HttpTransport>` (em `core`) implementa `DbPort` sobre `POST /v2/pipeline`. `transaction` usa `batch` Hrana com `BEGIN`, passos condicionados ao anterior, `COMMIT` e `ROLLBACK` condicional. Inteiros Hrana trafegam como string.
+- `HttpTransport` tem duas implementações: `fetch` no `worker` e cliente nativo nos testes de integração.
+- SQL sempre parametrizado. Nenhuma concatenação de entrada do usuário.
+
+### Outros ports
+`ClockPort::now_utc()`, `IdPort::uuid_v7()`, `RandomPort::bytes(n)`, `TelemetryLogger::log(LogEvent { level, trace_id, user_id, code, route_pattern, status, duration_ms })`, `IdempotencyPort`, `FileStoragePort { presign_put(key, content_type, max_bytes, ttl), presign_get(key, ttl), head(key), list(prefix), delete(key) }`, `IdentityProviderPort` e `MailerPort` (Fase 7: somente fakes). `LogEvent` não aceita texto livre.
+
+### RequestContext
+```rust
+pub struct RequestContext { pub church_id: Uuid, pub user_id: Uuid, pub perfil: Perfil, pub trace_id: String }
+```
+Criado somente pelos guards. `church_id` nunca vem do cliente.
+
+### Router e registro de rotas
+```rust
+pub fn register(r: &mut Router) {                       // presentation/<modulo>/routes.rs
+    r.get("/api/membros", Acao::MembroListar, listar);
+    r.post("/api/membros", Acao::MembroEditar, criar).idempotency(Idem::Optional);
+}
+pub type Handler = for<'a> fn(HandlerInput<'a>) -> LocalBoxFuture<'a, Result<HttpResponse, AppError>>;
+pub struct HandlerInput<'a> { pub state: &'a AppState, pub ctx: &'a RequestContext, pub escopo: Escopo, pub req: &'a HttpRequest }
+```
+- `HttpRequest { method, path, params, query, headers, body }` e `HttpResponse { status, headers, body }` são tipos do `core`; o `worker` apenas converte.
+- Pipeline: trava `dev-auth`/`APP_ENV` -> `trace_id` -> match -> auth guard -> checagem de `Origin` e `Content-Type` em mutações -> `PayloadGuard` (64 KB) -> RBAC (`Negado` = 403) -> idempotência -> handler -> `SecurityHeaders` -> log.
+- `AppState` guarda os ports em `Rc<dyn ...>`. Handlers instanciam repositórios e use cases a partir deles.
+- O handler aplica o filtro de `escopo` na query. Registro fora do escopo responde 404.
+
+### Formato HTTP
+- Erro: `{ "code": "ERR_...", "params": {}, "fields": [{ "field": "cpf", "code": "ERR_CPF_INVALIDO", "params": {} }], "trace_id": "..." }`. `fields` é opcional. Nunca há texto humano.
+- Status: 400 `ERR_JSON_INVALIDO`; 401 `ERR_NAO_AUTENTICADO`; 403 `ERR_ACESSO_NEGADO`; 404 `ERR_NAO_ENCONTRADO`; 409 conflitos; 413 `ERR_PAYLOAD_GRANDE`; 422 validação e regra de negócio; 500 `ERR_INTERNO`; 501 `ERR_FUNCIONALIDADE_DESABILITADA`; 503 `ERR_BANCO_INDISPONIVEL`.
+- Listas: `?page=1&page_size=20` (máx. 100) -> `{ "items": [], "page": 1, "page_size": 20, "total": 0 }`.
+- JSON em `snake_case`; dinheiro em `*_centavos`; instantes UTC ISO-8601 com `Z`; datas `YYYY-MM-DD`; competência `YYYY-MM`.
+- Criação responde `201 { "id": "..." }`. Respostas de mutação nunca contêm CPF, telefone ou e-mail, porque `idempotency_keys.response_body` as persiste.
+
+### Frontend: registro de módulo, menu e i18n
+```ts
+// modules/<modulo>/index.ts
+export default {
+  id: 'membros',
+  routes: [{ path: '/membros', component: () => import('./views/MembrosList.page.vue'),
+             meta: { titleKey: 'membros.title', acao: 'MembroListar' } }],
+  menu: [{ to: '/membros', labelKey: 'membros.menu', icon: 'users', order: 20, acao: 'MembroListar' }],
+} satisfies AppModule
+```
+- `app/module-registry.ts` usa `import.meta.glob('../modules/*/index.ts', { eager: true })` e o mesmo para `modules/*/i18n/pt-BR.json`. Um módulo novo não edita arquivo central. Chaves i18n usam o id do módulo como raiz.
+- Ordem do menu: Membros 20, EBD 30, Escalas 40, Células 50, Financeiro 60, Importação 70.
+- `shared/http/apiClient.ts`: base `/api`, headers dev, `Idempotency-Key`, conversão em `ApiError { code, params, fields, traceId, status }`, detecção de offline.
+- MVVM: `.page.vue` só marcação; viewmodel usa use cases; use cases usam a interface do repository. Componentes base: `FormField`, `AppButton`, `DataTable`, `Modal`, `Drawer`, `Tabs`, `Pagination`, `SkipLink`, `LiveAnnouncer`; composables `useAnnouncer`, `useFocusTrap`, `useRouteFocus`.
+- Cobertura 100% (Vitest): `**/viewmodels/**`, `**/use-cases/**`, `shared/helpers/**`.
+
+### Migration 0003 (aditiva; `0001` é a cópia literal do PRD §8.1; `0002` segue §8.2)
+```sql
+ALTER TABLE membros ADD COLUMN vinculo TEXT NOT NULL DEFAULT 'MEMBRO' CHECK (vinculo IN ('MEMBRO','CONGREGADO','VISITANTE'));
+CREATE UNIQUE INDEX ux_membros_church_cpf ON membros(church_id, cpf) WHERE cpf IS NOT NULL;
+
+CREATE TABLE celula_membros (
+  celula_id TEXT NOT NULL REFERENCES celulas(id), membro_id TEXT NOT NULL REFERENCES membros(id),
+  church_id TEXT NOT NULL CHECK (length(church_id) = 36), created_at TEXT NOT NULL CHECK (length(created_at) <= 32),
+  PRIMARY KEY (celula_id, membro_id)) STRICT;
+CREATE TABLE ministerio_lideres (
+  church_id TEXT NOT NULL CHECK (length(church_id) = 36),
+  ministerio TEXT NOT NULL COLLATE NOCASE CHECK (length(ministerio) BETWEEN 2 AND 50),
+  membro_id TEXT NOT NULL REFERENCES membros(id), created_at TEXT NOT NULL CHECK (length(created_at) <= 32),
+  PRIMARY KEY (church_id, ministerio, membro_id)) STRICT;
+CREATE TABLE ministerio_membros (
+  church_id TEXT NOT NULL CHECK (length(church_id) = 36),
+  ministerio TEXT NOT NULL COLLATE NOCASE CHECK (length(ministerio) BETWEEN 2 AND 50),
+  membro_id TEXT NOT NULL REFERENCES membros(id), created_at TEXT NOT NULL CHECK (length(created_at) <= 32),
+  PRIMARY KEY (church_id, ministerio, membro_id)) STRICT;
+CREATE TABLE ebd_chamada_campos (
+  chamada_id TEXT NOT NULL REFERENCES ebd_chamadas(id),
+  campo TEXT NOT NULL CHECK (campo IN ('visitantes_qtd','biblias_qtd','revistas_qtd','oferta_centavos')),
+  updated_at TEXT NOT NULL CHECK (length(updated_at) <= 32), PRIMARY KEY (chamada_id, campo)) STRICT;
+CREATE TABLE importacao_lotes (
+  import_id TEXT NOT NULL CHECK (length(import_id) = 36), lote_seq INT NOT NULL CHECK (lote_seq >= 1),
+  church_id TEXT NOT NULL CHECK (length(church_id) = 36), tipo TEXT NOT NULL CHECK (tipo IN ('MEMBROS','SALDOS')),
+  request_hash TEXT NOT NULL CHECK (length(request_hash) = 64),
+  inseridos INT NOT NULL CHECK (inseridos >= 0), ignorados INT NOT NULL CHECK (ignorados >= 0),
+  criado_por TEXT NOT NULL REFERENCES membros(id), created_at TEXT NOT NULL CHECK (length(created_at) <= 32),
+  PRIMARY KEY (church_id, import_id, lote_seq)) STRICT;
+
+CREATE INDEX ix_celula_membros ON celula_membros(church_id, membro_id);
+CREATE INDEX ix_ministerio_membros ON ministerio_membros(church_id, membro_id);
+CREATE UNIQUE INDEX ux_lancamento_estorno ON lancamentos_financeiros(lancamento_estornado_id) WHERE lancamento_estornado_id IS NOT NULL;
+
+CREATE TRIGGER trg_lancamento_sem_update BEFORE UPDATE ON lancamentos_financeiros
+BEGIN SELECT RAISE(ABORT, 'ERR_LANCAMENTO_IMUTAVEL'); END;
+CREATE TRIGGER trg_lancamento_sem_delete BEFORE DELETE ON lancamentos_financeiros
+BEGIN SELECT RAISE(ABORT, 'ERR_LANCAMENTO_IMUTAVEL'); END;
+CREATE TRIGGER trg_lancamento_mes_fechado BEFORE INSERT ON lancamentos_financeiros
+WHEN EXISTS (SELECT 1 FROM fechamentos_mensais f WHERE f.church_id = NEW.church_id AND f.competencia = NEW.competencia)
+BEGIN SELECT RAISE(ABORT, 'ERR_COMPETENCIA_FECHADA'); END;
+```
+
+### Runner de migrations
+`backend-rust/scripts/migrate.mjs` (Node, zero dependências):
+1. Aguarda `GET {TURSO_URL}/health` (até 60 s).
+2. Consulta `sqlite_master`; se `_schema_migrations` não existe, nada foi aplicado.
+3. Para cada `migrations/NNNN_*.sql` pendente, em ordem, envia um request Hrana `sequence` com `BEGIN; <arquivo>; INSERT INTO _schema_migrations ...; COMMIT;`. O `sequence` evita separar statements (triggers têm `;`).
+4. Erro: o stream fecha sem commit (rollback) e o script sai com código 1.
+
+A `0001` cria `_schema_migrations` na mesma transação que registra a própria versão. O `app-entrypoint.sh` roda o runner antes do `wrangler dev`.
+
+### Ambiente Docker
+- `sqld`: `"${SQLD_BIND:-127.0.0.1}:${SQLD_HOST_PORT:-8080}:8080"`. A porta 8080 está ocupada nesta máquina: usar `SQLD_HOST_PORT=18080`.
+- `app`: `"${APP_BIND:-127.0.0.1}:${APP_HOST_PORT:-8787}:8787"`; `TURSO_URL=http://sqld:8080`. Bind em loopback porque `dev-auth` concede Admin sem senha.
+- Healthcheck do `sqld`: verificar primeiro o que a imagem tem (`docker run --rm --entrypoint sh <image> -c "command -v curl wget bash"`). Ordem: `curl` -> `wget` -> `bash -c '</dev/tcp/127.0.0.1/8080'` -> sem healthcheck, com `service_started` e espera no entrypoint.
+- `Dockerfile.dev`: multi-stage (build do frontend; `worker-build --release --features dev-auth`; runtime `node:22-bookworm-slim` + `wrangler`). O entrypoint passa variáveis com `--var`, usa `--ip 0.0.0.0`, `--persist-to /data/storage` e `--test-scheduled`. Healthcheck em `/api/health` usando `node`.
+- `wrangler.toml`: assets `../frontend-vue/dist`, `not_found_handling = "single-page-application"`, `run_worker_first = ["/api/*"]`, Cron diário, binding R2 `STORAGE`. CSP dos assets em `frontend-vue/public/_headers`.
+- `tools` (profile `tools`, `Dockerfile.tools`): Rust stable, target `wasm32-unknown-unknown`, `clippy`, `llvm-tools-preview`, `cargo-llvm-cov`, `worker-build`, Node 22 e Playwright com browsers (mesma versão do `@playwright/test`). Volumes nomeados para registry, `target` e `node_modules`. Usa `network_mode: "service:app"`: o browser acessa `http://localhost:8787` (contexto seguro para Web Crypto e Service Worker) e o `sqld` continua resolvido pelo nome.
+- Uso: `docker compose --profile tools run --rm tools <comando>`. Nenhuma ferramenta é instalada no host.
+
+### Endpoints por capability
+| Capability | Endpoints |
+| --- | --- |
+| fundacao/auth | `GET /api/health`, `GET /api/auth/me`, `POST /api/auth/logout`, `GET /api/auth/dev-usuarios` (só `dev-auth`), `POST /api/auth/convites` e `POST /api/auth/convites/aceitar` (501 sem `prod-cloud`) |
+| membros | `GET/POST /api/membros`, `GET/PUT /api/membros/{id}`, `POST .../inativacao`, `POST .../reativacao`, `POST .../anonimizacao`, `GET .../exportacao-lgpd` |
+| ebd | `GET/POST /api/ebd/classes`, `GET/PUT .../{id}`, `PUT/DELETE .../{id}/matriculas/{membroId}`, `GET .../{id}/chamadas`, `GET/PUT .../{id}/chamadas/{data}`, `GET /api/ebd/offline-pacote` |
+| escalas | `GET/POST /api/cultos`, `PUT/DELETE /api/cultos/{id}`, `GET/POST /api/cultos/{id}/escalas`, `PUT/DELETE /api/escalas/{id}`, `POST /api/escalas/{id}/substituicao`, `GET /api/escalas/offline-pacote`, `GET/PUT/DELETE /api/ministerios/{nome}/{lideres\|membros}/{membroId}` |
+| celulas | `GET/POST /api/celulas`, `GET/PUT /api/celulas/{id}`, `PUT/DELETE .../{id}/membros/{membroId}`, `GET/POST .../{id}/reunioes`, `PUT .../reunioes/{reuniaoId}` |
+| financeiro | `GET /api/financeiro/fundos`, `GET/POST /api/financeiro/lancamentos`, `POST .../{id}/estorno`, `POST /api/financeiro/comprovantes/url-upload`, `GET .../lancamentos/{id}/comprovante`, `GET/POST/PUT /api/financeiro/compromissos`, `GET /api/financeiro/ofertas-ebd`, `POST .../{id}/confirmacao`, `GET/POST /api/financeiro/fechamentos`, `GET /api/financeiro/balancete?competencia=` |
+| importacao | `POST /api/importacao/lote` |
+
+## Decisões assumidas
+
+### Vínculos e RBAC
+- **D1 Vínculos ausentes:** `celula_membros`, `ministerio_lideres`, `ministerio_membros` na `0003`. "Sua Turma" = `ebd_classes.professor_id` + `ebd_matriculas`; "Sua Célula" = `celulas.lider_id` + `celula_membros`; "Seu Min." = `ministerio_lideres`; "Sua Equipe" = `ministerio_membros` dos ministérios liderados. Ministério continua texto (sem catálogo), com trim e comparação sem caixa.
+- **D2 Próprio:** todo perfil autenticado vê e exporta o próprio cadastro, inclusive CPF/telefone (direito do titular).
+- **D3 Escalonamento:** somente Admin define ou altera `perfil` diferente de `Membro`, ou edita um Admin. Ninguém inativa ou anonimiza a si mesmo nem o último Admin.
+- **D4 Um perfil por usuário**, conforme o schema.
+- **D5 Dados básicos:** perfis com escopo restrito recebem `id`, `nome_completo`, `nome_exibicao`, `perfil`, `vinculo`, `ativo`. E-mail somente para Admin, Secretaria e o titular.
+- **D6 Lacunas da matriz:** cultos são criados por Admin/Secretaria; LiderMinisterio gerencia itens do próprio ministério e marca `confirmado`. Vínculos de ministério e célula são geridos por Admin/Secretaria. Células são visíveis a Admin, Secretaria e ao líder. Secretaria vê balancete e fundos, sem lançamentos individuais.
+
+### Auth e sessão
+- **D7 Dev-auth:** precedência: headers `X-Dev-*`; `perfil` do banco quando só o usuário é informado; env. `/api/auth/me` cria ou reutiliza uma linha real em `sessoes`, para o fluxo de chave funcionar. A tela de acesso em dev lista os usuários fictícios (o mockup mostra senha; o PRD proíbe).
+- **D8 Chave offline:** o renovo preserva a chave. Um novo login dentro de `device_expires_at` copia `indexeddb_key_b64` da sessão anterior do aparelho (cookie; em dev, do usuário) antes da limpeza, para não perder a Outbox. Logout apaga a linha e os dados locais.
+- **D9 Sessão:** `sessoes.id` = SHA-256 do token do cookie. Expiração deslizante `min(now+30min, device_expires_at)`.
+- **D10 Fase 7:** feature Cargo `prod-cloud` (desligada) reserva Auth0, R2 SigV4 e SMTP. Convites têm use cases testados com fakes. Build sem `dev-auth` responde 401 em rotas protegidas.
+
+### Membros e LGPD
+- **D11 Situação:** coluna `vinculo` para distinguir visitante (retenção 180 dias) de membro/congregado (730 dias). Sem `data_nascimento` nem família (fora do schema do PRD).
+- **D12 CPF** em texto, conforme o `CHECK` do schema; mascarado nas listas; único por igreja. O PRD não define criptografia em repouso.
+- **D13 Auditoria:** o `GET` da ficha que retorna CPF ou telefone grava auditoria na mesma transação da leitura. Falha na auditoria = nenhum dado. A exportação também audita.
+- **D14 Anonimização:** além dos campos do PRD, anula `auth0_sub` e `data_batismo`, remove sessões, convites e vínculos atuais. Chamadas, presenças e lançamentos permanecem. Consentimento é mantido como evidência.
+- **D15 Consentimento:** versão vigente é a constante `1.0`.
+
+### EBD
+- **D16 LWW:** o payload envia `updated_at` por presença e por campo numérico; `ebd_chamada_campos` guarda o instante por campo. Instante futuro é limitado ao relógio do servidor. Empate mantém o gravado.
+- **D17 Oferta:** `> 0` cria ou atualiza a pendência; `0` remove pendência `PENDENTE`. Se `CONFIRMADA`, a oferta não muda, os demais campos são aplicados e a resposta traz `WARN_OFERTA_JA_CONFIRMADA`.
+- **D18 Confirmação:** o lançamento usa a competência do dia da confirmação (regime de caixa), fundo `GERAL`, categoria `OFERTA_EBD`.
+- **D19 Data da aula:** qualquer data não futura; domingo não é imposto.
+
+### Escalas e células
+- **D20 Conflito:** mesmo membro em cultos da mesma data com intervalos `[inicio, fim)` sobrepostos, inclusive o mesmo culto. `fim > inicio`; culto não cruza meia-noite. Inserção condicional evita corrida.
+- **D21 Reunião de célula:** uma por célula e data; correção via `PUT`. Oferta da célula é informativa e não gera lançamento. `pedidos_oracao` visível a Admin, Secretaria e líder.
+
+### Financeiro
+- **D22 Imutabilidade** reforçada por triggers. Estorno é integral, único por lançamento e nunca de outro estorno. Conta na competência do estorno, com sinal inverso ao do original.
+- **D23 Competência:** informada pelo cliente, padrão o mês atual em `America/Sao_Paulo` (offset fixo -03:00); futura é rejeitada. Fechamento aceita mês atual ou passado, sem exigir sequência e sem reabertura.
+- **D24 Missões:** fórmula literal do PRD sobre a arrecadação do mês; o saldo acumulado não abate meses seguintes automaticamente. Fechar não cria lançamentos; a Tesouraria lança o repasse como `SAIDA`. Totais extras são recalculados dos lançamentos imutáveis e do fechamento.
+- **D25 Anexo** somente na criação do lançamento (upload antes), porque `UPDATE` é proibido. Tipos PDF, JPEG, PNG; máx. 5 MB.
+- **D26 Storage local:** WASM não grava em disco. `LocalDiskStorageAdapter` assina URLs HMAC de 5 min para `/api/_local-storage/{key}` (mesma origem, só em dev), que grava no R2 simulado do `wrangler dev`, persistido no volume. O segredo é `STORAGE_SIGNING_SECRET`, gerado no entrypoint quando ausente.
+
+### Importação
+- **D27 Consentimento legado:** linha sem `consentimento_em` é rejeitada. `perfil` importado é sempre `Membro`.
+- **D28 Lotes:** até 50 registros, atômicos, idempotentes por `(import_id, lote_seq)` com hash. CPF já existente é ignorado e contado; CPF repetido dentro do lote rejeita o lote.
+- **D29 Saldos:** lançamentos com categoria `SALDO_INICIAL`; segundo saldo para o mesmo fundo e competência é rejeitado.
+- **D30 Libs:** `papaparse` e `read-excel-file` dentro do Web Worker (o pacote `xlsx` do npm está desatualizado). Máx. 5 MB e 5.000 linhas.
+
+### Plataforma, UI e qualidade
+- **D31 Idempotência:** obrigatória na chamada EBD, lançamento, estorno e lote; opcional nas demais mutações. Claim com `status_code=102` antes do handler; repetição devolve a resposta salva; corpo diferente = 422; 5xx libera a chave; TTL 7 dias.
+- **D32 PDF:** CSS de impressão + "Salvar como PDF" do navegador (folha EBD A4, escalas, balancete, exportação LGPD). Sem lib de PDF.
+- **D33 PWA:** Service Worker precacheia somente o app shell. `/api` nunca entra no cache do SW; dados offline ficam no IndexedDB cifrado.
+- **D34 Seeds:** `0002` cria os fundos e o Admin fictício (não há tabela de igrejas; `church_id` é constante). `scripts/seed-demo.mjs` cria dados fictícios idempotentes: um usuário por perfil, nomes "Pessoa Exemplo N", e-mails `@example.com`, telefones `000000000NN`, CPFs sintéticos de prefixo `000`.
+- **D35 Nome do crate:** pacote `core` com `[lib] name = "genova_core"`, para manter o gate `-p core` sem colidir com o `core` do Rust.
+- **D36 SQL na camada core:** repositórios ficam em `core/infrastructure/sql` (testáveis com `FakeDb`). `worker/tests` os executa contra `sqld` real; cada teste usa um `church_id` próprio.
+- **D37 Início:** tela simples com atalhos; dashboard e gráficos ficam fora (não exigidos pelo PRD).
+- **D38 Evidências:** `docs/11.0.0/evidencias/<modulo>-<tela>-{desktop,mobile}.png` e `quality-gates.md`.
+
+## Risks & Mitigations
+- **100% de linhas com SQL e async em `core`** -> fakes compartilhados criados na Fase 1; cada fase fecha o próprio gate de cobertura.
+- **Imagem `libsql-server:latest` muda** -> registrar o digest validado em `quality-gates.md`.
+- **Versões de `worker`, `worker-build` e `wrangler` incompatíveis** -> fixar versões e commitar `Cargo.lock` e `package-lock.json` na Fase 1.
+- **Bind mount no Windows lento ou com CRLF** -> volumes nomeados e `.gitattributes`.
+- **Cargo recusa o nome `core`** -> renomear para `genova-core`, ajustar o gate e registrar aqui.
+- **Pipeline Hrana sem atomicidade** -> teste de integração de rollback na Fase 1.
+- **Perda de Outbox por expiração ou logout** -> D8, bloqueio de logout e itens com falha mantidos visíveis.
+- **PII em campos livres imutáveis (`descricao`, `pedidos_oracao`)** -> aviso na UI para não informar dados pessoais; risco residual aceito.
+- **Dev-auth exposto** -> trava `APP_ENV`, bind em loopback e rota `dev-usuarios` fora do build sem a feature.

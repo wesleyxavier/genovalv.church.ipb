@@ -58,5 +58,65 @@
     "mtime": 1797234739.715451,
     "ast_hash": "ac5a34e46c98989e7b92a2bb84286ef5",
     "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/.openspec.yaml": {
+    "mtime": 1797234787.48568,
+    "ast_hash": "fb30052239c4509600ebc0bb406d02b1",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/design.md": {
+    "mtime": 1797235211.2399328,
+    "ast_hash": "de8835cd3f3fbf3f40674efa89aaf9ca",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/proposal.md": {
+    "mtime": 1797235101.0106504,
+    "ast_hash": "a57bfaa0cfd320ccaf41c53d758acc55",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/auth-rbac/spec.md": {
+    "mtime": 1797235201.9261155,
+    "ast_hash": "b9b557170cc2184ea4ba1a9503975f5f",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/celulas/spec.md": {
+    "mtime": 1797235202.124083,
+    "ast_hash": "e77e8e04925643acdf27b3e5a84fad09",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/ebd/spec.md": {
+    "mtime": 1797235202.0298913,
+    "ast_hash": "76cd210dacd6f15e7c7eaa4d7c089e5f",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/escalas/spec.md": {
+    "mtime": 1797235202.0778935,
+    "ast_hash": "03838690664b00e393e59e052e8ef0ad",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/financeiro/spec.md": {
+    "mtime": 1797235202.1730905,
+    "ast_hash": "f9e455839355fc1cb790402ea8836b96",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/fundacao/spec.md": {
+    "mtime": 1797235201.874996,
+    "ast_hash": "78a0f15542409c465d1fd8ee55cc8a8b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/importacao/spec.md": {
+    "mtime": 1797235202.2339275,
+    "ast_hash": "6b099a91c9f6ec02ba579c6aa1d7a65b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/specs/membros-lgpd/spec.md": {
+    "mtime": 1797235201.982816,
+    "ast_hash": "ba823fd810a8901a6492c5aba9e99dd6",
+    "semantic_hash": ""
+  },
+  "openspec/changes/mvp-gestao-eclesiastica/tasks.md": {
+    "mtime": 1797235202.296272,
+    "ast_hash": "98046a52bd2a04fae4a1c41c9c16d4cf",
+    "semantic_hash": ""
   }
 }
