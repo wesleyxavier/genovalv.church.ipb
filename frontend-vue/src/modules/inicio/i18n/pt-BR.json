@@ -1,0 +1,27 @@
+{
+  "title": "Início",
+  "menu": "Início",
+  "saudacao": "Olá, {nome}!",
+  "boasVindas": "Que Deus abençoe sua jornada conosco.",
+  "atalhos": "Atalhos",
+  "semAtalhos": "Nenhum módulo disponível para o seu perfil.",
+  "sessao": {
+    "title": "Sua sessão",
+    "perfil": "Perfil",
+    "validaAte": "Sessão válida até",
+    "aparelhoAte": "Acesso deste aparelho até",
+    "renovacao": "A sessão se renova enquanto você usa o sistema."
+  },
+  "sistema": {
+    "title": "Situação do sistema",
+    "verificando": "Verificando",
+    "ok": "Sistema operacional",
+    "falha": "Servidor sem resposta",
+    "verificar": "Verificar novamente",
+    "descricao": "Aplicação e banco de dados responderam à última verificação.",
+    "descricaoFalha": "Não foi possível confirmar a aplicação e o banco de dados.",
+    "descricaoVerificando": "Consultando a aplicação e o banco de dados."
+  },
+  "versiculo": "Até aqui nos ajudou o Senhor.",
+  "referencia": "1 Samuel 7:12"
+}

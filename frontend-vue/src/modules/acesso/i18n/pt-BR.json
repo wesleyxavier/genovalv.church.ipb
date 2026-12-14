@@ -1,0 +1,39 @@
+{
+  "title": "Acesse sua conta",
+  "lema": "Uma igreja, uma família.",
+  "explicacao": "Ambiente de desenvolvimento: escolha um usuário fictício para entrar.",
+  "semSenha": "Nenhuma senha é pedida neste ambiente.",
+  "usuarios": "Usuários fictícios",
+  "entrarComo": "Entrar como",
+  "semUsuarios": "Nenhum usuário disponível",
+  "semUsuariosDica": "Rode o script seed-demo para criar um usuário por perfil.",
+  "tentarNovamente": "Tentar novamente",
+  "sessaoExpirada": "Sua sessão expirou. Entre novamente. Os itens pendentes continuam neste aparelho.",
+  "bemVindo": "Acesso liberado para {nome}.",
+  "falha": "Não foi possível abrir a sessão. Tente novamente.",
+  "saiu": "Você saiu do sistema.",
+  "bloqueio": {
+    "title": "Há envios pendentes",
+    "descricao": "Itens ainda não sincronizados: {total}. Sair agora apagaria esses dados.",
+    "orientacao": "Conecte o aparelho à internet e tente sincronizar antes de sair.",
+    "tentar": "Sincronizar e sair",
+    "continuar": "Continuar no sistema"
+  },
+  "bloqueado": {
+    "title": "Dados locais bloqueados",
+    "offline": "Você está sem conexão. Reconecte à internet para desbloquear os dados deste aparelho.",
+    "indisponivel": "O servidor não respondeu. Os dados deste aparelho continuam protegidos.",
+    "reconectar": "Reconectar",
+    "reconectado": "Conexão restabelecida.",
+    "semConexao": "Ainda sem conexão."
+  },
+  "negado": {
+    "title": "Acesso restrito",
+    "heading": "Informações restritas",
+    "descricao": "Seu perfil não tem permissão para acessar este módulo."
+  },
+  "naoEncontrada": {
+    "title": "Página não encontrada",
+    "descricao": "O endereço informado não existe."
+  }
+}

@@ -1,0 +1,104 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+}
+
+/* Tokens do design (seção "Referência visual"). Utilitários `bg-*`, `text-*` e `border-*`. */
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --color-brand: #0d4b3b;
+  --color-on-brand: #ffffff;
+  --color-topbar: #0d4b3b;
+  --color-green: #103f35;
+  --color-green-active: #1d5a4b;
+  --color-on-green: #ffffff;
+  --color-accent: #247a67;
+  --color-accent-strong: #1f6b5a;
+  --color-accent-soft: #e7f2eb;
+  --color-gold: #c99524;
+  --color-gold-on-dark: #e0b04a;
+  --color-gold-ink: #7a5a0f;
+  --color-gold-soft: #fff4d8;
+  --color-cream: #f5f5ef;
+  --color-surface: #ffffff;
+  --color-ink: #17352d;
+  --color-muted: #52645b;
+  --color-line: #dae3da;
+  --color-line-strong: #6e8378;
+  --color-danger: #a32d22;
+  --color-danger-soft: #fbeae8;
+}
+
+/* Alto Contraste: preto, branco e amarelo. */
+.hc {
+  --color-brand: #ffd700;
+  --color-on-brand: #000000;
+  --color-topbar: #000000;
+  --color-green: #000000;
+  --color-green-active: #333333;
+  --color-on-green: #ffffff;
+  --color-accent: #ffd700;
+  --color-accent-strong: #ffd700;
+  --color-accent-soft: #000000;
+  --color-gold: #ffd700;
+  --color-gold-on-dark: #ffd700;
+  --color-gold-ink: #ffd700;
+  --color-gold-soft: #000000;
+  --color-cream: #000000;
+  --color-surface: #000000;
+  --color-ink: #ffffff;
+  --color-muted: #ffffff;
+  --color-line: #ffffff;
+  --color-line-strong: #ffffff;
+  --color-danger: #ffd700;
+  --color-danger-soft: #000000;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: var(--color-gold-on-dark);
+    outline-offset: -3px;
+  }
+
+  /* Alvos de foco programático que não são controles. */
+  main:focus,
+  h1:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+  }
+}

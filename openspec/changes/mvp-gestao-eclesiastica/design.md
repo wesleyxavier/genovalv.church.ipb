@@ -298,3 +298,39 @@ A `0001` cria `_schema_migrations` na mesma transação que registra a própria 
 3. SQL em `infrastructure/sql/<modulo>.rs` (`Stmt::new(..).bind(..)`); escrita composta usa `DbPort::transaction`.
 4. Rotina diária: implementar `application/<modulo>::rotina_diaria` (já chamada para `membros` e `financeiro`).
 5. Testes: `crates/core/tests/suite/<modulo>.rs` com `testing::fakes()`; `crates/worker/tests/<modulo>_it.rs` com `common::Igreja`.
+
+## Implementação da Fase 1 (frontend e Playwright)
+
+### Decisões novas
+- **D53 Versões:** Vue 3.5, `vue-router` 4, `vue-i18n` 11 (compilação JIT, compatível com a CSP sem `unsafe-eval`), Vite 7, Tailwind 4, Vitest 3, TypeScript 5.9 (o TypeScript 7 nativo foi evitado: compatibilidade com `vue-tsc` não verificada). Tailwind 4 declara os tokens em `@theme` (`app/styles.css`), que já gera CSS variables; a classe `.hc` as sobrescreve. Tokens extras: `on-brand`, `topbar`, `on-green`, `green-active`, `danger-soft`.
+- **D54 Fonte:** Inter variável (subset latin) hospedada na própria aplicação (`@fontsource-variable/inter`), por causa da CSP e do uso offline.
+- **D55 Navegação no celular:** barra inferior com os 4 primeiros itens permitidos e o botão "Mais", que abre o drawer (menu completo e "Sair", com focus trap e `Esc`). Une o drawer do design à navegação inferior do mockup. Sino e busca do mockup ficam fora: não há função.
+- **D56 Acesso dev:** o usuário escolhido fica em `localStorage` (`genova.devUserId`) e vai em `X-Dev-User-Id`. Sem escolha, a aplicação mostra a tela de acesso e não chama `/auth/me`; assim o `DEV_AUTH_USER_ID` do ambiente não entra sozinho e o "Sair" funciona.
+- **D57 Módulos `acesso` e `inicio`:** telas de acesso, bloqueio, acesso negado e Início são módulos, com MVVM e cobertura iguais aos demais.
+- **D58 Placeholders:** `membros`, `ebd`, `escalas`, `celulas`, `financeiro` e `importacao` têm página "Disponível em breve", para menu por perfil e acesso negado já funcionarem. Ações das rotas: `MembroListar`, `EbdConsultar`, `EscalaConsultar`, `CelulaConsultar`, `FinanceiroVerBalancete`, `Importar`.
+- **D59 Outbox:** cada item guarda `userId` em claro. `list`, `count` e `flush` consideram somente o usuário atual, para um novo login no aparelho não enviar itens de outra pessoa. Item recusado (4xx) fica `falhou`; rede, 401, 5xx e `ERR_IDEMPOTENCY_EM_ANDAMENTO` mantêm `pendente` e param o envio. Itens `falhou` também bloqueiam o logout; a UI de repetir/descartar (`retry`/`discard`) entra com a EBD.
+- **D60 Service Worker:** escrito à mão (`infrastructure/pwa/sw.template.js`); o Vite injeta a lista do app shell. O shell é cacheado como `/`, porque o servidor de assets redireciona `/index.html` e uma resposta redirecionada não atende navegação.
+- **D61 Início:** somente dados reais (`/auth/me` e `/health`): saudação, atalhos permitidos, sessão e situação do sistema. Sem contadores ou avisos até existir endpoint.
+- **D62 E2E:** `e2e/` tem `package.json` próprio (volume `e2e_node_modules`). O `globalSetup` roda `seed-demo.mjs` contra `sqld:8080`. Evidências: `NN-<modulo>-<tela>-{desktop,mobile}.png`, com `NN` = número da fase (substitui o nome de D38).
+- **D63 Lint:** ESLint 9 com `eslint-plugin-vue` e `eslint-plugin-vuejs-accessibility` (`npm run lint`).
+
+### Como adicionar um módulo no frontend
+Edite somente `frontend-vue/src/modules/<id>/`. Nenhum arquivo central muda: rotas, menu, atalhos do Início e traduções são descobertos por `import.meta.glob`.
+
+1. `index.ts`: exporte um `AppModule` (`shared/types/module.ts`). Cada rota tem `meta.titleKey` e `meta.acao`. O item de menu tem `to`, `labelKey`, `descriptionKey`, `icon`, `order` e `acao`. O módulo provisório já existe: troque o `component`.
+2. `i18n/pt-BR.json`: chaves sem a raiz; o registry as publica sob `<id>.` (ex.: `membros.title`). Código de erro ou de campo novo vai em `shared/i18n/pt-BR.json` (`errors.ERR_...`).
+3. `repository/<x>.repository.ts`: interface e fábrica sobre `api` (`shared/http/apiClient.ts`). Caminhos sem `/api`. Mutação idempotente: `api.post(path, body, { idempotencyKey: true })`. Listas usam `Page<T>`.
+4. `use-cases/*.ts`: funções puras que recebem dependências. `viewmodels/*.viewmodel.ts`: estado e anúncios (`announce`), recebendo `Tradutor` e navegação por parâmetro. `views/*.page.vue`: somente marcação e bindings.
+5. Componentes: `PageHeader` (h1 obrigatório e ação primária no slot), `Card`, `DataTable` (slot `cell-<key>`) com `Pagination`, `FormField` (`v-slot="attrs"` + `v-bind="attrs"`; depois do submit chame `focarPrimeiroInvalido`), `Modal`, `Drawer`, `Tabs`, `StatusTag`, `EmptyState`, `Avatar`, `AppButton`, `AppIcon` (ícone novo em `atoms/icons.ts`).
+6. Permissão: `session.pode(acao)` para exibir ações e `session.escopo(acao)` para o alcance. O backend continua sendo a autoridade.
+7. Erros: `mensagemDeErro(e, te)` e `errosDeCampo(e, te)` (`shared/helpers/errors.ts`). Formatação: `formatarCentavos`, `formatarData`, `formatarDataHora`.
+8. Offline: `encryptedCache.put/get` e `outbox.enqueue(tipo, { method, path, body })` (`infrastructure/offline`). O `AppShell` sincroniza ao abrir e no evento `online`.
+9. Estilo: somente classes Tailwind com os tokens. Atributo `style` é bloqueado pela CSP. Alvo de toque mínimo `min-h-11`.
+10. Testes: `*.spec.ts` ao lado do código, com 100% em `viewmodels`, `use-cases` e `shared/helpers`; fakes em `src/testing/fakes.ts`. E2E em `e2e/specs/<id>.spec.ts` usando `entrar`, `abrirMenu`, `axe` e `capturar` de `fixtures/test.ts`.
+
+### Comandos dos gates (frontend)
+```sh
+docker compose up -d --build
+docker compose --profile tools run --rm -w /workspace/frontend-vue tools sh -c "npm ci && npm run type-check && npm run lint && npm run test:unit -- --coverage"
+docker compose --profile tools run --rm -w /workspace/e2e tools sh -c "npm ci && npx playwright test"
+```

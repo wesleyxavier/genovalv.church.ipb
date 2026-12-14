@@ -24,15 +24,15 @@
 - [x] 1.8 Auth: `DevAuthGuard`, `SessionAuthGuard`, `me`, `logout`, `dev-usuarios`, preservação de chave, convites (fakes, 501 sem `prod-cloud`)
 - [x] 1.9 `FileStoragePort`, `LocalDiskStorageAdapter` com rota local assinada (D26); stub R2 sob `prod-cloud`
 - [x] 1.10 `#[event(scheduled)]` e rotina diária (idempotência e sessões expiradas)
-- [ ] 1.11 Frontend: Vite, Vue 3, TypeScript, Tailwind com tokens, `vue-i18n`, module registry, `apiClient`, AppShell responsivo, tela de acesso dev, Início, acesso negado
-- [ ] 1.12 Componentes e composables acessíveis base, tema Alto Contraste, CSP em `_headers`
-- [ ] 1.13 PWA (app shell), `indexeddb_cipher.ts`, `outbox_queue.ts` genérica e bloqueio de logout
+- [x] 1.11 Frontend: Vite, Vue 3, TypeScript, Tailwind com tokens, `vue-i18n`, module registry, `apiClient`, AppShell responsivo, tela de acesso dev, Início, acesso negado
+- [x] 1.12 Componentes e composables acessíveis base, tema Alto Contraste, CSP em `_headers`
+- [x] 1.13 PWA (app shell), `indexeddb_cipher.ts`, `outbox_queue.ts` genérica e bloqueio de logout
 - [x] 1.14 `Dockerfile.dev`, `docker-compose.yml` (portas configuráveis, healthcheck verificado na imagem `sqld`), entrypoint e `seed-demo.mjs`
 - [x] 1.15a Testes backend: unitários `core` (100% de linhas) e integração (`STRICT`, `CHECK`, rollback, idempotência, migrations reexecutadas, `church_id`)
-- [ ] 1.15b Testes Vitest (depende do frontend, tasks 1.11 a 1.13)
-- [ ] 1.16 Playwright base (projetos desktop e mobile, fixture de perfil, helpers `axe` e screenshot), `e2e/specs/fundacao.spec.ts` e evidências `fundacao-*`
-- [ ] 1.17 Verificar `docker compose up -d --build` saudável, clippy, type-check e cobertura
-- [ ] 1.18 Commit local `feat(fundacao): ...` (sem push)
+- [x] 1.15b Testes Vitest (depende do frontend, tasks 1.11 a 1.13)
+- [x] 1.16 Playwright base (projetos desktop e mobile, fixture de perfil, helpers `axe` e screenshot), `e2e/specs/fundacao.spec.ts` e evidências `fundacao-*`
+- [x] 1.17 Verificar `docker compose up -d --build` saudável, clippy, type-check e cobertura
+- [x] 1.18 Commit local `feat(fundacao): ...` (sem push)
 
 ## 2. Fase 2 - Membros e LGPD (spec `membros-lgpd`)
 - [ ] 2.1 Domain `Membro`, `TermoConsentimento`, repository trait e SQL com filtro de escopo

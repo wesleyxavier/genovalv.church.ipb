@@ -88,6 +88,7 @@ services:
       - cargo_target:/cache/target
       - tools_cache:/root/.cache
       - frontend_node_modules:/workspace/frontend-vue/node_modules
+      - e2e_node_modules:/workspace/e2e/node_modules
 
 volumes:
   sqld_data:
@@ -96,3 +97,4 @@ volumes:
   cargo_target:
   tools_cache:
   frontend_node_modules:
+  e2e_node_modules:
