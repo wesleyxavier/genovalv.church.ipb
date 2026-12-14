@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises'
 import type { Page } from '@playwright/test'
-import { ADMIN_ID, expect, lerArmazenamento, test } from '../fixtures/test'
+import { ADMIN_ID, expect, lerArmazenamento, LIMPO, marca, mesAnterior, test } from '../fixtures/test'
 
 // O banco persiste entre execuções e lançamentos são imutáveis: cada teste usa descrições únicas.
 const HEADERS = { 'x-dev-user-id': ADMIN_ID }
@@ -8,7 +8,6 @@ const FUNDO_GERAL = '01930000-0000-7000-8000-000000000003'
 const PROFESSOR_ID = '01930000-0000-7000-8000-000000000104'
 const PDF = Buffer.from('%PDF-1.4\n% comprovante ficticio\n')
 
-const sufixo = () => String(Math.floor(Math.random() * 90_000) + 10_000)
 const hoje = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date())
 const titulo = (page: Page, nome: string | RegExp) => page.getByRole('heading', { level: 1, name: nome })
 const item = (page: Page, texto: string) => page.getByTestId('lancamento').filter({ hasText: texto })
@@ -42,7 +41,7 @@ test.describe('financeiro: lançamentos', () => {
   })
 
   test('saída com comprovante, download e estorno', async ({ page, entrar, axe, capturar }) => {
-    const descricao = `Conta de água do templo ${sufixo()}`
+    const descricao = `Conta de água do templo${marca()}`
     await entrar('Tesouraria')
     await page.goto('/financeiro')
     await page.getByRole('link', { name: 'Nova saída' }).click()
@@ -78,7 +77,7 @@ test.describe('financeiro: lançamentos', () => {
     const dialogo = page.getByRole('dialog', { name: 'Estornar lançamento' })
     await dialogo.getByRole('button', { name: 'Confirmar estorno' }).click()
     await expect(dialogo.getByLabel(/^Justificativa/)).toBeFocused()
-    const justificativa = `Valor lançado em duplicidade ${sufixo()}`
+    const justificativa = `Valor lançado em duplicidade${marca()}`
     await dialogo.getByLabel(/^Justificativa/).fill(justificativa)
     await axe()
     await capturar('06-financeiro-estorno')
@@ -91,7 +90,7 @@ test.describe('financeiro: lançamentos', () => {
   })
 
   test('confirma a oferta da EBD uma única vez', async ({ page, entrar, axe, capturar }) => {
-    const nome = `Turma da Oferta ${sufixo()}`
+    const nome = `Turma da Oferta${marca()}`
     const classe = await page.request.post('/api/ebd/classes', {
       headers: HEADERS,
       data: { nome, faixa_etaria: 'Adultos', professor_id: PROFESSOR_ID },
@@ -157,7 +156,7 @@ async function desativarClasse(page: Page, id: string, nome: string) {
 
 test.describe('financeiro: compromissos, balancete e fechamento', () => {
   test('cadastra e desativa um compromisso missionário', async ({ page, entrar, axe, capturar }) => {
-    const nome = `Projeto Exemplo ${sufixo()}`
+    const nome = `Projeto Exemplo Litoral${marca()}`
     await entrar('Tesouraria')
     await page.goto('/financeiro/compromissos')
     await expect(titulo(page, 'Compromissos missionários')).toBeVisible()
@@ -222,8 +221,9 @@ test.describe('financeiro: compromissos, balancete e fechamento', () => {
     const fechados = new Set(items.map((f) => f.competencia))
     const antigos = Array.from({ length: 240 }, (_, i) => `${2000 + Math.floor(i / 12)}-${String((i % 12) + 1).padStart(2, '0')}`)
     const livres = antigos.filter((m) => !fechados.has(m))
-    const mes = livres[Math.floor(Math.random() * livres.length)]!
-    expect((await postar(page, mes, 'Entrada fictícia antes do fechamento')).status()).toBe(201)
+    // Com o banco limpo, o mês anterior: a captura mostra uma data plausível.
+    const mes = LIMPO ? mesAnterior(1) : livres[Math.floor(Math.random() * livres.length)]!
+    expect((await postar(page, mes, 'Ofertas do culto da noite')).status()).toBe(201)
 
     await entrar('Tesouraria')
     await page.goto('/financeiro/balancete')

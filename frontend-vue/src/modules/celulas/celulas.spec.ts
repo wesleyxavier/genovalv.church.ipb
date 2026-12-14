@@ -178,6 +178,7 @@ describe('useCelulaViewModel', () => {
     const repo = fakeRepo()
     const vm = useCelulaViewModel({ repo, session: admin(), tr, celulaId: 'g1' })
     expect(vm.sugestoes.value).toEqual([])
+    expect([vm.gerencia.value, vm.registra.value]).toEqual([true, true])
     await vm.carregar()
     vm.busca.value = 'pessoa'
     expect(vm.sugestoes.value.map((p) => p.id)).toEqual(['a2'])

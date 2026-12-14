@@ -1,16 +1,15 @@
 import type { Page } from '@playwright/test'
-import { ADMIN_ID, expect, lerArmazenamento, prontoParaOffline, test } from '../fixtures/test'
+import { ADMIN_ID, expect, lerArmazenamento, prontoParaOffline, LIMPO, marca, test } from '../fixtures/test'
 
 /** Usuários e membros fictícios do seed. */
 const membro = (n: number) => `01930000-0000-7000-8000-0000000002${n}`
 const HEADERS = { 'x-dev-user-id': ADMIN_ID }
 
-const sufixo = () => String(Math.floor(Math.random() * 9_000) + 1_000)
 const titulo = (page: Page, nome: string) => page.getByRole('heading', { level: 1, name: nome })
 const emDias = (dias: number) =>
   new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date(Date.now() + dias * 86_400_000))
 /** Dia livre dos cultos do seed, para não haver conflito entre execuções. */
-const diaLivre = () => emDias(20 + Math.floor(Math.random() * 30))
+const diaLivre = () => emDias(20 + (LIMPO ? 4 : Math.floor(Math.random() * 30)))
 
 // Cultos criados pelos testes são removidos ao final, com as escalas.
 const criados: string[] = []
@@ -72,7 +71,7 @@ test.describe('escalas', () => {
     capturar,
   }) => {
     const data = diaLivre()
-    const ensaio = `Ensaio geral ${sufixo()}`
+    const ensaio = `Ensaio geral${marca()}`
     const outro = await criarCulto(page, ensaio, data, '09:00', '11:00')
     await escalar(page, outro, 'Louvor', 'Voz', membro(12))
 
@@ -83,7 +82,7 @@ test.describe('escalas', () => {
     await page.getByRole('button', { name: 'Salvar' }).click()
     await expect(page.getByLabel(/^Nome do culto/)).toBeFocused()
     await page.reload()
-    const nome = `Culto Especial ${sufixo()}`
+    const nome = `Culto Especial${marca()}`
     await page.getByLabel(/^Nome do culto/).fill(nome)
     await page.getByLabel(/^Data/).fill(data)
     await page.getByLabel(/^Início/).fill('10:00')
@@ -132,7 +131,7 @@ test.describe('escalas', () => {
   })
 
   test('líder de ministério monta somente a própria equipe', async ({ page, entrar, axe }) => {
-    const nome = `Vigília ${sufixo()}`
+    const nome = `Vigília${marca()}`
     const culto = await criarCulto(page, nome, diaLivre(), '21:00', '23:00')
     await escalar(page, culto, 'Recepção', 'Porta', membro(14))
 
@@ -159,7 +158,7 @@ test.describe('escalas', () => {
     await axe()
     await capturar('04-escalas-ministerios')
 
-    const ministerio = `Apoio ${sufixo()}`
+    const ministerio = `Apoio${marca()}`
     await page.getByLabel(/^Ministério/).fill(ministerio)
     await page.getByLabel(/^Pessoa/).selectOption(membro(17))
     await page.getByRole('button', { name: 'Adicionar' }).click()

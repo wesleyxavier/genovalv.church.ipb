@@ -1,7 +1,7 @@
 // @vitest-environment node
 /** EBD: regras da chamada, fluxo offline sobre a Outbox e o cache reais, e ViewModels. */
 import { IDBFactory } from 'fake-indexeddb'
-import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { beforeEach, describe, expect, it, vi, type Mock } from 'vitest'
 import { createDbProvider } from '@/infrastructure/offline/indexeddb'
 import { EncryptedCache, importKey } from '@/infrastructure/offline/indexeddb_cipher'
 import { OutboxQueue } from '@/infrastructure/offline/outbox_queue'
@@ -105,7 +105,7 @@ interface Ambiente {
   repo: ReturnType<typeof fakeRepo>
   outbox: OutboxQueue
   cache: EncryptedCache
-  sender: ReturnType<typeof vi.fn>
+  sender: Mock<() => Promise<unknown>>
   rede: { online: boolean }
 }
 
@@ -293,6 +293,18 @@ describe('offline', () => {
       env.repo.listarClasses.mockRejectedValueOnce(erro)
       await expect(carregarTurmas(env.deps)).rejects.toBe(erro)
     }
+  })
+
+  it('usa a chamada do pacote sem rede e devolve só os avisos do próprio envio', async () => {
+    env.repo.pacote.mockResolvedValueOnce(pacote([registrada()]))
+    await prepararPacote(env.deps)
+    env.rede.online = false
+    expect((await carregarChamada(env.deps, 'c1', HOJE))?.chamada.registrada).toBe(true)
+
+    await salvarChamada(env.deps, registrada({ data_aula: '2026-12-06' }), alunos)
+    env.rede.online = true
+    env.sender.mockResolvedValueOnce({ chamada: registrada(), warnings: ['WARN_DE_OUTRA_AULA'] })
+    expect(await salvarChamada(env.deps, registrada(), alunos)).toEqual({ situacao: 'enviada', avisos: [] })
   })
 
   it('salva sem rede, mostra a pendência e envia uma única vez depois', async () => {

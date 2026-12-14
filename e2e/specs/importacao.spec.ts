@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises'
 import type { Page } from '@playwright/test'
 import { type Celula, csv, xlsx } from '../fixtures/planilhas'
-import { ADMIN_ID, expect, test } from '../fixtures/test'
+import { ADMIN_ID, expect, LIMPO, mesAnterior, test } from '../fixtures/test'
 
 // O banco persiste entre execuções: CPFs, nomes e competências são inéditos a cada vez.
 const HEADERS = { 'x-dev-user-id': ADMIN_ID }
@@ -19,7 +19,7 @@ function cpf(n: number): string {
   return digitos.join('')
 }
 
-const sorteio = () => Math.floor(Math.random() * 800_000) + 100_000
+const sorteio = () => (LIMPO ? 500 : Math.floor(Math.random() * 800_000) + 100_000)
 const titulo = (page: Page) => page.getByRole('heading', { level: 1, name: 'Importação' })
 const campoArquivo = (page: Page) => page.getByLabel('Arquivo CSV ou XLSX')
 const proximo = (page: Page) => page.getByRole('button', { name: 'Próximo' })
@@ -31,6 +31,7 @@ async function escolher(page: Page, name: string, buffer: Buffer, mimeType = 'te
 
 /** Meses sem saldo inicial, anteriores aos usados pelo teste de fechamento. */
 async function mesesLivres(page: Page, quantidade: number): Promise<string[]> {
+  if (LIMPO) return Array.from({ length: quantidade }, (_, i) => mesAnterior(i + 1))
   const livres: string[] = []
   while (livres.length < quantidade) {
     const mes = `${1950 + Math.floor(Math.random() * 50)}-${String(1 + Math.floor(Math.random() * 12)).padStart(2, '0')}`

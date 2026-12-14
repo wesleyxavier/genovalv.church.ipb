@@ -229,6 +229,16 @@ await inserir('ebd_chamadas', [
     oferta_centavos: 8750, registrado_por: usuarios[2].id, ...carimbo,
   },
 ])
+// Presenças da aula, para o histórico da turma não mostrar oferta sem ninguém presente.
+await pipeline(
+  classes[0].alunos.map((n, i) =>
+    execute(
+      `INSERT OR IGNORE INTO ebd_presencas (chamada_id, membro_id, presente, updated_at)
+       SELECT id, ?, ?, ? FROM ebd_chamadas WHERE id = ?`,
+      [membro(n), i === 2 ? 0 : 1, AT, id('a', 1)],
+    ),
+  ),
+)
 // A chamada pode já existir com outro id (mesma classe e data): a oferta segue o que ficou gravado.
 await pipeline([
   execute(

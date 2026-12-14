@@ -1,4 +1,5 @@
 /** Base do E2E: acesso por perfil, menu, `axe` e captura de evidências. */
+import { execFileSync } from 'node:child_process'
 import { resolve } from 'node:path'
 import AxeBuilder from '@axe-core/playwright'
 import { expect, type Locator, type Page, test as base } from '@playwright/test'
@@ -15,6 +16,19 @@ export type Perfil =
 export const ADMIN_ID = '01930000-0000-7000-8000-000000000002'
 const EVIDENCIAS = resolve(__dirname, '../../docs/11.0.0/evidencias')
 
+/** `E2E_RESET=1`: cada teste parte do banco recriado com o seed (usado nos quality gates). */
+export const LIMPO = process.env.E2E_RESET === '1'
+/** `AAAA-MM` de `meses` atrás, em São Paulo. */
+export function mesAnterior(meses: number): string {
+  const [ano, mes] = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' })
+    .format(new Date())
+    .split('-')
+    .map(Number)
+  return new Date(Date.UTC(ano!, mes! - 1 - meses, 15)).toISOString().slice(0, 7)
+}
+/** Sufixo que evita nomes repetidos quando o banco persiste entre testes. */
+export const marca = () => (LIMPO ? '' : ` ${Math.floor(Math.random() * 90_000) + 10_000}`)
+
 interface Fixtures {
   entrar: (perfil?: Perfil) => Promise<void>
   /** Navegação principal: barra lateral no desktop, gaveta no celular. */
@@ -23,9 +37,21 @@ interface Fixtures {
   /** Grava `NN-<modulo>-<tela>-{desktop,mobile}.png` com a página inteira. */
   capturar: (nome: string) => Promise<void>
   violacoesCsp: string[]
+  bancoLimpo: void
 }
 
 export const test = base.extend<Fixtures>({
+  bancoLimpo: [
+    // eslint-disable-next-line no-empty-pattern
+    async ({}, use) => {
+      if (LIMPO) {
+        execFileSync('node', [resolve(__dirname, '../../scripts/reset-db.mjs')], { stdio: 'inherit' })
+      }
+      await use()
+    },
+    { auto: true },
+  ],
+
   violacoesCsp: [
     async ({ page }, use) => {
       const violacoes: string[] = []

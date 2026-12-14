@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { ADMIN_ID, expect, lerArmazenamento, prontoParaOffline, test } from '../fixtures/test'
+import { ADMIN_ID, expect, lerArmazenamento, prontoParaOffline, marca, test } from '../fixtures/test'
 
 /** Usuário fictício "Professor da EBD" do seed (Pessoa Exemplo 4). */
 const PROFESSOR_ID = '01930000-0000-7000-8000-000000000104'
@@ -8,7 +8,6 @@ const membro = (n: number) => `01930000-0000-7000-8000-0000000002${n}`
 const ALUNOS = [10, 12, 13, 14].map(membro)
 const HEADERS = { 'x-dev-user-id': ADMIN_ID }
 
-const sufixo = () => String(Math.floor(Math.random() * 9_000) + 1_000)
 const hoje = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo' }).format(new Date())
 const titulo = (page: Page, nome: string | RegExp) => page.getByRole('heading', { level: 1, name: nome })
 const aluno = (page: Page, n: number) => page.getByRole('switch', { name: `Pessoa Exemplo ${n}`, exact: true })
@@ -26,7 +25,7 @@ test.afterEach(async ({ request }) => {
 
 /** Turma nova do Professor da EBD com quatro alunos, criada pela API. */
 async function criarTurma(page: Page, base: string) {
-  const nome = `${base} ${sufixo()}`
+  const nome = `${base}${marca()}`
   const resposta = await page.request.post('/api/ebd/classes', {
     headers: HEADERS,
     data: { nome, faixa_etaria: 'Adultos', professor_id: PROFESSOR_ID },
@@ -84,7 +83,7 @@ test.describe('ebd: classes e matrículas', () => {
     await page.getByRole('button', { name: 'Salvar' }).click()
     await expect(page.getByLabel(/^Nome da classe/)).toBeFocused()
 
-    const nome = `Novos Membros ${sufixo()}`
+    const nome = `Novos Membros${marca()}`
     await page.getByLabel(/^Nome da classe/).fill(nome)
     await page.getByLabel(/^Faixa etária/).fill('Todas as idades')
     await page.getByLabel(/^Professor/).selectOption(PROFESSOR_ID)

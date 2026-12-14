@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { ADMIN_ID, expect, test } from '../fixtures/test'
+import { ADMIN_ID, expect, marca, test } from '../fixtures/test'
 
 /** Usuários e membros fictícios do seed. */
 const LIDER_ID = '01930000-0000-7000-8000-000000000105'
@@ -7,7 +7,6 @@ const GRUPO_VIDA = '01930000-0000-7000-8000-000000000601'
 const GRUPO_ESPERANCA = '01930000-0000-7000-8000-000000000602'
 const HEADERS = { 'x-dev-user-id': ADMIN_ID }
 
-const sufixo = () => String(Math.floor(Math.random() * 9_000) + 1_000)
 const titulo = (page: Page, nome: string) => page.getByRole('heading', { level: 1, name: nome })
 
 // Grupos criados pelos testes são desativados ao final.
@@ -27,7 +26,7 @@ const grupo = (nome: string) => ({
 })
 
 async function criarGrupo(page: Page, base: string) {
-  const nome = `${base} ${sufixo()}`
+  const nome = `${base}${marca()}`
   const resposta = await page.request.post('/api/celulas', { headers: HEADERS, data: grupo(nome) })
   expect(resposta.status()).toBe(201)
   const id = (await resposta.json()).id as string
@@ -62,7 +61,7 @@ test.describe('células', () => {
     await expect(page.getByLabel(/^Nome do grupo/)).toBeFocused()
     await page.reload()
 
-    const nome = `Grupo Novo ${sufixo()}`
+    const nome = `Grupo Novo${marca()}`
     await page.getByLabel(/^Nome do grupo/).fill(nome)
     await page.getByLabel(/^Líder/).selectOption(LIDER_ID)
     await page.getByLabel(/^Anfitrião ou local/).fill('Casa Exemplo')

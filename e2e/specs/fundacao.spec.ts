@@ -141,7 +141,7 @@ test.describe('início e navegação', () => {
     await expect(page.getByRole('heading', { level: 1, name: 'Financeiro' })).toBeFocused()
     await expect(page).toHaveTitle('Financeiro · Genova Church')
     await axe()
-    await capturar('01-fundacao-modulo-em-breve')
+    await capturar('01-fundacao-navegacao')
     // No celular o módulo fica somente na gaveta.
     const atual = await abrirMenu()
     await expect(atual.getByRole('link', { name: 'Financeiro', exact: true })).toHaveAttribute('aria-current', 'page')

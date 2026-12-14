@@ -1,5 +1,5 @@
 import type { Page } from '@playwright/test'
-import { ADMIN_ID, expect, test } from '../fixtures/test'
+import { ADMIN_ID, expect, marca, test } from '../fixtures/test'
 
 const SEED_MEMBRO = '01930000-0000-7000-8000-000000000107'
 
@@ -13,7 +13,6 @@ function cpfFicticio(): string {
   return digitos.join('')
 }
 
-const sufixo = () => String(Math.floor(Math.random() * 90_000) + 10_000)
 const titulo = (page: Page, nome: string | RegExp) => page.getByRole('heading', { level: 1, name: nome })
 
 /** Cadastra pela API, como o Admin fictício. */
@@ -67,7 +66,7 @@ test.describe('membros: lista e cadastro', () => {
     await expect(titulo(page, 'Novo membro')).toBeFocused()
     await expect(page.getByLabel('Perfil de acesso')).toHaveCount(0)
 
-    const nome = `Pessoa Cadastrada ${sufixo()}`
+    const nome = `Pessoa Cadastrada${marca()}`
     const cpf = cpfFicticio()
     await page.getByLabel(/^Nome completo/).fill(nome)
     await page.getByLabel(/^Nome de exibição/).fill('Cadastrada')
@@ -112,12 +111,12 @@ test.describe('membros: ficha e LGPD', () => {
     await expect(page.getByRole('tab', { name: 'Vínculos' })).toHaveAttribute('aria-selected', 'true')
     await axe()
 
-    const id = await cadastrar(page, `Pessoa Editavel ${sufixo()}`)
+    const id = await cadastrar(page, `Pessoa Editável${marca()}`)
     await page.goto(`/membros/${id}`)
     await page.getByRole('link', { name: 'Editar' }).click()
     await expect(page.getByLabel('Perfil de acesso')).toBeVisible()
     await expect(page.getByLabel('E-mail')).toHaveValue('e2e@example.com')
-    const novoNome = `Pessoa Editada ${sufixo()}`
+    const novoNome = `Pessoa Editada${marca()}`
     await page.getByLabel(/^Nome completo/).fill(novoNome)
     await page.getByLabel('Vínculo').selectOption('CONGREGADO')
     await page.getByRole('button', { name: 'Salvar' }).click()
@@ -127,7 +126,7 @@ test.describe('membros: ficha e LGPD', () => {
 
   test('inativar, reativar, exportar e anonimizar', async ({ page, entrar, axe, capturar }) => {
     await entrar()
-    const nome = `Pessoa Retencao ${sufixo()}`
+    const nome = `Pessoa Retenção${marca()}`
     const id = await cadastrar(page, nome)
     await page.goto(`/membros/${id}`)
     await page.getByRole('tab', { name: 'Privacidade' }).click()

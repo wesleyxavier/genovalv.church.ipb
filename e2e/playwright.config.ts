@@ -16,6 +16,11 @@ export default defineConfig({
     baseURL: process.env.BASE_URL ?? 'http://localhost:8787',
     locale: 'pt-BR',
     timezoneId: 'America/Sao_Paulo',
+    // Campos nativos de data e hora seguem o idioma do processo do navegador, não o `locale`.
+    launchOptions: {
+      args: ['--lang=pt-BR'],
+      env: { ...(process.env as Record<string, string>), LANG: 'pt_BR.UTF-8', LANGUAGE: 'pt_BR' },
+    },
     trace: 'retain-on-failure',
   },
   projects: [
