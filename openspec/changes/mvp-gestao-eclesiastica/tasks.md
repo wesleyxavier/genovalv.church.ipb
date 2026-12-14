@@ -100,5 +100,5 @@
 - [x] 8.6 Commit local `docs: pre-pr` (sem push)
 
 ## 9. Create PR
-- [ ] 9.1 Perguntar ao usuário se pode fazer `git push` e criar o PR (`feature/mvp-gestao-eclesiastica` -> `develop`)
-- [ ] 9.2 Somente após confirmação explícita: `git push` e PR via MCP GitHub
+- [x] 9.1 Perguntar ao usuário se pode fazer `git push` e criar o PR (`feature/mvp-gestao-eclesiastica` -> `develop`)
+- [x] 9.2 Somente após confirmação explícita: `git push` e PR via MCP GitHub

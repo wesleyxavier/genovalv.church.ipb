@@ -115,8 +115,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/mvp-gestao-eclesiastica/tasks.md": {
-    "mtime": 1797250558.9682634,
-    "ast_hash": "1132d06352b0524cccb38476a2945016",
+    "mtime": 1797251249.6155539,
+    "ast_hash": "c804ce936bef6a1129f3f6d3b3d4a517",
     "semantic_hash": ""
   },
   "backend-rust/crates/core/src/application/auth/convites.rs": {
