@@ -36,6 +36,8 @@ const cadastro = computed(() => {
     { rotulo: t('membros.campos.cpf'), valor: ou(formatarCpf(m.cpf)) },
     { rotulo: t('membros.campos.telefone'), valor: ou(formatarTelefone(m.telefone)) },
     { rotulo: t('membros.campos.email'), valor: ou(m.email ?? '') },
+    { rotulo: t('membros.campos.dataNascimento'), valor: ou(formatarData(m.data_nascimento ?? '')) },
+    { rotulo: t('membros.campos.familia'), valor: ou(m.familia ?? '') },
     { rotulo: t('membros.campos.dataBatismo'), valor: ou(formatarData(m.data_batismo ?? '')) },
     { rotulo: t('membros.campos.vinculo'), valor: t(`membros.vinculos.${m.vinculo}`) },
     { rotulo: t('membros.campos.perfil'), valor: t(`common.perfis.${m.perfil}`) },

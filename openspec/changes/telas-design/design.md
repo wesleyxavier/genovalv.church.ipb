@@ -53,5 +53,35 @@ O sistema precisa destas telas; seguem o padrão visual, sem mockup:
 | "Meu financeiro", "Meus grupos" | Fora: a matriz §5 nega financeiro ao Membro |
 | Pedidos de oração | Fora (Pastoral, Futuro) |
 
+## Decisões do grupo 1
+### RBAC (ações novas, ordem Admin, Secretaria, Tesouraria, Professor, Líder de célula, Líder de ministério, Membro)
+`PerfilProprio` todos (próprio). `FamiliaGerenciar`, `ComunicadoGerenciar`, `EventoGerenciar`, `PainelAdministrativo`,
+`AniversarianteVer`: Admin e Secretaria. `ComunicadoConsultar`, `EventoConsultar`: todos. `EventoInscrever`: todos (próprio).
+`UsuarioGerenciar`, `AuditoriaVer`, `ConfiguracaoGerenciar`: Admin. `RelatorioVer`: Admin, Secretaria, Tesouraria.
+
+### Acesso
+- Nenhuma senha existe na API ou no banco. Campos desabilitados, sem `name` e sem valor.
+- Somente Admin convida pessoa com perfil diferente de Membro (evita a Secretaria obter acesso maior).
+- Convite em desenvolvimento: mailer simulado; a resposta traz `link_simulado` somente com a feature `dev-auth`.
+  O token fica no fragmento da URL. A rota não usa idempotência, para não persistir o token.
+- Aceitar o convite cria a sessão na mesma transação. Membro inativo não usa convite.
+- `POST /api/auth/link` responde 202 igual para qualquer e-mail, com intervalo mínimo de 5 minutos por pessoa.
+- "Entrar com Google" fica desabilitado até a Fase 7. "Lembrar-me" guarda somente o e-mail no aparelho.
+- A ativação é bloqueada com envio pendente na Outbox e limpa o cache da pessoa anterior.
+- Os usuários fictícios ficam abaixo do formulário e somem quando `dev-users` responde 404.
+
+### Perfil e família
+- "Meu perfil" reutiliza a ficha auditada. `PUT /api/perfil` recusa campo extra com 403.
+- `membros_extra` guarda nascimento e família. Família sem pessoa é apagada. Anonimização apaga o vínculo.
+- O menu "Membros" não aparece com escopo próprio; a rota continua acessível.
+- A lista mantém as colunas do PR 1 e ganha "Família" para quem gerencia.
+- Busca e sino do topo do mockup ficam fora: não há essas funções.
+
+### Ambiente
+- Task 0.2: o hook `pre-commit` é o do repositório principal. `graphify-out/cache` é diretório real (ignorado pelo git);
+  a junction gravaria fora do worktree.
+- Outro worktree mantém o compose `genova-church-mvp` ativo. Os gates rodaram com o projeto `genova-telas`,
+  portas 8788/18081 e sub-rede própria (override fora do repositório).
+
 ## Risks & Mitigations
 - Empilhada sobre o PR 1: mesclar o PR 1 antes; depois o alvo é `develop`.

@@ -2,13 +2,13 @@
 
 ## 0. Branch
 - [x] 0.1 Criar `worktrees/feature/telas-design` a partir de `feature/mvp-gestao-eclesiastica` (PR 1 aberto)
-- [ ] 0.2 Validar hook `pre-commit` e junction de `graphify-out/cache`
+- [x] 0.2 Validar hook `pre-commit` e junction de `graphify-out/cache`
 
 ## 1. Base e perfil
-- [ ] 1.1 Migration `0004` e permissões novas na matriz RBAC, com testes
-- [ ] 1.2 `perfil-membro` backend e frontend
-- [ ] 1.3 `acesso`: telas, convite, confirmação neutra
-- [ ] 1.4 Commit local
+- [x] 1.1 Migration `0004` e permissões novas na matriz RBAC, com testes
+- [x] 1.2 `perfil-membro` backend e frontend
+- [x] 1.3 `acesso`: telas, convite, confirmação neutra
+- [x] 1.4 Commit local
 
 ## 2. Comunicados e eventos
 - [ ] 2.1 `comunicados` backend e frontend

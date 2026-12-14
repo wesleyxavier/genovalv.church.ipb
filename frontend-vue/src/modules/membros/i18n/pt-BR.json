@@ -21,7 +21,9 @@
     "email": "E-mail",
     "dataBatismo": "Data de batismo",
     "nome": "Nome",
-    "naoInformado": "Não informado"
+    "naoInformado": "Não informado",
+    "dataNascimento": "Data de nascimento",
+    "familia": "Família"
   },
   "lista": {
     "novo": "Novo membro",
@@ -59,7 +61,11 @@
     "exportar": "Exportar dados",
     "inativar": "Inativar",
     "reativar": "Reativar",
-    "anonimizar": "Anonimizar"
+    "anonimizar": "Anonimizar",
+    "familia": "Família",
+    "semFamilia": "Esta pessoa não está agrupada em uma família.",
+    "familiares": "Outras pessoas da família",
+    "semFamiliares": "Nenhuma outra pessoa nesta família."
   },
   "confirmacao": {
     "cancelar": "Cancelar",
@@ -95,7 +101,8 @@
     "salvar": "Salvar",
     "cancelar": "Cancelar",
     "criado": "Membro cadastrado.",
-    "atualizado": "Cadastro atualizado."
+    "atualizado": "Cadastro atualizado.",
+    "fechar": "Fechar"
   },
   "exportacao": {
     "title": "Exportação dos dados do titular",
@@ -118,5 +125,19 @@
     "tipo": "Tipo",
     "valor": "Valor",
     "estornado": "estornado"
+  },
+  "familia": {
+    "escolha": "Agrupar na família",
+    "nenhuma": "Sem família",
+    "nova": "Nova família…",
+    "nome": "Nome da família",
+    "salvar": "Salvar família",
+    "salva": "Família atualizada."
+  },
+  "convite": {
+    "acao": "Convidar para o sistema",
+    "criado": "Convite criado. Ele vale por 24 horas e uma única vez.",
+    "simulado": "Ambiente de desenvolvimento: nenhum e-mail é enviado.",
+    "abrir": "Abrir o link do convite"
   }
 }

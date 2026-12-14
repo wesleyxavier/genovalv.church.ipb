@@ -7,6 +7,7 @@ import { useInicioViewModel } from './useInicio.viewmodel'
 const menu: MenuItem[] = [
   { to: '/', labelKey: 'inicio.menu', icon: 'home', order: 0 },
   { to: '/membros', labelKey: 'membros.menu', icon: 'users', order: 20, acao: 'MembroListar' },
+  { to: '/proprio', labelKey: 'x', icon: 'user', order: 25, acao: 'MembroListar', ocultaNoEscopo: 'Global' },
   { to: '/ebd', labelKey: 'ebd.menu', icon: 'book', order: 30, acao: 'EbdConsultar' },
 ]
 

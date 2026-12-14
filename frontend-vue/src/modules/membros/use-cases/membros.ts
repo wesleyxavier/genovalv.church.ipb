@@ -3,6 +3,7 @@ import type { Session } from '@/shared/session/session'
 import type {
   Consulta,
   DadosMembro,
+  DestinoFamilia,
   Ficha,
   FichaCompleta,
   MembroBasico,
@@ -12,6 +13,13 @@ import type {
 export const CONSENTIMENTO_VERSAO = '1.0'
 export const TAMANHO_PAGINA = 20
 export const VINCULOS: Vinculo[] = ['MEMBRO', 'CONGREGADO', 'VISITANTE']
+
+/** Opção do formulário de família que cria uma; `''` é nenhuma. */
+export const NOVA_FAMILIA = 'nova'
+
+export function destinoDe(escolha: string, nome: string): DestinoFamilia {
+  return escolha === NOVA_FAMILIA ? { nova: nome.trim() } : { familia_id: escolha || null }
+}
 
 export interface Filtro {
   q: string
@@ -47,6 +55,8 @@ export interface Acoes {
   reativar: boolean
   anonimizar: boolean
   exportar: boolean
+  convidar: boolean
+  familia: boolean
 }
 
 /** Somente Admin altera um Admin; ninguém inativa nem anonimiza a si mesmo (design D3). */
@@ -61,6 +71,16 @@ export function acoesDisponiveis(session: Session, ficha: Ficha): Acoes {
     reativar: gerencia && !ficha.ativo,
     anonimizar: gerencia && !proprio,
     exportar: proprio || session.escopo('MembroExportarLgpd') === 'Global',
+    // Somente Admin convida quem tem acesso maior que o de Membro.
+    convidar:
+      session.pode('ConviteCriar') &&
+      fichaCompleta(ficha) &&
+      !anonimizado &&
+      ficha.ativo &&
+      !proprio &&
+      Boolean(ficha.email) &&
+      (ficha.perfil === 'Membro' || session.perfil === 'Admin'),
+    familia: session.pode('FamiliaGerenciar') && !anonimizado,
   }
 }
 
@@ -71,6 +91,7 @@ export interface Formulario {
   telefone: string
   email: string
   data_batismo: string
+  data_nascimento: string
   vinculo: Vinculo
   perfil: MembroBasico['perfil']
   consentimento: boolean
@@ -84,6 +105,7 @@ export function formularioVazio(): Formulario {
     telefone: '',
     email: '',
     data_batismo: '',
+    data_nascimento: '',
     vinculo: 'MEMBRO',
     perfil: 'Membro',
     consentimento: false,
@@ -98,6 +120,7 @@ export function formularioDe(ficha: FichaCompleta): Formulario {
     telefone: formatarTelefone(ficha.telefone),
     email: ficha.email ?? '',
     data_batismo: ficha.data_batismo ?? '',
+    data_nascimento: ficha.data_nascimento ?? '',
     vinculo: ficha.vinculo,
     perfil: ficha.perfil,
     consentimento: true,
@@ -114,6 +137,7 @@ export function dadosDe(form: Formulario, opcoes: { novo: boolean; admin: boolea
     telefone: opcional(form.telefone),
     email: opcional(form.email),
     data_batismo: opcional(form.data_batismo),
+    data_nascimento: opcional(form.data_nascimento),
     vinculo: form.vinculo,
     ...(opcoes.admin ? { perfil: form.perfil } : {}),
     ...(opcoes.novo

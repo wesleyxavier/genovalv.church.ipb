@@ -3,9 +3,10 @@
 use chrono::Duration;
 use futures_executor::block_on;
 use genova_core::application::auth::hash_token;
-use genova_core::application::ports::{DbError, DbValue, IdentityProviderPort, Row};
+use genova_core::application::ports::{DbError, DbValue, IdentityProviderPort, MailerPort, Row};
 use genova_core::application::{DevAuthConfig, rotina};
 use genova_core::domain::shared::DEFAULT_CHURCH_ID;
+use genova_core::infrastructure::mailer::SimulatedMailer;
 use genova_core::presentation::App;
 use genova_core::presentation::http::{HttpRequest, HttpResponse, Method};
 use genova_core::testing::{
@@ -329,16 +330,32 @@ fn convite_cria_envia_e_aceita_uma_vez() {
     let (email, token) = mailer.enviados.borrow()[0].clone();
     assert_eq!(email, "pessoa1@example.com");
     assert_eq!(token.len(), 43);
+    assert_eq!(
+        res.body_json()["link_simulado"],
+        format!("/ativar#token={token}")
+    );
     // Só o hash é persistido, com validade de 24 h.
     let insert = f.db.calls.borrow()[2].stmts[0].clone();
     assert_eq!(insert.args[0], DbValue::from(hash_token(&token)));
     assert_eq!(insert.args[4], DbValue::from("2026-12-15T12:00:00Z"));
 
-    f.db.push(vec![affected(1)]);
-    assert_eq!(
-        enviar(&f, aceite(serde_json::json!({ "token": token }))).status,
-        204
+    f.db.push(vec![
+        affected(1),
+        affected(1),
+        rows(vec![row(&[("membro_id", ADMIN.into())])]),
+    ]);
+    let aceito = enviar(&f, aceite(serde_json::json!({ "token": token })));
+    assert_eq!(aceito.status, 200);
+    assert_eq!(aceito.body_json()["usuario_id"], ADMIN);
+    assert!(
+        aceito
+            .header("set-cookie")
+            .is_some_and(|c| c.starts_with("__Host-session=") && c.contains("HttpOnly"))
     );
+    // Convite e sessão na mesma transação.
+    let ultima = f.db.calls.borrow().last().cloned().expect("chamada");
+    assert_eq!(ultima.kind, CallKind::Transaction);
+    assert!(ultima.stmts[1].sql.contains("changes() = 1"));
     let res = enviar(&f, aceite(serde_json::json!({ "token": token })));
     assert_eq!(res.status, 422);
     assert_eq!(res.body_json()["code"], "ERR_CONVITE_INVALIDO");
@@ -413,5 +430,102 @@ fn rotina_diaria_limpa_vencidos() {
             .expect_err("erro")
             .status,
         503
+    );
+}
+
+#[test]
+fn convite_sem_link_fora_do_modo_de_desenvolvimento_e_so_admin_convida_perfis_com_acesso() {
+    let mut f = fakes();
+    f.state.mailer = Some(Rc::new(FakeMailer::default()));
+    let pedido = serde_json::json!({ "membro_id": ADMIN });
+
+    f.db.push_rows(vec![membro("Secretaria", None)]);
+    f.db.push_rows(vec![membro("Tesouraria", Some("pessoa1@example.com"))]);
+    assert_eq!(enviar(&f, convite(pedido.clone())).status, 403);
+
+    f.state.config.dev_auth = None;
+    f.db.push_rows(vec![sessao_guard(
+        "2026-12-14T12:10:00Z",
+        "2026-12-21T12:00:00Z",
+    )]);
+    f.db.push(vec![affected(1)]);
+    f.db.push_rows(vec![membro("Membro", Some("pessoa1@example.com"))]);
+    let req = HttpRequest::new(Method::Post, "/api/auth/convites")
+        .header_value("cookie", "__Host-session=abc")
+        .header_value("origin", "http://localhost")
+        .header_value("host", "localhost")
+        .json_body(&pedido);
+    let res = enviar(&f, req);
+    assert_eq!(res.status, 201);
+    assert!(res.body_json().get("link_simulado").is_none());
+}
+
+fn link(body: serde_json::Value) -> HttpRequest {
+    HttpRequest::new(Method::Post, "/api/auth/link").json_body(&body)
+}
+
+#[test]
+fn link_de_acesso_responde_igual_para_qualquer_email() {
+    let mut f = fakes();
+    let pedido = serde_json::json!({ "email": " Pessoa1@Example.com " });
+    assert_eq!(enviar(&f, link(pedido.clone())).status, 501);
+
+    let mailer = Rc::new(FakeMailer::default());
+    f.state.mailer = Some(mailer.clone());
+    // E-mail desconhecido: nada gravado, nada enviado.
+    let neutra = enviar(&f, link(pedido.clone()));
+    assert_eq!(neutra.status, 202);
+    assert!(mailer.enviados.borrow().is_empty());
+
+    f.db.push(vec![affected(1)]);
+    let enviada = enviar(&f, link(pedido.clone()));
+    assert_eq!((enviada.status, enviada.body), (202, neutra.body.clone()));
+    assert_eq!(mailer.enviados.borrow()[0].0, "pessoa1@example.com");
+
+    // Falha de envio não muda a resposta.
+    mailer.falhar.set(true);
+    f.db.push(vec![affected(1)]);
+    assert_eq!(enviar(&f, link(pedido)).status, 202);
+
+    let invalido = enviar(&f, link(serde_json::json!({ "email": "x" })));
+    assert_eq!(invalido.body_json()["code"], "ERR_EMAIL_INVALIDO");
+    assert_eq!(enviar(&f, link(serde_json::json!({}))).status, 400);
+    f.db.push_err(DbError::Unavailable);
+    assert_eq!(
+        enviar(&f, link(serde_json::json!({ "email": "a@b.co" }))).status,
+        503
+    );
+}
+
+#[test]
+fn encerrar_sessoes_apaga_todas_e_expira_o_cookie() {
+    let f = fakes();
+    f.db.push_rows(vec![membro("Membro", None)]);
+    let req = HttpRequest::new(Method::Post, "/api/auth/sessoes/encerrar")
+        .header_value("x-dev-user-id", ADMIN)
+        .json_body(&serde_json::json!({}));
+    let res = enviar(&f, req);
+    assert_eq!(res.status, 204);
+    assert!(
+        res.header("set-cookie")
+            .is_some_and(|c| c.contains("Max-Age=0"))
+    );
+    let sql = f.db.sql().join("\n");
+    assert!(sql.contains("DELETE FROM sessoes WHERE church_id = ? AND user_id = ?"));
+    assert!(sql.contains("INSERT INTO auditoria_acoes"));
+
+    f.db.push_rows(vec![membro("Membro", None)]);
+    f.db.push_err(DbError::Unavailable);
+    let req = HttpRequest::new(Method::Post, "/api/auth/sessoes/encerrar")
+        .header_value("x-dev-user-id", ADMIN)
+        .json_body(&serde_json::json!({}));
+    assert_eq!(enviar(&f, req).status, 503);
+}
+
+#[test]
+fn mailer_simulado_nao_envia_e_nao_falha() {
+    assert_eq!(
+        block_on(SimulatedMailer.enviar_convite("p@example.com", "t")),
+        Ok(())
     );
 }

@@ -1,6 +1,6 @@
 import type { RouteRecordRaw } from 'vue-router'
 import type { IconName } from '@/shared/components/atoms/icons'
-import type { Acao } from '@/shared/session/session'
+import type { Acao, Escopo } from '@/shared/session/session'
 
 export interface MenuItem {
   to: string
@@ -10,6 +10,8 @@ export interface MenuItem {
   icon: IconName
   order: number
   acao?: Acao
+  /** Some do menu quando a permissão tem este escopo; a rota continua acessível. */
+  ocultaNoEscopo?: Escopo
 }
 
 /** Trabalho do módulo ao abrir a aplicação e quando a conexão volta. */

@@ -14,14 +14,18 @@ import {
 import {
   acoesDisponiveis,
   dadosDe,
+  destinoDe,
   fichaCompleta,
   formatarCpf,
   formatarTelefone,
   formularioDe,
   formularioVazio,
   montarConsulta,
+  NOVA_FAMILIA,
 } from './use-cases/membros'
+import { useConviteViewModel } from './viewmodels/useConvite.viewmodel'
 import { useExportacaoViewModel } from './viewmodels/useExportacao.viewmodel'
+import { useFamiliaViewModel } from './viewmodels/useFamilia.viewmodel'
 import { useMembroFichaViewModel } from './viewmodels/useMembroFicha.viewmodel'
 import { useMembroFormViewModel } from './viewmodels/useMembroForm.viewmodel'
 import { useMembrosListViewModel } from './viewmodels/useMembrosList.viewmodel'
@@ -46,7 +50,10 @@ const completa: FichaCompleta = {
   retencao_ate: null,
   anonimizado_em: null,
   created_at: '2026-12-14T12:00:00Z',
-  vinculos: { turmas: [], celulas: [], ministerios: [] },
+  data_nascimento: '1990-02-03',
+  familia_id: null,
+  familia: null,
+  vinculos: { turmas: [], celulas: [], ministerios: [], familiares: [] },
 }
 
 function sessao(perfil: Perfil = 'Admin', id = 'm1') {
@@ -58,7 +65,9 @@ function sessao(perfil: Perfil = 'Admin', id = 'm1') {
       perfil,
       permissoes: [
         { acao: 'MembroExportarLgpd', escopo: gerencia ? 'Global' : 'Proprio' },
-        ...(gerencia ? [{ acao: 'MembroEditar', escopo: 'Global' as const }] : []),
+        ...(gerencia
+          ? ['MembroEditar', 'ConviteCriar', 'FamiliaGerenciar'].map((acao) => ({ acao, escopo: 'Global' as const }))
+          : []),
       ],
       expires_at: '',
       device_expires_at: '',
@@ -82,6 +91,9 @@ function fakeRepo() {
       presencas: [],
       contribuicoes: [],
     })),
+    familias: vi.fn(async () => [{ id: 'f1', nome: 'Família Exemplo', total: 2 }]),
+    definirFamilia: vi.fn<MembrosRepository['definirFamilia']>(async () => undefined),
+    convidar: vi.fn(async () => ({ id: 'm2', link_simulado: '/ativar#token=abc' })),
   } satisfies MembrosRepository
 }
 
@@ -144,23 +156,30 @@ describe('use-cases', () => {
   })
 
   it('decide as ações pela sessão e pelo alvo', () => {
-    const tudo = { editar: true, inativar: true, reativar: false, anonimizar: true, exportar: true }
-    const nada = { editar: false, inativar: false, reativar: false, anonimizar: false, exportar: false }
+    const tudo = { editar: true, inativar: true, reativar: false, anonimizar: true, exportar: true, convidar: true, familia: true }
+    const nada = { editar: false, inativar: false, reativar: false, anonimizar: false, exportar: false, convidar: false, familia: false }
     expect(acoesDisponiveis(sessao(), completa)).toEqual(tudo)
     expect(acoesDisponiveis(sessao('Secretaria'), { ...completa, ativo: false })).toEqual({
       ...tudo,
       inativar: false,
       reativar: true,
+      convidar: false,
     })
     expect(acoesDisponiveis(sessao('Admin', 'm2'), completa)).toEqual({
       ...tudo,
       inativar: false,
       anonimizar: false,
+      convidar: false,
     })
     expect(acoesDisponiveis(sessao('Secretaria'), { ...completa, perfil: 'Admin' })).toEqual({
       ...nada,
       exportar: true,
+      familia: true,
     })
+    // Somente Admin convida quem tem acesso maior que o de Membro.
+    expect(acoesDisponiveis(sessao('Secretaria'), { ...completa, perfil: 'Tesouraria' }).convidar).toBe(false)
+    expect(acoesDisponiveis(sessao(), { ...completa, perfil: 'Tesouraria' }).convidar).toBe(true)
+    expect(acoesDisponiveis(sessao(), { ...completa, email: null }).convidar).toBe(false)
     expect(acoesDisponiveis(sessao(), { ...completa, anonimizado_em: 'x' })).toEqual({ ...nada, exportar: true })
     expect(acoesDisponiveis(sessao('Membro'), basico)).toEqual(nada)
     expect(acoesDisponiveis(sessao('Membro', 'm2'), completa)).toEqual({ ...nada, exportar: true })
@@ -353,5 +372,62 @@ describe('exportação', () => {
     repo.exportar.mockRejectedValueOnce(falha('ERR_ACESSO_NEGADO'))
     await vm.carregar()
     expect(vm.erro.value?.key).toBe('errors.ERR_ACESSO_NEGADO')
+  })
+})
+
+describe('família e convite', () => {
+  it('traduz a escolha do formulário no destino', () => {
+    expect(destinoDe('', 'x')).toEqual({ familia_id: null })
+    expect(destinoDe('f1', 'x')).toEqual({ familia_id: 'f1' })
+    expect(destinoDe(NOVA_FAMILIA, '  Família Exemplo ')).toEqual({ nova: 'Família Exemplo' })
+    expect(formularioDe({ ...completa, data_nascimento: null }).data_nascimento).toBe('')
+    expect(dadosDe(formularioDe(completa), { novo: false, admin: false }).data_nascimento).toBe('1990-02-03')
+  })
+
+  it('carrega as famílias, salva e avisa a ficha', async () => {
+    const repo = fakeRepo()
+    const aoSalvar = vi.fn()
+    const vm = useFamiliaViewModel({ repo, tr, id: 'm2', aoSalvar })
+    await vm.carregar('f1')
+    expect(vm.familias.value).toHaveLength(1)
+    expect(vm.escolha.value).toBe('f1')
+    await vm.carregar(null)
+    vm.escolha.value = NOVA_FAMILIA
+    vm.nome.value = 'Família Nova'
+    await vm.salvar()
+    expect(repo.definirFamilia).toHaveBeenCalledWith('m2', { nova: 'Família Nova' })
+    expect(aoSalvar).toHaveBeenCalledOnce()
+
+    repo.definirFamilia.mockRejectedValueOnce(falha('ERR_FAMILIA_DUPLICADA'))
+    await vm.salvar()
+    expect(vm.erro.value?.key).toBe('errors.ERR_FAMILIA_DUPLICADA')
+    expect(aoSalvar).toHaveBeenCalledOnce()
+  })
+
+  it('cria o convite e mostra o erro da recusa', async () => {
+    const repo = fakeRepo()
+    const vm = useConviteViewModel({ repo, tr, id: 'm2' })
+    await vm.convidar()
+    expect(vm.convite.value?.link_simulado).toBe('/ativar#token=abc')
+    repo.convidar.mockRejectedValueOnce(falha('ERR_ACESSO_NEGADO'))
+    await vm.convidar()
+    expect(vm.convite.value).toBeNull()
+    expect(vm.erro.value?.key).toBe('errors.ERR_ACESSO_NEGADO')
+  })
+
+  it('usa os caminhos de família e convite', async () => {
+    const chamadas: string[] = []
+    const api = createApiClient({
+      devUserId: () => null,
+      fetch: (async (url: string, init: RequestInit) => {
+        chamadas.push(`${init.method} ${url}`)
+        return new Response('{"items":[]}', { status: 200 })
+      }) as typeof fetch,
+    })
+    const repo = createMembrosRepository(api)
+    expect(await repo.familias()).toEqual([])
+    await repo.definirFamilia('m2', { familia_id: null })
+    await repo.convidar('m2')
+    expect(chamadas).toEqual(['GET /api/familias', 'PUT /api/membros/m2/familia', 'POST /api/auth/convites'])
   })
 })

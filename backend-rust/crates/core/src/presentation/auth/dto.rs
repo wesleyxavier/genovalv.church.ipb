@@ -16,3 +16,8 @@ pub struct CriarConviteDto {
 pub struct AceitarConviteDto {
     pub token: String,
 }
+
+#[derive(Debug, Deserialize)]
+pub struct SolicitarLinkDto {
+    pub email: String,
+}

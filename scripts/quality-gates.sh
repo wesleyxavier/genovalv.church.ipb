@@ -73,7 +73,7 @@ docker compose exec -T app node scripts/seed-demo.mjs
 
 gate "playwright (desktop e mobile, com axe)"
 # Imagens antigas saem antes: a pasta mostra somente o que esta execução gerou.
-rm -f docs/11.0.0/evidencias/*.png
+rm -f docs/11.0.0/evidencias/*.png docs/11.1.0/evidencias/*.png
 tools e2e 'npm ci --no-fund && npm audit && npx playwright test'
 
 gate "dados finais de demonstração"

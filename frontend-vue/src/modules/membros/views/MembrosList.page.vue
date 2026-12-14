@@ -28,10 +28,10 @@ onMounted(() => carregar())
 const colunas = computed(() => [
   { key: 'nome', label: t('membros.campos.nome') },
   { key: 'situacao', label: t('membros.campos.situacao') },
+  ...(gerencia.value ? [{ key: 'familia', label: t('membros.campos.familia') }] : []),
   { key: 'perfil', label: t('membros.campos.perfil') },
   ...(gerencia.value
     ? [
-        { key: 'email', label: t('membros.campos.email') },
         { key: 'cpf_mascarado', label: t('membros.campos.cpf') },
       ]
     : []),
@@ -81,10 +81,14 @@ const colunas = computed(() => [
     <template #cell-nome="{ row }">
       <RouterLink :to="`/membros/${row.id}`" class="flex min-h-11 items-center gap-3 rounded-lg font-semibold text-accent-strong underline-offset-4 hover:underline">
         <Avatar :nome="row.nome_completo" />
-        {{ row.nome_completo }}
+        <span class="flex flex-col">
+          {{ row.nome_completo }}
+          <span v-if="row.email" class="text-sm font-normal text-muted">{{ row.email }}</span>
+        </span>
       </RouterLink>
     </template>
     <template #cell-situacao="{ row }"><Situacao :vinculo="row.vinculo" :ativo="row.ativo" /></template>
+    <template #cell-familia="{ row }">{{ row.familia ?? '—' }}</template>
     <template #cell-perfil="{ row }">{{ t(`common.perfis.${row.perfil}`) }}</template>
   </DataTable>
   <Pagination v-if="total > tamanho" :page="pagina" :page-size="tamanho" :total="total" @update:page="carregar" />

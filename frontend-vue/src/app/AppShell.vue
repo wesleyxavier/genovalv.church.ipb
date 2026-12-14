@@ -13,6 +13,7 @@ import Drawer from '@/shared/components/organisms/Drawer.vue'
 import Modal from '@/shared/components/organisms/Modal.vue'
 import { useHighContrast } from '@/shared/composables/useHighContrast'
 import { useOnline } from '@/shared/composables/useOnline'
+import { iniciais } from '@/shared/helpers/format'
 import { filtrarMenu, itensDaBarraInferior } from '@/shared/helpers/registry'
 import { enviarMutacao } from '@/shared/http/enviarMutacao'
 import { session } from '@/shared/session/session'
@@ -26,7 +27,13 @@ const router = useRouter()
 const online = useOnline()
 const contraste = useHighContrast()
 
-const itens = computed(() => filtrarMenu(registry.menu, (acao) => session.pode(acao)))
+const itens = computed(() =>
+  filtrarMenu(
+    registry.menu,
+    (acao) => session.pode(acao),
+    (acao) => session.escopo(acao),
+  ),
+)
 const barra = computed(() => itensDaBarraInferior(itens.value))
 const perfil = computed(() => (session.perfil ? t(`common.perfis.${session.perfil}`) : ''))
 const nome = computed(() => session.usuario?.nome_exibicao ?? '')
@@ -82,10 +89,13 @@ watch(online, (agora) => agora && void sincronizar(), { immediate: true })
           <p class="font-bold">{{ nome }}</p>
           <p>{{ perfil }}</p>
         </div>
-        <p class="flex">
-          <span class="sr-only">{{ t('shell.usuarioAtual', { nome, perfil }) }}</span>
+        <RouterLink
+          to="/perfil"
+          :aria-label="t('shell.usuarioAtual', { iniciais: iniciais(nome), nome, perfil })"
+          class="flex size-11 items-center justify-center rounded-full"
+        >
           <Avatar :nome="nome" tone="light" />
-        </p>
+        </RouterLink>
       </div>
     </header>
 

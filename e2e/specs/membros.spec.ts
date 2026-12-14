@@ -108,7 +108,7 @@ test.describe('membros: ficha e LGPD', () => {
 
     await page.getByRole('tab', { name: 'Dados' }).focus()
     await page.keyboard.press('ArrowRight')
-    await expect(page.getByRole('tab', { name: 'Vínculos' })).toHaveAttribute('aria-selected', 'true')
+    await expect(page.getByRole('tab', { name: 'Família' })).toHaveAttribute('aria-selected', 'true')
     await axe()
 
     const id = await cadastrar(page, `Pessoa Editável${marca()}`)

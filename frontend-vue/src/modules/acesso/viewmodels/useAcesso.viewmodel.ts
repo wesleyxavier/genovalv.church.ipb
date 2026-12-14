@@ -1,5 +1,6 @@
 import { ref, shallowRef } from 'vue'
 import { announce } from '@/shared/composables/useAnnouncer'
+import { ApiError } from '@/shared/http/apiError'
 import { destinoSeguro } from '@/shared/helpers/dom'
 import { type Mensagem, mensagemDeErro } from '@/shared/helpers/errors'
 import type { Tradutor } from '@/shared/types/tradutor'
@@ -19,6 +20,8 @@ export function useAcessoViewModel({ deps, tr, navegar, destino }: AcessoContext
   const carregando = ref(true)
   const erro = ref<Mensagem | null>(null)
   const entrando = ref<string | null>(null)
+  /** Fora do `dev-auth` a rota não existe: a tela mostra somente o acesso por link. */
+  const modoDev = ref(true)
 
   function falhar(mensagem: Mensagem) {
     erro.value = mensagem
@@ -31,7 +34,8 @@ export function useAcessoViewModel({ deps, tr, navegar, destino }: AcessoContext
     try {
       usuarios.value = await listarUsuariosDev(deps)
     } catch (e) {
-      falhar(mensagemDeErro(e, tr.te))
+      if (e instanceof ApiError && e.status === 404) modoDev.value = false
+      else falhar(mensagemDeErro(e, tr.te))
     } finally {
       carregando.value = false
     }
@@ -53,5 +57,5 @@ export function useAcessoViewModel({ deps, tr, navegar, destino }: AcessoContext
     }
   }
 
-  return { usuarios, carregando, erro, entrando, carregar, entrar }
+  return { usuarios, carregando, erro, entrando, modoDev, carregar, entrar }
 }

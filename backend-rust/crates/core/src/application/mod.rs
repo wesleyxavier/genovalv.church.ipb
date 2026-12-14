@@ -6,6 +6,7 @@ pub mod financeiro;
 pub mod ids;
 pub mod importacao;
 pub mod membros;
+pub mod perfil;
 pub mod ports;
 pub mod rotina;
 mod state;

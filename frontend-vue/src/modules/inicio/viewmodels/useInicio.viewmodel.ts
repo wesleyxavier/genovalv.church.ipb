@@ -15,7 +15,13 @@ export interface InicioContexto {
 export function useInicioViewModel({ session, menu, saude }: InicioContexto) {
   const nome = computed(() => session.usuario?.nome_exibicao ?? '')
   const perfil = computed(() => session.perfil)
-  const atalhos = computed(() => filtrarMenu(menu, (acao) => session.pode(acao)).filter((item) => item.to !== '/'))
+  const atalhos = computed(() =>
+    filtrarMenu(
+      menu,
+      (acao) => session.pode(acao),
+      (acao) => session.escopo(acao),
+    ).filter((item) => item.to !== '/'),
+  )
   const sessaoAte = computed(() => formatarDataHora(session.expiresAt))
   const aparelhoAte = computed(() => formatarDataHora(session.deviceExpiresAt))
   const sistema = ref<EstadoSistema>('verificando')

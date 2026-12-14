@@ -14,7 +14,9 @@ export type Perfil =
   | 'Membro'
 
 export const ADMIN_ID = '01930000-0000-7000-8000-000000000002'
-const EVIDENCIAS = resolve(__dirname, '../../docs/11.0.0/evidencias')
+const evidencias = (versao: string) => resolve(__dirname, `../../docs/${versao}/evidencias`)
+/** Telas do design (change `telas-design`) ficam na pasta da versão 11.1.0. */
+const pasta = (arquivo: string) => evidencias(/^\d\d-(acesso|perfil)-/.test(arquivo) ? '11.1.0' : '11.0.0')
 
 /** `E2E_RESET=1`: cada teste parte do banco recriado com o seed (usado nos quality gates). */
 export const LIMPO = process.env.E2E_RESET === '1'
@@ -102,7 +104,7 @@ async function capturar(page: Page, arquivo: string) {
   const altura = await page.evaluate(() => document.documentElement.scrollHeight)
   await page.setViewportSize({ width: viewport.width, height: Math.max(viewport.height, altura) })
   await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
-  await page.screenshot({ path: `${EVIDENCIAS}/${arquivo}.png`, animations: 'disabled', scale: 'css' })
+  await page.screenshot({ path: `${pasta(arquivo)}/${arquivo}.png`, animations: 'disabled', scale: 'css' })
   await page.setViewportSize(viewport)
 }
 

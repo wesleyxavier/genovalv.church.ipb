@@ -28,8 +28,15 @@ export function montarRegistry(
   }
 }
 
-export function filtrarMenu(menu: MenuItem[], pode: (acao?: string) => boolean): MenuItem[] {
-  return menu.filter((item) => pode(item.acao))
+export function filtrarMenu(
+  menu: MenuItem[],
+  pode: (acao?: string) => boolean,
+  escopo: (acao: string) => string | null = () => null,
+): MenuItem[] {
+  return menu.filter((item) => {
+    if (!pode(item.acao)) return false
+    return !item.ocultaNoEscopo || !item.acao || escopo(item.acao) !== item.ocultaNoEscopo
+  })
 }
 
 /** Navegação inferior do celular: os primeiros itens; o restante fica em "Mais". */

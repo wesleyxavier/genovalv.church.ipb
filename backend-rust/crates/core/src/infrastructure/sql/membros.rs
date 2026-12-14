@@ -10,10 +10,17 @@ use crate::domain::membros::{
 };
 use crate::domain::rbac::{Escopo, Perfil};
 use crate::domain::shared::AppError;
+use crate::infrastructure::sql::perfil::apagar_familias_vazias;
 
 const BASICO: &str = "id, nome_completo, nome_exibicao, perfil, vinculo, ativo";
 const COMPLETO: &str = "id, nome_completo, nome_exibicao, perfil, vinculo, ativo, cpf, telefone, email, data_batismo, \
-     consentimento_lgpd_versao, consentimento_lgpd_em, retencao_ate, anonimizado_em, created_at";
+     consentimento_lgpd_versao, consentimento_lgpd_em, retencao_ate, anonimizado_em, created_at, \
+     (SELECT x.data_nascimento FROM membros_extra x WHERE x.membro_id = membros.id AND x.church_id = membros.church_id) AS data_nascimento, \
+     (SELECT x.familia_id FROM membros_extra x WHERE x.membro_id = membros.id AND x.church_id = membros.church_id) AS familia_id, \
+     (SELECT f.nome FROM membros_extra x JOIN familias f ON f.id = x.familia_id AND f.church_id = x.church_id \
+      WHERE x.membro_id = membros.id AND x.church_id = membros.church_id) AS familia";
+const FAMILIA: &str = "(SELECT f.nome FROM membros_extra x JOIN familias f ON f.id = x.familia_id AND f.church_id = x.church_id \
+     WHERE x.membro_id = membros.id AND x.church_id = membros.church_id) AS familia";
 
 /// Impede que a escrita deixe a igreja sem Admin ativo.
 const NAO_E_ULTIMO_ADMIN: &str = "(perfil <> 'Admin' OR EXISTS (SELECT 1 FROM membros a \
@@ -108,6 +115,9 @@ fn completo(row: &Row) -> Result<MembroCompleto, DbError> {
         retencao_ate: row.opt_text("retencao_ate")?,
         anonimizado_em: row.opt_text("anonimizado_em")?,
         created_at: row.text("created_at")?,
+        data_nascimento: row.opt_text("data_nascimento")?,
+        familia_id: row.opt_text("familia_id")?,
+        familia: row.opt_text("familia")?,
     })
 }
 
@@ -123,9 +133,17 @@ fn selecionar_completo(church_id: Uuid, id: Uuid) -> Stmt {
     .bind(church_id)
 }
 
-/// Turmas, células e ministérios atuais, nesta ordem.
-fn selecionar_vinculos(church_id: Uuid, id: Uuid) -> [Stmt; 3] {
-    [
+/// Turmas, células, ministérios e familiares atuais, nesta ordem.
+fn selecionar_vinculos(church_id: Uuid, id: Uuid) -> [Stmt; 4] {
+    let familiares = Stmt::new(
+        "SELECT m.nome_completo AS nome FROM membros_extra eu \
+         JOIN membros_extra x ON x.church_id = eu.church_id AND x.familia_id = eu.familia_id AND x.membro_id <> eu.membro_id \
+         JOIN membros m ON m.id = x.membro_id AND m.church_id = x.church_id \
+         WHERE eu.church_id = ? AND eu.membro_id = ? ORDER BY m.nome_completo COLLATE NOCASE, m.id",
+    )
+    .bind(church_id)
+    .bind(id);
+    let [turmas, celulas, ministerios] = [
         "SELECT c.nome AS nome FROM ebd_matriculas m JOIN ebd_classes c \
          ON c.id = m.classe_id AND c.church_id = m.church_id \
          WHERE m.church_id = ? AND m.membro_id = ? ORDER BY c.nome",
@@ -135,7 +153,19 @@ fn selecionar_vinculos(church_id: Uuid, id: Uuid) -> [Stmt; 3] {
         "SELECT ministerio AS nome FROM ministerio_membros WHERE church_id = ? AND membro_id = ? \
          ORDER BY ministerio",
     ]
-    .map(|sql| Stmt::new(sql).bind(church_id).bind(id))
+    .map(|sql| Stmt::new(sql).bind(church_id).bind(id));
+    [turmas, celulas, ministerios, familiares]
+}
+
+/// `INSERT` ou atualização da data de nascimento. `condicao` decide se algo é gravado.
+fn gravar_nascimento(church_id: Uuid, id: Uuid, data: Option<String>, condicao: &str) -> Stmt {
+    Stmt::new(format!(
+        "INSERT INTO membros_extra (membro_id, church_id, data_nascimento) SELECT ?, ?, ? WHERE {condicao} \
+         ON CONFLICT(membro_id) DO UPDATE SET data_nascimento = excluded.data_nascimento"
+    ))
+    .bind(id)
+    .bind(church_id)
+    .bind(data)
 }
 
 /// `INSERT ... SELECT`: sem membro, nenhuma linha de auditoria.
@@ -174,6 +204,8 @@ fn anonimizacao(church_id: Uuid, agora: &str, condicao: &str, args: Vec<DbValue>
         ("ministerio_lideres", "membro_id"),
         ("ministerio_membros", "membro_id"),
         ("ebd_matriculas", "membro_id"),
+        ("membros_extra", "membro_id"),
+        ("inscricoes", "membro_id"),
     ]
     .map(|(tabela, coluna)| {
         Stmt::new(format!(
@@ -183,7 +215,10 @@ fn anonimizacao(church_id: Uuid, agora: &str, condicao: &str, args: Vec<DbValue>
         .bind(church_id)
         .bind(church_id)
     });
-    std::iter::once(atualizar).chain(limpezas).collect()
+    std::iter::once(atualizar)
+        .chain(limpezas)
+        .chain([apagar_familias_vazias(church_id)])
+        .collect()
 }
 
 fn cpf_duplicado(err: DbError) -> AppError {
@@ -213,7 +248,7 @@ impl MembroRepository for SqlMembroRepository<'_> {
         };
         let pagina = Stmt {
             sql: format!(
-                "SELECT {BASICO}, email, cpf FROM membros WHERE {onde} \
+                "SELECT {BASICO}, email, cpf, {FAMILIA} FROM membros WHERE {onde} \
                  ORDER BY nome_completo COLLATE NOCASE, id LIMIT ? OFFSET ?"
             ),
             args,
@@ -231,6 +266,7 @@ impl MembroRepository for SqlMembroRepository<'_> {
                 basico: basico(row)?,
                 email: row.opt_text("email")?,
                 cpf: row.opt_text("cpf")?,
+                familia: row.opt_text("familia")?,
             });
         }
         Ok((itens, total))
@@ -273,6 +309,7 @@ impl MembroRepository for SqlMembroRepository<'_> {
             turmas: nomes(linhas(2))?,
             celulas: nomes(linhas(3))?,
             ministerios: nomes(linhas(4))?,
+            familiares: nomes(linhas(5))?,
         };
         Ok(Some((completo(row)?, vinculos)))
     }
@@ -338,6 +375,7 @@ impl MembroRepository for SqlMembroRepository<'_> {
                 turmas: nomes(linhas(4))?,
                 celulas: nomes(linhas(5))?,
                 ministerios: nomes(linhas(6))?,
+                familiares: nomes(linhas(7))?,
             },
             presencas,
             contribuicoes,
@@ -388,7 +426,16 @@ impl MembroRepository for SqlMembroRepository<'_> {
         .bind(termo.em.as_str())
         .bind(termo.em.as_str())
         .bind(termo.em.as_str());
-        self.db.query(stmt).await.map_err(cpf_duplicado)?;
+        let mut stmts = vec![stmt];
+        if dados.data_nascimento.is_some() {
+            stmts.push(gravar_nascimento(
+                church_id,
+                id,
+                dados.data_nascimento.clone(),
+                "true",
+            ));
+        }
+        self.db.transaction(stmts).await.map_err(cpf_duplicado)?;
         Ok(())
     }
 
@@ -417,8 +464,19 @@ impl MembroRepository for SqlMembroRepository<'_> {
         .bind(id)
         .bind(church_id)
         .bind(dados.perfil.as_str());
-        let result = self.db.query(stmt).await.map_err(cpf_duplicado)?;
-        Ok(result.rows_affected == 1)
+        // `changes() = 1`: só grava se o `UPDATE` anterior alterou o membro.
+        let nascimento = gravar_nascimento(
+            church_id,
+            id,
+            dados.data_nascimento.clone(),
+            "changes() = 1",
+        );
+        let results = self
+            .db
+            .transaction(vec![stmt, nascimento])
+            .await
+            .map_err(cpf_duplicado)?;
+        Ok(results.first().is_some_and(|r| r.rows_affected == 1))
     }
 
     async fn inativar(

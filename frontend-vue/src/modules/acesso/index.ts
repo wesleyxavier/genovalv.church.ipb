@@ -10,6 +10,18 @@ export default {
       meta: { titleKey: 'acesso.title', public: true, layout: 'blank' },
     },
     {
+      path: '/recuperar',
+      name: 'recuperar',
+      component: () => import('./views/Recuperar.page.vue'),
+      meta: { titleKey: 'acesso.recuperar.title', public: true, layout: 'blank' },
+    },
+    {
+      path: '/ativar',
+      name: 'ativar',
+      component: () => import('./views/Ativar.page.vue'),
+      meta: { titleKey: 'acesso.ativar.title', public: true, layout: 'blank' },
+    },
+    {
       path: '/acesso-negado',
       name: 'acesso-negado',
       component: () => import('./views/AcessoNegado.page.vue'),

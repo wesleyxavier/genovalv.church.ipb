@@ -91,6 +91,10 @@ describe('registry', () => {
     expect(registry.messages).toEqual({ a: { menu: 'A' } })
     expect(filtrarMenu(registry.menu, (acao) => !acao)).toHaveLength(1)
     expect(itensDaBarraInferior(registry.menu, 1)).toHaveLength(1)
+    const restrito = [{ to: '/m', labelKey: 'm', icon: 'home', order: 1, acao: 'Y', ocultaNoEscopo: 'Proprio' } as const]
+    expect(filtrarMenu(restrito, () => true, () => 'Proprio')).toHaveLength(0)
+    expect(filtrarMenu(restrito, () => true, () => 'Global')).toHaveLength(1)
+    expect(filtrarMenu(restrito, () => true)).toHaveLength(1)
     expect(itensDaBarraInferior(registry.menu)).toHaveLength(2)
   })
 })

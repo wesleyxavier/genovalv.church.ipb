@@ -74,6 +74,7 @@ pub struct MembroEntrada {
     pub telefone: Option<String>,
     pub email: Option<String>,
     pub data_batismo: Option<String>,
+    pub data_nascimento: Option<String>,
     pub perfil: Option<String>,
     pub vinculo: Option<String>,
 }
@@ -87,6 +88,7 @@ pub struct DadosMembro {
     pub telefone: Option<String>,
     pub email: Option<String>,
     pub data_batismo: Option<String>,
+    pub data_nascimento: Option<String>,
     pub perfil: Perfil,
     pub vinculo: Vinculo,
 }
@@ -95,8 +97,13 @@ fn opcional(valor: &Option<String>) -> Option<&str> {
     valor.as_deref().map(str::trim).filter(|v| !v.is_empty())
 }
 
+/// Data civil válida, não futura e a partir de 1900.
+pub fn data_nascimento_valida(data: &str, agora: DateTime<Utc>) -> bool {
+    data_iso_valida(data) && data >= "1900-01-01" && data <= hoje_sao_paulo(agora).as_str()
+}
+
 /// Somente dígitos, com DDD: de 10 a 13.
-fn telefone(valor: &str) -> Option<String> {
+pub fn telefone(valor: &str) -> Option<String> {
     let permitido = valor
         .chars()
         .all(|c| c.is_ascii_digit() || " ()-+".contains(c));
@@ -151,6 +158,12 @@ impl DadosMembro {
         {
             invalido("data_batismo", "ERR_DATA_BATISMO_INVALIDA");
         }
+        let data_nascimento = opcional(&entrada.data_nascimento).map(str::to_string);
+        if let Some(data) = &data_nascimento
+            && !data_nascimento_valida(data, agora)
+        {
+            invalido("data_nascimento", "ERR_DATA_NASCIMENTO_INVALIDA");
+        }
         let perfil = opcional(&entrada.perfil).map_or(Some(perfil_atual), Perfil::parse);
         if perfil.is_none() {
             invalido("perfil", "ERR_PERFIL_INVALIDO");
@@ -168,6 +181,7 @@ impl DadosMembro {
                 telefone: fone,
                 email,
                 data_batismo,
+                data_nascimento,
                 perfil,
                 vinculo,
             }),
@@ -202,6 +216,7 @@ pub struct MembroResumo {
     pub basico: MembroBasico,
     pub email: Option<String>,
     pub cpf: Option<String>,
+    pub familia: Option<String>,
 }
 
 /// Cadastro completo. Só sai do backend com auditoria (PRD F3).
@@ -218,6 +233,9 @@ pub struct MembroCompleto {
     pub retencao_ate: Option<String>,
     pub anonimizado_em: Option<String>,
     pub created_at: String,
+    pub data_nascimento: Option<String>,
+    pub familia_id: Option<String>,
+    pub familia: Option<String>,
 }
 
 #[derive(Debug, Clone, Default, PartialEq, Eq, Serialize)]
@@ -225,6 +243,8 @@ pub struct Vinculos {
     pub turmas: Vec<String>,
     pub celulas: Vec<String>,
     pub ministerios: Vec<String>,
+    /// Nomes das outras pessoas da mesma família.
+    pub familiares: Vec<String>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]

@@ -97,6 +97,20 @@ matriz! {
     Importar => [Global, Global, Global, Negado, Negado, Negado, Negado];
     ImportarMembros => [Global, Global, Negado, Negado, Negado, Negado, Negado];
     ImportarSaldos => [Global, Negado, Global, Negado, Negado, Negado, Negado];
+    // Telas do design (change `telas-design`).
+    PerfilProprio => [Proprio, Proprio, Proprio, Proprio, Proprio, Proprio, Proprio];
+    FamiliaGerenciar => [Global, Global, Negado, Negado, Negado, Negado, Negado];
+    ComunicadoConsultar => [Global, Global, Global, Global, Global, Global, Global];
+    ComunicadoGerenciar => [Global, Global, Negado, Negado, Negado, Negado, Negado];
+    EventoConsultar => [Global, Global, Global, Global, Global, Global, Global];
+    EventoGerenciar => [Global, Global, Negado, Negado, Negado, Negado, Negado];
+    EventoInscrever => [Proprio, Proprio, Proprio, Proprio, Proprio, Proprio, Proprio];
+    PainelAdministrativo => [Global, Global, Negado, Negado, Negado, Negado, Negado];
+    AniversarianteVer => [Global, Global, Negado, Negado, Negado, Negado, Negado];
+    UsuarioGerenciar => [Global, Negado, Negado, Negado, Negado, Negado, Negado];
+    AuditoriaVer => [Global, Negado, Negado, Negado, Negado, Negado, Negado];
+    RelatorioVer => [Global, Global, Global, Negado, Negado, Negado, Negado];
+    ConfiguracaoGerenciar => [Global, Negado, Negado, Negado, Negado, Negado, Negado];
 }
 
 #[derive(Debug, Clone, Copy, Serialize)]

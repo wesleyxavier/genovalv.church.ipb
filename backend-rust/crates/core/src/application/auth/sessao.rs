@@ -7,6 +7,7 @@ use sha2::{Digest, Sha256};
 use crate::application::AppState;
 use crate::domain::rbac::{Perfil, Permissao, PermissaoPolicy};
 use crate::domain::shared::{AppError, RequestContext, fmt_utc};
+use crate::infrastructure::sql::auditoria::{AcaoAuditada, registrar};
 use crate::infrastructure::sql::auth as sql;
 
 pub const SESSAO_MINUTOS: i64 = 30;
@@ -133,6 +134,34 @@ impl LogoutUseCase<'_> {
             let stmt = sql::apagar_sessao(ctx.church_id, ctx.user_id, &hash_token(token));
             self.state.db.query(stmt).await?;
         }
+        Ok(())
+    }
+}
+
+pub struct EncerrarSessoesUseCase<'a> {
+    pub state: &'a AppState,
+}
+
+impl EncerrarSessoesUseCase<'_> {
+    /// Apaga todas as sessões da própria pessoa, em qualquer aparelho.
+    pub async fn executar(&self, ctx: &RequestContext) -> Result<(), AppError> {
+        let em = fmt_utc(self.state.clock.now_utc());
+        let auditoria = registrar(AcaoAuditada {
+            id: self.state.ids.uuid_v7(),
+            church_id: ctx.church_id,
+            ator: ctx.user_id,
+            acao: "sessoes.encerrar",
+            entidade: "membro",
+            entidade_id: ctx.user_id,
+            em: &em,
+        });
+        self.state
+            .db
+            .transaction(vec![
+                sql::apagar_sessoes(ctx.church_id, ctx.user_id),
+                auditoria,
+            ])
+            .await?;
         Ok(())
     }
 }

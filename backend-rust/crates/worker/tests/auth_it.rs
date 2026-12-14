@@ -6,6 +6,7 @@ use std::rc::Rc;
 
 use chrono::Duration;
 use common::Igreja;
+use genova_core::application::ports::Stmt;
 use genova_core::application::rotina;
 use genova_core::presentation::http::{HttpRequest, HttpResponse, Method};
 use genova_core::testing::FakeMailer;
@@ -93,9 +94,19 @@ async fn convite_de_uso_unico() {
         HttpRequest::new(Method::Post, "/api/auth/convites/aceitar")
             .json_body(&serde_json::json!({ "token": token }))
     };
-    assert_eq!(igreja.enviar(aceitar()).await.status, 204);
+    let aceito = igreja.enviar(aceitar()).await;
+    assert_eq!(aceito.status, 200);
+    assert_eq!(aceito.body_json()["usuario_id"], igreja.admin.to_string());
+    let cookie = aceito.header("set-cookie").expect("cookie").to_string();
     let repetido = igreja.enviar(aceitar()).await;
     assert_eq!(repetido.body_json()["code"], "ERR_CONVITE_INVALIDO");
+    // Uma única sessão, e ela autentica sem o `dev-auth`.
+    assert_eq!(igreja.contar("sessoes").await, 1);
+    let sessao = cookie.split(';').next().expect("par").to_string();
+    igreja.sem_dev_auth();
+    let me = HttpRequest::new(Method::Get, "/api/auth/me").header_value("cookie", &sessao);
+    assert_eq!(igreja.enviar(me).await.status, 200);
+    assert_eq!(igreja.contar("sessoes").await, 1);
 }
 
 #[tokio::test(flavor = "current_thread")]
@@ -112,5 +123,39 @@ async fn rotina_so_remove_sessoes_apos_o_limite_do_aparelho() {
     igreja.fakes.clock.advance(Duration::days(7));
     let resumo = rotina::executar(&igreja.state).await.expect("rotina");
     assert_eq!(resumo.sessoes, 1);
+    assert_eq!(igreja.contar("sessoes").await, 0);
+}
+
+#[tokio::test(flavor = "current_thread")]
+async fn link_pedido_na_tela_publica_vale_uma_vez_a_cada_intervalo() {
+    let mut igreja = Igreja::nova().await;
+    let mailer = Rc::new(FakeMailer::default());
+    igreja.state.mailer = Some(mailer.clone());
+
+    let pedir = |email: &str| {
+        HttpRequest::new(Method::Post, "/api/auth/link")
+            .json_body(&serde_json::json!({ "email": email }))
+    };
+    for email in [
+        "pessoa@example.com",
+        "pessoa@example.com",
+        "ninguem@example.com",
+    ] {
+        assert_eq!(igreja.enviar(pedir(email)).await.status, 202);
+    }
+    assert_eq!(mailer.enviados.borrow().len(), 1);
+    assert_eq!(igreja.contar("convites_acesso").await, 1);
+
+    // Membro inativo não recebe link nem aceita um convite antigo.
+    let token = mailer.enviados.borrow()[0].1.clone();
+    igreja
+        .exec(Stmt::new("UPDATE membros SET ativo = 0 WHERE church_id = ?").bind(igreja.church_id))
+        .await;
+    let aceitar = HttpRequest::new(Method::Post, "/api/auth/convites/aceitar")
+        .json_body(&serde_json::json!({ "token": token }));
+    assert_eq!(
+        igreja.enviar(aceitar).await.body_json()["code"],
+        "ERR_CONVITE_INVALIDO"
+    );
     assert_eq!(igreja.contar("sessoes").await, 0);
 }

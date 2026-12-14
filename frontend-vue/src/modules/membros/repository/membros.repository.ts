@@ -16,6 +16,7 @@ export interface MembroBasico {
 export interface MembroItem extends MembroBasico {
   email?: string
   cpf_mascarado?: string
+  familia?: string
 }
 
 export interface Cadastro extends MembroBasico {
@@ -28,12 +29,16 @@ export interface Cadastro extends MembroBasico {
   retencao_ate: string | null
   anonimizado_em: string | null
   created_at: string
+  data_nascimento: string | null
+  familia_id: string | null
+  familia: string | null
 }
 
 export interface Vinculos {
   turmas: string[]
   celulas: string[]
   ministerios: string[]
+  familiares: string[]
 }
 
 export type FichaCompleta = Cadastro & { vinculos: Vinculos }
@@ -72,9 +77,25 @@ export interface DadosMembro {
   telefone: string | null
   email: string | null
   data_batismo: string | null
+  data_nascimento: string | null
   vinculo: Vinculo
   perfil?: Perfil
   consentimento_lgpd_versao?: string | null
+}
+
+export interface Familia {
+  id: string
+  nome: string
+  total: number
+}
+
+/** Família existente, nova ou nenhuma (`familia_id: null`). */
+export type DestinoFamilia = { familia_id: string | null } | { nova: string }
+
+/** `link_simulado` só existe no ambiente de desenvolvimento. */
+export interface Convite {
+  id: string
+  link_simulado?: string
 }
 
 export type Consulta = Record<string, string | number | undefined>
@@ -88,6 +109,9 @@ export interface MembrosRepository {
   atualizar(id: string, dados: DadosMembro): Promise<void>
   alterarSituacao(id: string, acao: AcaoSituacao): Promise<void>
   exportar(id: string): Promise<Exportacao>
+  familias(): Promise<Familia[]>
+  definirFamilia(id: string, destino: DestinoFamilia): Promise<void>
+  convidar(id: string): Promise<Convite>
 }
 
 export function createMembrosRepository(api: ApiClient): MembrosRepository {
@@ -99,5 +123,9 @@ export function createMembrosRepository(api: ApiClient): MembrosRepository {
     atualizar: (id, dados) => api.put(caminho(id), dados, { idempotencyKey: true }),
     alterarSituacao: (id, acao) => api.post(`${caminho(id)}/${acao}`, undefined, { idempotencyKey: true }),
     exportar: (id) => api.get(`${caminho(id)}/exportacao-lgpd`),
+    familias: async () => (await api.get<{ items: Familia[] }>('/familias')).items,
+    definirFamilia: (id, destino) => api.put(`${caminho(id)}/familia`, destino, { idempotencyKey: true }),
+    // Sem chave de idempotência: a resposta de desenvolvimento leva o token.
+    convidar: (id) => api.post('/auth/convites', { membro_id: id }),
   }
 }

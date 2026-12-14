@@ -10,6 +10,7 @@ mod financeiro;
 mod hrana;
 mod importacao;
 mod membros;
+mod perfil;
 mod pipeline;
 mod rbac;
 mod storage;

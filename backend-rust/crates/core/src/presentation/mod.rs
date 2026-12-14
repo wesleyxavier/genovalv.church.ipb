@@ -11,6 +11,7 @@ pub mod http;
 pub mod importacao;
 mod local_storage;
 pub mod membros;
+pub mod perfil;
 pub mod router;
 
 pub use app::{App, rotas};

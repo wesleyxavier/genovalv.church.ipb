@@ -42,6 +42,7 @@ export default {
       icon: 'users',
       order: 20,
       acao: 'MembroListar',
+      ocultaNoEscopo: 'Proprio',
     },
   ],
 } satisfies AppModule

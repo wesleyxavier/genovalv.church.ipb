@@ -218,6 +218,7 @@ pub fn validar_membros(
             telefone: registro.telefone,
             email: registro.email,
             data_batismo: registro.data_batismo,
+            data_nascimento: None,
             perfil: None,
             vinculo: registro.vinculo,
         };

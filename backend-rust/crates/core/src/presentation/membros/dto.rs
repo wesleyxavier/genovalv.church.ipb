@@ -15,6 +15,7 @@ pub struct MembroDto {
     pub telefone: Option<String>,
     pub email: Option<String>,
     pub data_batismo: Option<String>,
+    pub data_nascimento: Option<String>,
     pub perfil: Option<String>,
     pub vinculo: Option<String>,
     /// Somente no cadastro.
@@ -30,13 +31,14 @@ impl MembroDto {
             telefone: self.telefone.clone(),
             email: self.email.clone(),
             data_batismo: self.data_batismo.clone(),
+            data_nascimento: self.data_nascimento.clone(),
             perfil: self.perfil.clone(),
             vinculo: self.vinculo.clone(),
         }
     }
 }
 
-/// Item da lista. E-mail e CPF mascarado só para Admin e Secretaria.
+/// Item da lista. E-mail, CPF mascarado e família só para Admin e Secretaria.
 #[derive(Debug, Serialize)]
 pub struct MembroItem {
     #[serde(flatten)]
@@ -45,6 +47,8 @@ pub struct MembroItem {
     pub email: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub cpf_mascarado: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub familia: Option<String>,
 }
 
 impl MembroItem {
@@ -57,6 +61,7 @@ impl MembroItem {
             basico: resumo.basico,
             email: resumo.email.filter(|_| completo),
             cpf_mascarado: cpf_mascarado.filter(|_| completo),
+            familia: resumo.familia.filter(|_| completo),
         }
     }
 }

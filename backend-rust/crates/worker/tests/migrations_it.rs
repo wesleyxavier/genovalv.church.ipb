@@ -6,10 +6,11 @@ use common::{db, migrate};
 use genova_core::application::ports::Stmt;
 use serde_json::json;
 
-const VERSOES: [&str; 3] = [
+const VERSOES: [&str; 4] = [
     "0001_schema_inicial_strict",
     "0002_indices_e_seed_inicial",
     "0003_vinculos_e_invariantes",
+    "0004_telas_design",
 ];
 
 async fn coluna(sql: &str) -> Vec<String> {
@@ -49,7 +50,7 @@ async fn esvaziar() {
 async fn aplica_uma_vez_e_desfaz_migration_com_erro() {
     esvaziar().await;
 
-    // Banco vazio: as três são aplicadas e registradas, em ordem.
+    // Banco vazio: todas são aplicadas e registradas, em ordem.
     let out = migrate(None);
     assert!(
         out.status.success(),

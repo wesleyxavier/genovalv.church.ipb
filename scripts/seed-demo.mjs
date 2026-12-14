@@ -116,6 +116,22 @@ const inserir = (tabela, linhas) =>
 const [lider, liderMinisterio] = [usuarios[3].id, usuarios[4].id]
 const carimbo = { created_at: AT, updated_at: AT }
 
+// Famílias e datas de nascimento fictícias. A primeira é a do usuário Membro.
+export const familias = [
+  { n: 1, nome: 'Família Exemplo Um', pessoas: [[usuarios[5].id, '1985-01-12'], [membro(10), '1987-12-18'], [membro(14), '2014-12-30']] },
+  { n: 2, nome: 'Família Exemplo Dois', pessoas: [[membro(12), '1979-03-02'], [membro(13), '1981-07-25']] },
+].map((f) => ({ ...f, id: id('c', f.n) }))
+await inserir(
+  'familias',
+  familias.map((f) => ({ id: f.id, church_id: CHURCH_ID, nome: f.nome })),
+)
+await inserir(
+  'membros_extra',
+  familias.flatMap((f) =>
+    f.pessoas.map(([pessoa, data]) => ({ membro_id: pessoa, church_id: CHURCH_ID, data_nascimento: data, familia_id: f.id })),
+  ),
+)
+
 export const cultos = [
   { n: 1, titulo: 'Culto de Domingo - Manhã', data: domingo, inicio: '09:00', fim: '11:00' },
   { n: 2, titulo: 'Culto de Domingo - Noite', data: domingo, inicio: '19:00', fim: '20:30' },

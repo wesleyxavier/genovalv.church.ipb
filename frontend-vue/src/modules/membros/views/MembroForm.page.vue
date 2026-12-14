@@ -41,7 +41,15 @@ const erroDe = (campo: string) => (campos.value[campo] ? t(campos.value[campo]) 
 </script>
 
 <template>
-  <PageHeader :title="novo ? t('membros.form.tituloNovo') : t('membros.form.tituloEditar')" />
+  <PageHeader :title="novo ? t('membros.form.tituloNovo') : t('membros.form.tituloEditar')">
+    <RouterLink
+      :to="id ? `/membros/${id}` : '/membros'"
+      :aria-label="t('membros.form.fechar')"
+      class="flex size-11 items-center justify-center rounded-lg text-ink hover:bg-accent-soft"
+    >
+      <AppIcon name="close" />
+    </RouterLink>
+  </PageHeader>
   <ErroMensagem :erro="erro" />
   <p v-if="carregando" role="status" class="text-muted">{{ t('common.carregando') }}</p>
 
@@ -66,6 +74,9 @@ const erroDe = (campo: string) => (campos.value[campo] ? t(campos.value[campo]) 
           <select v-bind="attrs" v-model="form.perfil">
             <option v-for="perfil in PERFIS" :key="perfil" :value="perfil">{{ t(`common.perfis.${perfil}`) }}</option>
           </select>
+        </FormField>
+        <FormField v-slot="attrs" :label="t('membros.campos.dataNascimento')" :error="erroDe('data_nascimento')">
+          <input v-bind="attrs" v-model="form.data_nascimento" type="date" />
         </FormField>
         <FormField v-slot="attrs" :label="t('membros.campos.dataBatismo')" :error="erroDe('data_batismo')">
           <input v-bind="attrs" v-model="form.data_batismo" type="date" />

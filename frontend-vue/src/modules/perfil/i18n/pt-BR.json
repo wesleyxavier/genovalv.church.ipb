@@ -1,0 +1,42 @@
+{
+  "title": "Meu Perfil",
+  "menu": "Meu perfil",
+  "descricao": "Seus dados pessoais e sua família",
+  "desde": "Membro desde {ano}",
+  "abas": "Seções do perfil",
+  "dados": "Dados Pessoais",
+  "familia": "Família",
+  "email": "E-mail",
+  "telefone": "Telefone",
+  "nascimento": "Nascimento",
+  "naoInformado": "Não informado",
+  "semFamilia": "Você ainda não está agrupado em uma família. Fale com a secretaria.",
+  "semFamiliares": "Nenhuma outra pessoa nesta família.",
+  "familiares": "Outras pessoas da família",
+  "editarAcao": "Editar",
+  "voltar": "Voltar",
+  "editar": {
+    "title": "Editar meus dados",
+    "nome": "Nome completo",
+    "dataNascimento": "Data de nascimento",
+    "emailAjuda": "O e-mail é alterado pela secretaria.",
+    "telefoneAjuda": "Opcional. Com DDD.",
+    "cancelar": "Cancelar",
+    "salvar": "Salvar",
+    "salvo": "Dados atualizados."
+  },
+  "senha": {
+    "title": "Alterar senha",
+    "atual": "Senha atual",
+    "nova": "Nova senha",
+    "confirmar": "Confirmar nova senha",
+    "aviso": "Senhas desativadas: o acesso é por link no e-mail. Nenhuma senha é enviada nem guardada.",
+    "cancelar": "Cancelar",
+    "salvar": "Salvar",
+    "sessoes": "Sessões abertas",
+    "sessoesAjuda": "Encerre todas as sessões se perdeu um aparelho. Será preciso entrar novamente.",
+    "encerrar": "Encerrar todas as sessões",
+    "confirmarTexto": "Você sai deste aparelho e de todos os outros.",
+    "confirmarAcao": "Encerrar sessões"
+  }
+}

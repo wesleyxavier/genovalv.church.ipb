@@ -6,7 +6,9 @@ use uuid::Uuid;
 
 use super::http::{HttpRequest, HttpResponse, SESSION_COOKIE};
 use super::router::{Access, HandlerInput, Idem, PublicInput, Route, Router};
-use super::{auth, celulas, ebd, escalas, financeiro, health, importacao, local_storage, membros};
+use super::{
+    auth, celulas, ebd, escalas, financeiro, health, importacao, local_storage, membros, perfil,
+};
 use crate::application::AppState;
 use crate::application::auth::{Credenciais, autenticar};
 use crate::application::ports::{IdempotencyOutcome, LogEvent, LogLevel};
@@ -27,6 +29,7 @@ pub fn rotas(state: &AppState) -> Router {
         local_storage::register(&mut r);
     }
     membros::routes::register(&mut r);
+    perfil::routes::register(&mut r);
     ebd::routes::register(&mut r);
     escalas::routes::register(&mut r);
     celulas::routes::register(&mut r);

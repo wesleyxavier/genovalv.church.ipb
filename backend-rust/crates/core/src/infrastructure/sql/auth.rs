@@ -119,10 +119,79 @@ pub fn criar_convite(
 pub fn usar_convite(church_id: Uuid, token_hash: &str, agora: &str) -> Stmt {
     Stmt::new(
         "UPDATE convites_acesso SET usado_em = ? \
-         WHERE token_hash = ? AND church_id = ? AND usado_em IS NULL AND expires_at > ?",
+         WHERE token_hash = ? AND church_id = ? AND usado_em IS NULL AND expires_at > ? \
+         AND EXISTS (SELECT 1 FROM membros m WHERE m.id = convites_acesso.membro_id \
+           AND m.church_id = convites_acesso.church_id AND m.ativo = 1)",
     )
     .bind(agora)
     .bind(token_hash)
     .bind(church_id)
     .bind(agora)
+}
+
+/// Link pedido pela própria pessoa: só grava para membro ativo com o e-mail e sem pedido recente.
+pub fn criar_link(
+    church_id: Uuid,
+    token_hash: &str,
+    email: &str,
+    expires_at: &str,
+    agora: &str,
+    recente_desde: &str,
+) -> Stmt {
+    Stmt::new(
+        "INSERT INTO convites_acesso (token_hash, church_id, membro_id, email_destino, expires_at, created_at) \
+         SELECT ?, m.church_id, m.id, m.email, ?, ? FROM membros m \
+         WHERE m.church_id = ? AND m.email = ? AND m.ativo = 1 AND NOT EXISTS \
+           (SELECT 1 FROM convites_acesso c WHERE c.church_id = m.church_id AND c.membro_id = m.id \
+            AND c.usado_em IS NULL AND c.created_at > ?) \
+         ORDER BY m.id LIMIT 1",
+    )
+    .bind(token_hash)
+    .bind(expires_at)
+    .bind(agora)
+    .bind(church_id)
+    .bind(email)
+    .bind(recente_desde)
+}
+
+pub struct SessaoDoConvite<'a> {
+    pub id: &'a str,
+    pub church_id: Uuid,
+    pub token_hash: &'a str,
+    pub chave_nova: &'a str,
+    pub device_expires_at: &'a str,
+    pub expires_at: &'a str,
+    pub agora: &'a str,
+}
+
+/// Executar logo após [`usar_convite`]: `changes() = 1` garante que só o primeiro uso cria sessão.
+/// Preserva a chave offline de uma sessão ainda dentro do limite do aparelho.
+pub fn criar_sessao_do_convite(s: SessaoDoConvite<'_>) -> Stmt {
+    Stmt::new(
+        "INSERT INTO sessoes (id, church_id, user_id, indexeddb_key_b64, device_expires_at, expires_at, created_at) \
+         SELECT ?, c.church_id, c.membro_id, COALESCE((SELECT a.indexeddb_key_b64 FROM sessoes a \
+           WHERE a.church_id = c.church_id AND a.user_id = c.membro_id AND a.device_expires_at > ? \
+           ORDER BY a.created_at DESC LIMIT 1), ?), ?, ?, ? FROM convites_acesso c \
+         WHERE c.token_hash = ? AND c.church_id = ? AND changes() = 1",
+    )
+    .bind(s.id)
+    .bind(s.agora)
+    .bind(s.chave_nova)
+    .bind(s.device_expires_at)
+    .bind(s.expires_at)
+    .bind(s.agora)
+    .bind(s.token_hash)
+    .bind(s.church_id)
+}
+
+pub fn dono_do_convite(church_id: Uuid, token_hash: &str) -> Stmt {
+    Stmt::new("SELECT membro_id FROM convites_acesso WHERE token_hash = ? AND church_id = ?")
+        .bind(token_hash)
+        .bind(church_id)
+}
+
+pub fn apagar_sessoes(church_id: Uuid, user_id: Uuid) -> Stmt {
+    Stmt::new("DELETE FROM sessoes WHERE church_id = ? AND user_id = ?")
+        .bind(church_id)
+        .bind(user_id)
 }

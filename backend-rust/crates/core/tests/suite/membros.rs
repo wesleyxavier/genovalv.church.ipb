@@ -42,6 +42,9 @@ fn basico(id: &str, cpf: Option<&str>) -> Row {
         ("retencao_ate", DbValue::Null),
         ("anonimizado_em", DbValue::Null),
         ("created_at", AGORA.into()),
+        ("data_nascimento", DbValue::Null),
+        ("familia_id", DbValue::Null),
+        ("familia", opt(Some("Família Exemplo"))),
     ])
 }
 
@@ -134,6 +137,7 @@ fn validacao_normaliza_e_acumula_erros_por_campo() {
         telefone: Some("(11) 90000-0000".into()),
         email: Some("Pessoa@Example.com".into()),
         data_batismo: Some("2020-01-01".into()),
+        data_nascimento: Some("1990-02-03".into()),
         perfil: Some("Secretaria".into()),
         vinculo: Some("CONGREGADO".into()),
     };
@@ -164,6 +168,7 @@ fn validacao_normaliza_e_acumula_erros_por_campo() {
         telefone: Some("11x".into()),
         email: Some("sem-arroba".into()),
         data_batismo: Some("2999-01-01".into()),
+        data_nascimento: Some("1800-01-01".into()),
         perfil: Some("Root".into()),
         vinculo: Some("OUTRO".into()),
     };
@@ -179,6 +184,7 @@ fn validacao_normaliza_e_acumula_erros_por_campo() {
             "email",
             "telefone",
             "data_batismo",
+            "data_nascimento",
             "perfil",
             "vinculo"
         ]
@@ -402,6 +408,7 @@ fn ficha_completa(f: &Fakes, id: &str) {
         nome("Turma Exemplo"),
         nome("Célula Exemplo"),
         nome("Louvor"),
+        nome("Pessoa Parente"),
     ]);
 }
 
@@ -417,6 +424,8 @@ fn ficha_sensivel_audita_na_mesma_transacao() {
         assert_eq!(body["vinculos"]["turmas"][0], "Turma Exemplo");
         assert_eq!(body["vinculos"]["celulas"][0], "Célula Exemplo");
         assert_eq!(body["vinculos"]["ministerios"][0], "Louvor");
+        assert_eq!(body["vinculos"]["familiares"][0], "Pessoa Parente");
+        assert_eq!(body["familia"], "Família Exemplo");
         assert_eq!(f.db.calls.borrow()[1].kind, CallKind::Transaction);
         assert!(sql_do(&f, 1)[1].contains("auditoria_acesso_dados"));
     }
@@ -628,4 +637,24 @@ fn rotina_anonimiza_vencidos() {
     assert_eq!(block_on(rotina_diaria(&f.state)), Ok(0));
     f.db.push_err(DbError::Unavailable);
     assert!(block_on(rotina_diaria(&f.state)).is_err());
+}
+
+#[test]
+fn data_de_nascimento_e_gravada_junto_com_o_cadastro() {
+    let f = preparar("Admin");
+    let corpo = cadastro(json!({ "data_nascimento": "1990-02-03" }));
+    assert_eq!(enviar_como(&f, "Admin", criar(&corpo)).status, 201);
+    assert_eq!(f.db.calls.borrow()[1].kind, CallKind::Transaction);
+    assert!(sql_do(&f, 1)[1].contains("INSERT INTO membros_extra"));
+
+    let f = preparar("Admin");
+    f.db.push_rows(vec![situacao("Membro", true, false)]);
+    f.db.push(vec![affected(1)]);
+    let res = enviar_como(&f, "Admin", atualizar(OUTRO, &corpo));
+    assert_eq!(res.status, 204);
+    assert!(sql_do(&f, 2)[1].contains("changes() = 1"));
+    assert_eq!(
+        f.db.calls.borrow()[2].stmts[1].args[2],
+        DbValue::from("1990-02-03")
+    );
 }

@@ -14,6 +14,7 @@ use genova_core::application::ports::{ClockPort, DbPort, FileStoragePort, Mailer
 use genova_core::application::{AppConfig, AppState, DevAuthConfig, rotina};
 use genova_core::domain::shared::DEFAULT_CHURCH_ID;
 use genova_core::infrastructure::hrana::HranaDb;
+use genova_core::infrastructure::mailer::SimulatedMailer;
 use genova_core::infrastructure::sql::SqlIdempotency;
 use genova_core::infrastructure::storage::LocalDiskStorageAdapter;
 use genova_core::presentation::App;
@@ -62,7 +63,9 @@ fn montar_estado(env: &Env) -> worker::Result<AppState> {
         secret,
     });
     let (storage, local_storage) = escolher_storage(local);
-    let mailer: Option<Rc<dyn MailerPort>> = None; // Fase 7: SMTP sob `prod-cloud`.
+    // Fase 7: SMTP sob `prod-cloud`. Com `dev-auth`, o envio é simulado.
+    let mailer: Option<Rc<dyn MailerPort>> =
+        cfg!(feature = "dev-auth").then(|| Rc::new(SimulatedMailer) as Rc<dyn MailerPort>);
 
     Ok(AppState {
         config,

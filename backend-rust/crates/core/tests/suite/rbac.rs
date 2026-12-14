@@ -4,7 +4,7 @@ use genova_core::domain::rbac::{Acao, Escopo, Perfil, PermissaoPolicy};
 
 /// Colunas: Admin, Secretaria, Tesouraria, ProfessorEBD, LiderCelula, LiderMinisterio, Membro.
 /// G=Global T=SuaTurma C=SuaCelula E=SuaEquipe M=SeuMinisterio P=Próprio -=Negado.
-const ESPERADO: [(&str, &str); 24] = [
+const ESPERADO: [(&str, &str); 37] = [
     ("Sessao", "PPPPPPP"),
     ("ConviteCriar", "GG-----"),
     ("MembroListar", "GGGTCEP"),
@@ -29,6 +29,19 @@ const ESPERADO: [(&str, &str); 24] = [
     ("Importar", "GGG----"),
     ("ImportarMembros", "GG-----"),
     ("ImportarSaldos", "G-G----"),
+    ("PerfilProprio", "PPPPPPP"),
+    ("FamiliaGerenciar", "GG-----"),
+    ("ComunicadoConsultar", "GGGGGGG"),
+    ("ComunicadoGerenciar", "GG-----"),
+    ("EventoConsultar", "GGGGGGG"),
+    ("EventoGerenciar", "GG-----"),
+    ("EventoInscrever", "PPPPPPP"),
+    ("PainelAdministrativo", "GG-----"),
+    ("AniversarianteVer", "GG-----"),
+    ("UsuarioGerenciar", "G------"),
+    ("AuditoriaVer", "G------"),
+    ("RelatorioVer", "GGG----"),
+    ("ConfiguracaoGerenciar", "G------"),
 ];
 
 fn codigo(escopo: Escopo) -> char {

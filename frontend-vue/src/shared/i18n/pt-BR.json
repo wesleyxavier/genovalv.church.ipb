@@ -33,7 +33,7 @@
     "sair": "Sair",
     "altoContraste": "Alto contraste",
     "offline": "Sem conexão",
-    "usuarioAtual": "Usuário: {nome}, {perfil}",
+    "usuarioAtual": "{iniciais}: meu perfil, {nome}, {perfil}",
     "paginaInicial": "Genova Church, página inicial"
   },
   "errors": {
@@ -62,6 +62,10 @@
     "ERR_NOME_EXIBICAO_INVALIDO": "Informe o nome de exibição, de 2 a 60 caracteres.",
     "ERR_TELEFONE_INVALIDO": "Telefone inválido. Informe o DDD e o número.",
     "ERR_DATA_BATISMO_INVALIDA": "Data de batismo inválida ou futura.",
+    "ERR_DATA_NASCIMENTO_INVALIDA": "Data de nascimento inválida ou futura.",
+    "ERR_FAMILIA_INVALIDA": "Escolha uma família da lista.",
+    "ERR_FAMILIA_NOME_INVALIDO": "Informe o nome da família, de 2 a 80 caracteres.",
+    "ERR_FAMILIA_DUPLICADA": "Já existe uma família com este nome.",
     "ERR_PERFIL_INVALIDO": "Perfil inválido.",
     "ERR_VINCULO_INVALIDO": "Vínculo inválido.",
     "ERR_CPF_DUPLICADO": "Este CPF já pertence a outro membro.",
