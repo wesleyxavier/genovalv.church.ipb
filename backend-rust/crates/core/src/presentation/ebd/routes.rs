@@ -13,19 +13,23 @@ use crate::presentation::router::{HandlerFuture, HandlerInput, Idem, Router};
 
 pub fn register(r: &mut Router) {
     r.get("/api/ebd/classes", Acao::EbdConsultar, listar);
-    r.post("/api/ebd/classes", Acao::EbdGerenciar, criar);
+    r.post("/api/ebd/classes", Acao::EbdGerenciar, criar)
+        .audita("ebd.classe_criar", "classe");
     r.get("/api/ebd/classes/{id}", Acao::EbdConsultar, detalhar);
-    r.put("/api/ebd/classes/{id}", Acao::EbdGerenciar, atualizar);
+    r.put("/api/ebd/classes/{id}", Acao::EbdGerenciar, atualizar)
+        .audita("ebd.classe_editar", "classe");
     r.put(
         "/api/ebd/classes/{id}/matriculas/{membro_id}",
         Acao::EbdGerenciar,
         matricular,
-    );
+    )
+    .audita("ebd.matricular", "classe");
     r.delete(
         "/api/ebd/classes/{id}/matriculas/{membro_id}",
         Acao::EbdGerenciar,
         desmatricular,
-    );
+    )
+    .audita("ebd.desmatricular", "classe");
     r.get(
         "/api/ebd/classes/{id}/chamadas",
         Acao::EbdConsultar,
@@ -41,7 +45,8 @@ pub fn register(r: &mut Router) {
         Acao::EbdRegistrarChamada,
         registrar,
     )
-    .idempotency(Idem::Required);
+    .idempotency(Idem::Required)
+    .audita("ebd.chamada", "classe");
     r.get("/api/ebd/offline-pacote", Acao::EbdRegistrarChamada, pacote);
 }
 

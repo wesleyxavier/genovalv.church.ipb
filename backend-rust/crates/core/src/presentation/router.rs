@@ -50,11 +50,18 @@ pub struct Route {
     pub max_body: usize,
     /// Corpo binário: dispensa `Content-Type: application/json`.
     pub raw_body: bool,
+    /// `(acao, entidade)` gravadas no histórico quando a rota responde com sucesso.
+    pub auditoria: Option<(&'static str, &'static str)>,
 }
 
 impl Route {
     pub fn idempotency(&mut self, idem: Idem) -> &mut Self {
         self.idem = idem;
+        self
+    }
+
+    pub fn audita(&mut self, acao: &'static str, entidade: &'static str) -> &mut Self {
+        self.auditoria = Some((acao, entidade));
         self
     }
 
@@ -121,6 +128,7 @@ impl Router {
             idem,
             max_body: MAX_BODY_BYTES,
             raw_body: false,
+            auditoria: None,
         });
         &mut self.routes[index]
     }

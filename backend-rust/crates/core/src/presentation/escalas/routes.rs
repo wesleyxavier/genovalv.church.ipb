@@ -13,35 +13,44 @@ use crate::presentation::router::{HandlerFuture, HandlerInput, Router};
 
 pub fn register(r: &mut Router) {
     r.get("/api/cultos", Acao::EscalaConsultar, listar);
-    r.post("/api/cultos", Acao::CultoGerenciar, criar);
-    r.put("/api/cultos/{id}", Acao::CultoGerenciar, atualizar);
-    r.delete("/api/cultos/{id}", Acao::CultoGerenciar, excluir);
+    r.post("/api/cultos", Acao::CultoGerenciar, criar)
+        .audita("escala.culto_criar", "culto");
+    r.put("/api/cultos/{id}", Acao::CultoGerenciar, atualizar)
+        .audita("escala.culto_editar", "culto");
+    r.delete("/api/cultos/{id}", Acao::CultoGerenciar, excluir)
+        .audita("escala.culto_excluir", "culto");
     r.get("/api/cultos/{id}/escalas", Acao::EscalaConsultar, obter);
-    r.post("/api/cultos/{id}/escalas", Acao::EscalaGerenciar, escalar);
+    r.post("/api/cultos/{id}/escalas", Acao::EscalaGerenciar, escalar)
+        .audita("escala.escalar", "culto");
     r.get(
         "/api/cultos/{id}/candidatos",
         Acao::EscalaGerenciar,
         candidatos,
     );
-    r.put("/api/escalas/{id}", Acao::EscalaGerenciar, alterar);
-    r.delete("/api/escalas/{id}", Acao::EscalaGerenciar, remover);
+    r.put("/api/escalas/{id}", Acao::EscalaGerenciar, alterar)
+        .audita("escala.alterar", "escala");
+    r.delete("/api/escalas/{id}", Acao::EscalaGerenciar, remover)
+        .audita("escala.remover", "escala");
     r.post(
         "/api/escalas/{id}/substituicao",
         Acao::EscalaGerenciar,
         substituir,
-    );
+    )
+    .audita("escala.substituir", "escala");
     r.get("/api/escalas/offline-pacote", Acao::EscalaConsultar, pacote);
     r.get("/api/ministerios", Acao::EscalaGerenciar, ministerios);
     r.put(
         "/api/ministerios/{nome}/{papel}/{membro_id}",
         Acao::VinculoGerenciar,
         vincular,
-    );
+    )
+    .audita("escala.vinculo_incluir", "membro");
     r.delete(
         "/api/ministerios/{nome}/{papel}/{membro_id}",
         Acao::VinculoGerenciar,
         desvincular,
-    );
+    )
+    .audita("escala.vinculo_remover", "membro");
 }
 
 /// Identificador malformado não existe.

@@ -296,6 +296,35 @@ await pipeline([
     [id('b', 1), AT, id('a', 1)],
   ),
 ])
+// Administração: dados da igreja, aniversariantes do mês, um convite sem uso e o histórico.
+await inserir('configuracoes', [{ church_id: CHURCH_ID, nome: 'Igreja Exemplo', endereco: 'Rua Exemplo, 123' }])
+const mesAtual = hoje.slice(5, 7)
+await inserir(
+  'membros_extra',
+  [[15, '1994-06'], [16, '1981-12'], [17, '2008-18'], [18, '1975-25']].map(([n, anoDia]) => {
+    const [ano, dia] = anoDia.split('-')
+    return { membro_id: membro(n), church_id: CHURCH_ID, data_nascimento: `${ano}-${mesAtual}-${dia}` }
+  }),
+)
+await inserir('convites_acesso', [
+  {
+    token_hash: '0'.repeat(64), church_id: CHURCH_ID, membro_id: membro(19), email_destino: 'pessoa19@example.com',
+    expires_at: `${somarDias(hoje, 7)}T12:00:00Z`, created_at: `${somarDias(hoje, -1)}T12:00:00Z`,
+  },
+])
+const admin = '01930000-0000-7000-8000-000000000002'
+await inserir(
+  'auditoria_acoes',
+  [
+    [1, secretaria, 'comunicado.publicar', 'comunicado', id('d', 1), -4],
+    [2, admin, 'usuario.permissao', 'membro', secretaria, -3],
+    [3, secretaria, 'evento.publicar', 'evento', id('e', 1), -2],
+  ].map(([n, ator, acao, entidade, alvo, dias]) => ({
+    id: id('f', n), church_id: CHURCH_ID, actor_user_id: ator, acao, entidade, entidade_id: alvo,
+    created_at: `${somarDias(hoje, dias)}T12:00:00Z`,
+  })),
+)
+
 console.log(
   `seed-demo: ${usuarios.length} usuarios, ${membros.length} membros, ${classes.length} classes, ` +
     `${comunicados.length} comunicados, ${eventos.length} eventos, ${cultos.length} cultos e ${celulas.length} celulas ficticios garantidos`,

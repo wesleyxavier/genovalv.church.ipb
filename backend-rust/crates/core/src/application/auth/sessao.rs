@@ -97,6 +97,15 @@ impl ObterSessaoAtualUseCase<'_> {
                 }),
                 sql::limpar_sessoes_expiradas(ctx.church_id, ctx.user_id, &agora),
                 sql::sessao_do_usuario(ctx.church_id, ctx.user_id, &id, &agora),
+                registrar(AcaoAuditada {
+                    id: self.state.ids.uuid_v7(),
+                    church_id: ctx.church_id,
+                    ator: ctx.user_id,
+                    acao: "acesso.entrar",
+                    entidade: "membro",
+                    entidade_id: ctx.user_id,
+                    em: &agora,
+                }),
             ])
             .await?;
         let row = results

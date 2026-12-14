@@ -4,6 +4,8 @@
 **Data:** 14 de Dezembro de 2026  
 **Escopo de Entrega Imediata:** Fases 1 a 6 (100% funcional localmente via `docker compose`, com `dev-auth`, `sqld`, `wrangler dev`, storage local compatível com R2 e suíte completa de testes automatizados). Fase 7 (Cutover de Nuvem / Auth0 / R2 / Backup) isolada por interfaces e feature flags para o momento do deploy.
 
+> **Versão vigente:** este PRD somado ao [PRD v11.1.0](../../11.1.0/prd/feature-telas-design.md), que acrescenta as telas do design.
+
 ---
 
 ## 1. Visão Geral do Produto e Contexto Operacional

@@ -23,8 +23,9 @@ const FAMILIA: &str = "(SELECT f.nome FROM membros_extra x JOIN familias f ON f.
      WHERE x.membro_id = membros.id AND x.church_id = membros.church_id) AS familia";
 
 /// Impede que a escrita deixe a igreja sem Admin ativo.
-const NAO_E_ULTIMO_ADMIN: &str = "(perfil <> 'Admin' OR EXISTS (SELECT 1 FROM membros a \
-     WHERE a.church_id = membros.church_id AND a.perfil = 'Admin' AND a.ativo = 1 AND a.id <> membros.id))";
+pub(crate) const NAO_E_ULTIMO_ADMIN: &str = "(perfil <> 'Admin' OR EXISTS (SELECT 1 FROM membros a \
+     WHERE a.church_id = membros.church_id AND a.perfil = 'Admin' AND a.ativo = 1 AND a.id <> membros.id \
+     AND NOT EXISTS (SELECT 1 FROM membros_extra b WHERE b.membro_id = a.id AND b.bloqueado_em IS NOT NULL)))";
 
 /// Filtro do alcance. O próprio registro é sempre visível (design D2).
 fn filtro_alcance(alcance: Alcance, sql: &mut String, args: &mut Vec<DbValue>) {

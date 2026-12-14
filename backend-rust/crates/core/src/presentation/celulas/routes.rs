@@ -12,19 +12,23 @@ use crate::presentation::router::{HandlerFuture, HandlerInput, Router};
 
 pub fn register(r: &mut Router) {
     r.get("/api/celulas", Acao::CelulaConsultar, listar);
-    r.post("/api/celulas", Acao::CelulaGerenciar, criar);
+    r.post("/api/celulas", Acao::CelulaGerenciar, criar)
+        .audita("celula.criar", "celula");
     r.get("/api/celulas/{id}", Acao::CelulaConsultar, detalhar);
-    r.put("/api/celulas/{id}", Acao::CelulaGerenciar, atualizar);
+    r.put("/api/celulas/{id}", Acao::CelulaGerenciar, atualizar)
+        .audita("celula.editar", "celula");
     r.put(
         "/api/celulas/{id}/membros/{membro_id}",
         Acao::CelulaGerenciar,
         adicionar,
-    );
+    )
+    .audita("celula.participante_incluir", "celula");
     r.delete(
         "/api/celulas/{id}/membros/{membro_id}",
         Acao::CelulaGerenciar,
         remover,
-    );
+    )
+    .audita("celula.participante_remover", "celula");
     r.get(
         "/api/celulas/{id}/reunioes",
         Acao::CelulaConsultar,
@@ -34,12 +38,14 @@ pub fn register(r: &mut Router) {
         "/api/celulas/{id}/reunioes",
         Acao::CelulaRegistrarReuniao,
         registrar,
-    );
+    )
+    .audita("celula.reuniao", "celula");
     r.put(
         "/api/celulas/{id}/reunioes/{reuniao_id}",
         Acao::CelulaRegistrarReuniao,
         corrigir,
-    );
+    )
+    .audita("celula.reuniao_corrigir", "celula");
 }
 
 /// Identificador malformado não existe.

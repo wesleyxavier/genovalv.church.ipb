@@ -1,10 +1,32 @@
 # Genova Church
 
-Sistema de Gestão Eclesiástica para uma comunidade de cerca de 300 membros: membros e LGPD, EBD (com chamada offline), escalas de culto, células, financeiro e repasses missionários e importação de legado.
+Sistema de Gestão Eclesiástica para uma comunidade de cerca de 300 membros: acesso por convite, membros e LGPD, comunicados, eventos, EBD (com chamada offline), escalas de culto, células, financeiro e repasses missionários, importação de legado e administração.
 
-Estado: Fases 1 a 6 do [PRD v11.0](docs/11.0.0/prd/genova-church.md) implementadas e executáveis localmente. A Fase 7 (nuvem) não foi implementada.
+Estado: Fases 1 a 6 do [PRD v11.0](docs/11.0.0/prd/genova-church.md) e as telas do [PRD v11.1.0](docs/11.1.0/prd/feature-telas-design.md) implementadas e executáveis localmente. A Fase 7 (nuvem) não foi implementada.
 
-Telas e resultados dos testes: [evidências](docs/11.0.0/evidencias/README.md) e [quality gates](docs/11.0.0/evidencias/quality-gates.md).
+Telas e resultados dos testes: [evidências 11.1.0](docs/11.1.0/evidencias/README.md), [quality gates](docs/11.1.0/evidencias/quality-gates.md) e [evidências 11.0.0](docs/11.0.0/evidencias/README.md).
+
+## Telas
+
+| Tela | Caminho | Quem usa |
+| --- | --- | --- |
+| Entrar, pedir link, ativar convite | `/acesso`, `/recuperar`, `/ativar` | Todos |
+| Início: painel do membro | `/` | Perfis sem painel administrativo |
+| Início: painel administrativo | `/` | Admin, Secretaria |
+| Aniversariantes | `/aniversariantes` | Admin, Secretaria |
+| Meu perfil, editar, senha e sessões | `/perfil` | Todos |
+| Membros: lista, ficha, cadastro, LGPD | `/membros` | Conforme o alcance do perfil |
+| Comunicados: lista, detalhe, edição | `/comunicados` | Todos consultam; Admin e Secretaria gerenciam |
+| Eventos: agenda, detalhe, inscrições, edição | `/eventos` | Todos consultam; Admin e Secretaria gerenciam |
+| EBD: classes, chamada, pendências | `/ebd` | Admin, Secretaria, Professor |
+| Escalas e ministérios | `/escalas` | Todos consultam |
+| Células e reuniões | `/celulas` | Admin, Secretaria, Líder de célula |
+| Financeiro | `/financeiro` | Admin, Tesouraria; balancete para a Secretaria |
+| Importação | `/importacao` | Admin, Secretaria, Tesouraria |
+| Usuários e permissões | `/usuarios` | Admin |
+| Relatórios | `/relatorios` | Admin, Secretaria, Tesouraria |
+| Histórico de atividades | `/auditoria` | Admin |
+| Configurações: igreja, tema, sessão | `/configuracoes` | Todos; dados da igreja só o Admin altera |
 
 ## Stack
 
@@ -43,13 +65,13 @@ A tela inicial lista um usuário fictício por perfil. Não há senha. O seed cr
 
 | Perfil | Alcance principal |
 | --- | --- |
-| Administrador | Todos os módulos |
-| Secretaria | Membros, EBD, células, escalas, balancete, importação de membros |
-| Tesouraria | Financeiro, ofertas da EBD, importação de saldos |
+| Administrador | Todos os módulos, usuários, auditoria e configurações |
+| Secretaria | Membros, comunicados, eventos, EBD, células, escalas, balancete, relatórios, importação de membros |
+| Tesouraria | Financeiro, ofertas da EBD, relatórios, importação de saldos |
 | Professor da EBD | Chamada da própria turma |
 | Líder de célula | Reuniões do próprio grupo |
 | Líder de ministério | Escala do próprio ministério |
-| Membro | Próprio cadastro e consulta de escalas |
+| Membro | Próprio perfil, comunicados, eventos, inscrições e escalas |
 
 A API aceita os cabeçalhos `X-Dev-User-Id` e `X-Dev-Profile` somente no build `dev-auth` com `APP_ENV=dev`. Fora de `dev`, o build `dev-auth` responde 500.
 
@@ -82,18 +104,21 @@ Sem `E2E_RESET=1`, o Playwright preserva o banco e cria registros de teste com s
 | `scripts/` | Entrypoint, seed, reset de teste e quality gates |
 | `openspec/` | Especificações e decisões (`design.md`) |
 
-## O que ficou fora
+## O que falta
 
 Fase 7 (somente portas e feature flag `prod-cloud`):
 
-- Auth0 (Google e Magic Link), validação de JWT e emissão de convite por SMTP.
+- Auth0 (Google e Magic Link), validação de JWT e envio real de convite por SMTP. No ambiente local, o envio é simulado.
 - Adapter R2 com URL assinada SigV4. O adapter atual responde indisponível. Ele também precisa de um `sha256` do objeto (o comprovante é conferido por hash) e de escrita única.
 - Deploy em Cloudflare e Turso, backup (`turso db dump`, `age`, Google Drive) e `rclone` do R2.
+
+Fluxos ainda não definidos (sugestões no [PRD v11.1.0](docs/11.1.0/prd/feature-telas-design.md)): visitante que vira membro, transferência, desligamento e falecimento, registro de batismo e entrada, cadastro individual de visitante na EBD.
 
 Outros limites:
 
 - Traduções `en` e `es`; multi-tenancy ativa.
-- Itens somente do mockup: senha, comunicados, eventos, pastoral, famílias, notificações e gráfico financeiro.
+- Itens do mockup marcados como "Futuro" (patrimônio, pastoral, diaconia, louvor, mídia, inventário) e pedidos de oração.
+- Senha: os campos aparecem desabilitados; o acesso é por link ou Google.
 - Fechamento mensal não tem reabertura.
 - Testes de leitor de tela (NVDA, VoiceOver, TalkBack) não foram feitos. A verificação é automática, com `axe-core`.
 - Uso real exige avaliação dos limites de CPU do plano gratuito da Cloudflare, não medidos localmente.

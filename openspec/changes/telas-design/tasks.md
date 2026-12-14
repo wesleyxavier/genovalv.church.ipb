@@ -16,16 +16,16 @@
 - [x] 2.3 Commit local
 
 ## 3. Painel e administração
-- [ ] 3.1 `painel` e aniversariantes
-- [ ] 3.2 Usuários, auditoria, relatórios, configurações
-- [ ] 3.3 Commit local
+- [x] 3.1 `painel` e aniversariantes
+- [x] 3.2 Usuários, auditoria, relatórios, configurações
+- [x] 3.3 Commit local
 
 ## 4. Testes
-- [ ] 4.1 `scripts/quality-gates.sh` completo
-- [ ] 4.2 E2E e screenshots desktop/mobile em `docs/11.1.0/evidencias/`
+- [x] 4.1 `scripts/quality-gates.sh` completo
+- [x] 4.2 E2E e screenshots desktop/mobile em `docs/11.1.0/evidencias/`
 
 ## 5. Pre-PR
-- [ ] 5.1 README, `graphify update .`, merge de `origin/develop`
+- [x] 5.1 README, `graphify update .`, merge de `origin/develop`
 
 ## 6. Create PR
 - [ ] 6.1 Perguntar antes de push e PR

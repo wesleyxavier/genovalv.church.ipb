@@ -134,6 +134,12 @@ impl AceitarConviteUseCase<'_> {
                     agora: &agora,
                 }),
                 sql::dono_do_convite(church_id, &convite),
+                sql::registrar_entrada_por_convite(
+                    self.state.ids.uuid_v7(),
+                    church_id,
+                    &convite,
+                    &agora,
+                ),
             ])
             .await?;
         let usado = results.first().is_some_and(|r| r.rows_affected == 1);

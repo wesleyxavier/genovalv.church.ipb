@@ -7,7 +7,8 @@ use crate::presentation::router::{HandlerFuture, HandlerInput, Idem, Router};
 /// A permissão por tipo (membros ou saldos) é conferida no caso de uso.
 pub fn register(r: &mut Router) {
     r.post("/api/importacao/lote", Acao::Importar, lote)
-        .idempotency(Idem::Required);
+        .idempotency(Idem::Required)
+        .audita("importacao.lote", "importacao");
 }
 
 /// A resposta traz somente contagens: nada de dado pessoal fica na idempotência.

@@ -37,7 +37,8 @@ pub fn register(r: &mut Router) {
         "/api/financeiro/fechamentos",
         Acao::FinanceiroFecharMes,
         fechar,
-    );
+    )
+    .audita("financeiro.fechamento", "fechamento");
     r.get(
         "/api/financeiro/lancamentos",
         Acao::FinanceiroVerLancamentos,
@@ -48,13 +49,15 @@ pub fn register(r: &mut Router) {
         Acao::FinanceiroLancar,
         lancar,
     )
-    .idempotency(Idem::Required);
+    .idempotency(Idem::Required)
+    .audita("financeiro.lancamento", "lancamento");
     r.post(
         "/api/financeiro/lancamentos/{id}/estorno",
         Acao::FinanceiroLancar,
         estornar,
     )
-    .idempotency(Idem::Required);
+    .idempotency(Idem::Required)
+    .audita("financeiro.estorno", "lancamento");
     r.get(
         "/api/financeiro/lancamentos/{id}/comprovante",
         Acao::FinanceiroVerLancamentos,
@@ -74,12 +77,14 @@ pub fn register(r: &mut Router) {
         "/api/financeiro/compromissos",
         Acao::FinanceiroLancar,
         criar_compromisso,
-    );
+    )
+    .audita("financeiro.compromisso_criar", "compromisso");
     r.put(
         "/api/financeiro/compromissos/{id}",
         Acao::FinanceiroLancar,
         atualizar_compromisso,
-    );
+    )
+    .audita("financeiro.compromisso_editar", "compromisso");
     r.get(
         "/api/financeiro/ofertas-ebd",
         Acao::FinanceiroConfirmarOferta,
@@ -89,7 +94,8 @@ pub fn register(r: &mut Router) {
         "/api/financeiro/ofertas-ebd/{id}/confirmacao",
         Acao::FinanceiroConfirmarOferta,
         confirmar,
-    );
+    )
+    .audita("financeiro.oferta_confirmar", "oferta");
 }
 
 #[derive(Default, Deserialize)]

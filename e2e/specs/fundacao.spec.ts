@@ -3,14 +3,14 @@ import { ADMIN_ID, expect, type Perfil, test } from '../fixtures/test'
 const MODULOS = ['Membros', 'Comunicados', 'Eventos', 'EBD', 'Escalas', 'Células', 'Financeiro', 'Importação']
 
 const MENU: Record<Perfil, string[]> = {
-  Administrador: ['Meu perfil', ...MODULOS],
-  Secretaria: ['Meu perfil', ...MODULOS],
-  Tesouraria: ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas', 'Financeiro', 'Importação'],
-  'Professor da EBD': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'EBD', 'Escalas'],
-  'Líder de célula': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas', 'Células'],
-  'Líder de ministério': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas'],
+  Administrador: ['Meu perfil', ...MODULOS, 'Usuários', 'Relatórios', 'Auditoria', 'Configurações'],
+  Secretaria: ['Meu perfil', ...MODULOS, 'Relatórios', 'Configurações'],
+  Tesouraria: ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas', 'Financeiro', 'Importação', 'Relatórios', 'Configurações'],
+  'Professor da EBD': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'EBD', 'Escalas', 'Configurações'],
+  'Líder de célula': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas', 'Células', 'Configurações'],
+  'Líder de ministério': ['Meu perfil', 'Membros', 'Comunicados', 'Eventos', 'Escalas', 'Configurações'],
   // O próprio cadastro fica em "Meu perfil".
-  Membro: ['Meu perfil', 'Comunicados', 'Eventos', 'Escalas'],
+  Membro: ['Meu perfil', 'Comunicados', 'Eventos', 'Escalas', 'Configurações'],
 }
 
 test.describe('plataforma', () => {
@@ -109,8 +109,8 @@ test.describe('acesso', () => {
 test.describe('início e navegação', () => {
   test('início com dados reais da API', async ({ page, entrar, axe, capturar }) => {
     await entrar()
-    await expect(page.getByText('Sistema operacional')).toBeVisible()
-    await expect(page.getByRole('region', { name: 'Atalhos' }).getByRole('link')).toHaveCount(9)
+    await expect(page.getByRole('region', { name: 'Tarefas Pendentes' })).toBeVisible()
+    await expect(page.getByRole('region', { name: 'Atalhos' }).getByRole('link')).toHaveCount(13)
     await axe()
     await capturar('01-fundacao-inicio')
   })
@@ -189,14 +189,14 @@ test.describe('início e navegação', () => {
     await expect(botao).toHaveAttribute('aria-pressed', 'true')
     await page.reload()
     await expect(page.locator('html')).toHaveClass(/hc/)
-    await expect(page.getByText('Sistema operacional')).toBeVisible()
+    await expect(page.getByRole('region', { name: 'Tarefas Pendentes' })).toBeVisible()
     await axe()
     await capturar('01-fundacao-alto-contraste')
   })
 
   test('alvos de toque têm ao menos 44 px', async ({ page, entrar }) => {
     await entrar()
-    await expect(page.getByText('Sistema operacional')).toBeVisible()
+    await expect(page.getByRole('region', { name: 'Tarefas Pendentes' })).toBeVisible()
     const pequenos = await page.locator('a:visible, button:visible').evaluateAll((elementos) =>
       elementos
         .map((e) => ({ texto: e.textContent?.trim(), ...e.getBoundingClientRect().toJSON() }))

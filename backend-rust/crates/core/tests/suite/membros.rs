@@ -481,7 +481,8 @@ fn inativacao_calcula_retencao_e_protege() {
         enviar_como(&f, "Admin", acao(OUTRO, "inativacao")).status,
         204
     );
-    assert_eq!(f.db.calls.borrow().len(), 2);
+    // Situação lida e histórico gravado; o cadastro não muda.
+    assert_eq!(f.db.calls.borrow().len(), 3);
 
     // A si mesmo, Admin por Secretaria, último Admin.
     for (perfil, alvo, id, esperado) in [

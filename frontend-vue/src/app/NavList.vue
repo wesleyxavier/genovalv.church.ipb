@@ -12,7 +12,7 @@ const route = useRoute()
 </script>
 
 <template>
-  <ul class="flex flex-col gap-1">
+  <ul class="flex flex-col gap-0.5">
     <li v-for="item in itens" :key="item.to">
       <RouterLink
         :to="item.to"

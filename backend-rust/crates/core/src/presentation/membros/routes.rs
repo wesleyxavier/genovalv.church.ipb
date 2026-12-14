@@ -14,21 +14,27 @@ use crate::presentation::router::{HandlerFuture, HandlerInput, Router};
 
 pub fn register(r: &mut Router) {
     r.get("/api/membros", Acao::MembroListar, listar);
-    r.post("/api/membros", Acao::MembroEditar, criar);
+    r.post("/api/membros", Acao::MembroEditar, criar)
+        .audita("membro.criar", "membro");
     r.get("/api/membros/{id}", Acao::MembroListar, detalhar);
-    r.put("/api/membros/{id}", Acao::MembroEditar, atualizar);
-    r.post("/api/membros/{id}/inativacao", Acao::MembroEditar, inativar);
-    r.post("/api/membros/{id}/reativacao", Acao::MembroEditar, reativar);
+    r.put("/api/membros/{id}", Acao::MembroEditar, atualizar)
+        .audita("membro.editar", "membro");
+    r.post("/api/membros/{id}/inativacao", Acao::MembroEditar, inativar)
+        .audita("membro.inativar", "membro");
+    r.post("/api/membros/{id}/reativacao", Acao::MembroEditar, reativar)
+        .audita("membro.reativar", "membro");
     r.post(
         "/api/membros/{id}/anonimizacao",
         Acao::MembroEditar,
         anonimizar,
-    );
+    )
+    .audita("membro.anonimizar", "membro");
     r.get(
         "/api/membros/{id}/exportacao-lgpd",
         Acao::MembroExportarLgpd,
         exportar,
-    );
+    )
+    .audita("membro.exportar", "membro");
 }
 
 /// Admin e Secretaria, únicos que veem e-mail e CPF mascarado de terceiros.

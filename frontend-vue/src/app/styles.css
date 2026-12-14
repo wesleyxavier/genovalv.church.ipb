@@ -35,6 +35,34 @@
   --color-danger-soft: #fbeae8;
 }
 
+/* Tema escuro. Só na tela: a impressão continua clara. */
+@media screen {
+  .escuro {
+    color-scheme: dark;
+    --color-brand: #6fc2a8;
+    --color-on-brand: #06231c;
+    --color-topbar: #0b211b;
+    --color-green: #0f2a23;
+    --color-green-active: #1d4a3d;
+    --color-on-green: #ffffff;
+    --color-accent: #6fc2a8;
+    --color-accent-strong: #8fd6bf;
+    --color-accent-soft: #1c3a30;
+    --color-gold: #c99524;
+    --color-gold-on-dark: #e0b04a;
+    --color-gold-ink: #f0cd7a;
+    --color-gold-soft: #3a2f12;
+    --color-cream: #0f1714;
+    --color-surface: #17221e;
+    --color-ink: #e8f1ec;
+    --color-muted: #a9bdb3;
+    --color-line: #2c3d35;
+    --color-line-strong: #7d968a;
+    --color-danger: #ff9a8d;
+    --color-danger-soft: #3d1c18;
+  }
+}
+
 /* Alto Contraste: preto, branco e amarelo. */
 .hc {
   --color-brand: #ffd700;

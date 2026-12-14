@@ -102,33 +102,38 @@ test.describe('importação de legado', () => {
     expect(items.map((m) => m.perfil)).toEqual(['Membro', 'Membro'])
   })
 
-  test('membros por XLSX em dois lotes: falha no meio e retomada sem duplicar', async ({ page, entrar, axe, capturar }) => {
-    const n = sorteio()
-    const linhas: Celula[][] = [
-      CABECALHO,
-      ...Array.from({ length: 55 }, (_, i) => [`Pessoa Importada ${n} ${i + 1}`, '', '', 'MEMBRO', '2024-03-10', '']),
-    ]
-    await entrar('Administrador')
-    await page.goto('/importacao')
-    await expect(page.getByRole('radio', { name: 'Membros' })).toBeChecked()
+  // O Service Worker assume a página em momento variável e a requisição escapa de `page.route`.
+  test.describe('falha de rede simulada', () => {
+    test.use({ serviceWorkers: 'block' })
 
-    let envios = 0
-    await page.route('**/api/importacao/lote', (route) => (++envios === 2 ? route.abort() : route.continue()))
-    await escolher(page, 'membros.xlsx', xlsx(linhas), XLSX)
-    await expect(page.getByTestId('validas')).toContainText('55')
-    await expect(page.getByText('e mais 50 linhas')).toBeVisible()
-    await page.getByRole('button', { name: 'Importar linhas válidas (55)' }).click()
+    test('membros por XLSX em dois lotes: falha no meio e retomada sem duplicar', async ({ page, entrar, axe, capturar }) => {
+      const n = sorteio()
+      const linhas: Celula[][] = [
+        CABECALHO,
+        ...Array.from({ length: 55 }, (_, i) => [`Pessoa Importada ${n} ${i + 1}`, '', '', 'MEMBRO', '2024-03-10', '']),
+      ]
+      await entrar('Administrador')
+      await page.goto('/importacao')
+      await expect(page.getByRole('radio', { name: 'Membros' })).toBeChecked()
 
-    await expect(page.getByRole('alert')).toContainText('A importação parou.')
-    await expect(page.getByRole('alert')).toContainText('Já gravadas: linhas 2 a 51.')
-    await expect(page.getByTestId('progresso')).toHaveText('Lote 1 de 2 enviado.')
-    await axe()
-    await capturar('07-importacao-interrompida')
+      let envios = 0
+      await page.route('**/api/importacao/lote', (route) => (++envios === 2 ? route.abort() : route.continue()))
+      await escolher(page, 'membros.xlsx', xlsx(linhas), XLSX)
+      await expect(page.getByTestId('validas')).toContainText('55')
+      await expect(page.getByText('e mais 50 linhas')).toBeVisible()
+      await page.getByRole('button', { name: 'Importar linhas válidas (55)' }).click()
 
-    await page.getByRole('button', { name: 'Retomar envio' }).click()
-    await expect(page.locator('#conteudo').getByText('Importação concluída. Incluídos: 55. Ignorados: 0.')).toBeVisible()
-    const busca = await page.request.get(`/api/membros?q=${encodeURIComponent(`Importada ${n}`)}`, { headers: HEADERS })
-    expect((await busca.json()).total).toBe(55)
+      await expect(page.getByRole('alert')).toContainText('A importação parou.')
+      await expect(page.getByRole('alert')).toContainText('Já gravadas: linhas 2 a 51.')
+      await expect(page.getByTestId('progresso')).toHaveText('Lote 1 de 2 enviado.')
+      await axe()
+      await capturar('07-importacao-interrompida')
+
+      await page.getByRole('button', { name: 'Retomar envio' }).click()
+      await expect(page.locator('#conteudo').getByText('Importação concluída. Incluídos: 55. Ignorados: 0.')).toBeVisible()
+      const busca = await page.request.get(`/api/membros?q=${encodeURIComponent(`Importada ${n}`)}`, { headers: HEADERS })
+      expect((await busca.json()).total).toBe(55)
+    })
   })
 
   test('saldos por XLSX e saldo repetido recusado', async ({ page, entrar, axe, capturar }) => {

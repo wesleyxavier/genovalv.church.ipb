@@ -101,7 +101,7 @@ watch(online, (agora) => agora && void sincronizar(), { immediate: true })
 
     <div class="flex flex-1">
       <div class="on-dark no-print hidden w-56 shrink-0 border-r border-gold/30 bg-green text-on-green md:block">
-        <nav :aria-label="t('shell.menuPrincipal')" class="sticky top-16 py-3">
+        <nav :aria-label="t('shell.menuPrincipal')" class="sticky top-16 max-h-[calc(100dvh-4rem)] overflow-y-auto py-3">
           <NavList :itens="itens" :saindo="saindo" @sair="sair" />
         </nav>
       </div>

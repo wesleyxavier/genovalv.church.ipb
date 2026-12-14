@@ -82,6 +82,7 @@
     "ERR_EVENTO_CANCELADO": "O evento foi cancelado.",
     "ERR_EVENTO_NAO_PUBLICADO": "O evento ainda não foi publicado.",
     "ERR_PERFIL_INVALIDO": "Perfil inválido.",
+    "ERR_IGREJA_NOME_INVALIDO": "Informe o nome da igreja, com 2 a 120 caracteres.",
     "ERR_VINCULO_INVALIDO": "Vínculo inválido.",
     "ERR_CPF_DUPLICADO": "Este CPF já pertence a outro membro.",
     "ERR_OPERACAO_PROTEGIDA": "Operação protegida: não é permitida sobre você mesmo nem sobre o último administrador.",

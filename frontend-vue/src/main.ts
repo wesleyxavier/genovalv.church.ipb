@@ -5,11 +5,13 @@ import { createAppRouter } from '@/app/router'
 import '@/app/styles.css'
 import { registrarServiceWorker } from '@/infrastructure/pwa/register-sw'
 import { useHighContrast } from '@/shared/composables/useHighContrast'
+import { useTema } from '@/shared/composables/useTema'
 import { api } from '@/shared/http/apiClient'
 import { devUser } from '@/shared/session/devUser'
 import { session } from '@/shared/session/session'
 
 useHighContrast().restaurar()
+useTema().restaurar()
 
 const router = createAppRouter()
 

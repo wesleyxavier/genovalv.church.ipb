@@ -20,7 +20,8 @@ pub fn register(r: &mut Router) {
         .idempotency(Idem::None);
     // Sem idempotência: em desenvolvimento a resposta leva o token, que não pode ser gravado.
     r.post("/api/auth/convites", Acao::ConviteCriar, criar_convite)
-        .idempotency(Idem::None);
+        .idempotency(Idem::None)
+        .audita("acesso.convidar", "membro");
     r.public(Method::Post, "/api/auth/convites/aceitar", aceitar_convite);
     r.public(Method::Post, "/api/auth/link", solicitar_link);
 }

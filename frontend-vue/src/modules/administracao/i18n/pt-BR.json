@@ -1,0 +1,165 @@
+{
+  "usuarios": {
+    "title": "Usuários e Permissões",
+    "menu": "Usuários",
+    "descricao": "Perfis e acessos",
+    "busca": "Buscar por nome ou e-mail",
+    "todos": "Todos os perfis",
+    "buscar": "Buscar",
+    "resultados": "{total} usuários",
+    "vazio": "Nenhum usuário encontrado.",
+    "lista": "Usuários",
+    "gerenciar": "Gerenciar",
+    "gerenciarNome": "Gerenciar {nome}",
+    "semEmail": "Sem e-mail",
+    "bloqueado": "Bloqueado",
+    "convitePendente": "Convite pendente",
+    "sessoes": "Sem sessão aberta | {total} sessão aberta | {total} sessões abertas",
+    "perfil": "Perfil de acesso",
+    "salvarPerfil": "Salvar permissão",
+    "perfilSalvo": "Permissão atualizada.",
+    "convidar": "Enviar convite",
+    "conviteCriado": "Convite criado.",
+    "conviteSimulado": "Envio simulado em desenvolvimento.",
+    "abrirConvite": "Abrir convite",
+    "revogar": "Encerrar sessões",
+    "revogadoOk": "Sessões encerradas.",
+    "bloquear": "Bloquear acesso",
+    "bloqueadoOk": "Acesso bloqueado.",
+    "desbloquear": "Liberar acesso",
+    "desbloqueadoOk": "Acesso liberado.",
+    "avisoBloqueio": "O bloqueio encerra as sessões e impede uma nova entrada.",
+    "proprio": "Você não pode alterar o seu próprio acesso."
+  },
+  "auditoria": {
+    "title": "Histórico de Atividades",
+    "menu": "Auditoria",
+    "descricao": "Quem fez o quê",
+    "usuario": "Usuário",
+    "todos": "Todos",
+    "periodo": "Período",
+    "periodos": { "7": "Últimos 7 dias", "30": "Últimos 30 dias", "90": "Últimos 90 dias", "365": "Último ano" },
+    "acao": "Ação",
+    "data": "Data",
+    "lista": "Atividades registradas",
+    "vazio": "Nenhuma atividade no período.",
+    "resultados": "{total} atividades"
+  },
+  "relatorios": {
+    "title": "Relatórios",
+    "menu": "Relatórios",
+    "descricao": "Membros, eventos e contribuições",
+    "mes": "Mês",
+    "exportar": "Exportar PDF",
+    "membros": "Membros Ativos",
+    "eventos": "Eventos do Mês",
+    "semEventos": "Nenhum evento neste mês.",
+    "inscritos": "Nenhum inscrito | {total} inscrito | {total} inscritos",
+    "contribuicoes": "Contribuições",
+    "semContribuicoes": "Nenhuma entrada neste mês.",
+    "total": "Total",
+    "vinculos": { "MEMBRO": "Membros", "CONGREGADO": "Congregados", "VISITANTE": "Visitantes" },
+    "estados": { "RASCUNHO": "Rascunho", "PUBLICADO": "Publicado", "CANCELADO": "Cancelado" }
+  },
+  "configuracoes": {
+    "title": "Configurações",
+    "menu": "Configurações",
+    "descricao": "Igreja, tema e sessão",
+    "igreja": "Configurações da Igreja",
+    "nome": "Nome da igreja",
+    "endereco": "Endereço",
+    "naoInformado": "Não informado",
+    "somenteAdmin": "Somente o Admin altera estes dados.",
+    "salvar": "Salvar",
+    "salvo": "Configurações salvas.",
+    "aparencia": "Aparência",
+    "tema": "Tema do Sistema",
+    "temaAjuda": "Vale somente neste aparelho.",
+    "temas": { "claro": "Claro", "escuro": "Escuro", "automatico": "Automático" }
+  },
+  "sessao": {
+    "title": "Sua sessão",
+    "perfil": "Perfil",
+    "validaAte": "Sessão válida até",
+    "aparelhoAte": "Acesso deste aparelho até",
+    "renovacao": "A sessão se renova enquanto você usa o sistema."
+  },
+  "sistema": {
+    "title": "Situação do sistema",
+    "verificando": "Verificando",
+    "ok": "Sistema operacional",
+    "falha": "Servidor sem resposta",
+    "verificar": "Verificar novamente",
+    "descricao": "Aplicação e banco de dados responderam à última verificação.",
+    "descricaoFalha": "Não foi possível confirmar a aplicação e o banco de dados.",
+    "descricaoVerificando": "Consultando a aplicação e o banco de dados."
+  },
+  "acoes": {
+    "acesso": { "entrar": "Entrou no sistema", "convidar": "Enviou convite" },
+    "sessoes": { "encerrar": "Encerrou as próprias sessões" },
+    "usuario": {
+      "permissao": "Atribuiu permissão",
+      "bloquear": "Bloqueou acesso",
+      "desbloquear": "Liberou acesso",
+      "revogar": "Encerrou sessões de usuário"
+    },
+    "membro": {
+      "criar": "Cadastrou membro",
+      "editar": "Editou membro",
+      "inativar": "Inativou membro",
+      "reativar": "Reativou membro",
+      "anonimizar": "Anonimizou membro",
+      "exportar": "Exportou dados (LGPD)",
+      "familia": "Alterou família"
+    },
+    "perfil": { "editar": "Editou o próprio perfil" },
+    "comunicado": {
+      "criar": "Criou aviso",
+      "editar": "Editou aviso",
+      "publicar": "Publicou aviso",
+      "retirar": "Retirou aviso"
+    },
+    "evento": {
+      "criar": "Criou evento",
+      "editar": "Editou evento",
+      "publicar": "Publicou evento",
+      "cancelar": "Cancelou evento"
+    },
+    "ebd": {
+      "classe_criar": "Criou classe da EBD",
+      "classe_editar": "Editou classe da EBD",
+      "matricular": "Matriculou na EBD",
+      "desmatricular": "Removeu matrícula da EBD",
+      "chamada": "Registrou chamada"
+    },
+    "escala": {
+      "culto_criar": "Criou culto",
+      "culto_editar": "Editou culto",
+      "culto_excluir": "Excluiu culto",
+      "escalar": "Escalou pessoa",
+      "alterar": "Alterou escala",
+      "remover": "Removeu da escala",
+      "substituir": "Substituiu na escala",
+      "vinculo_incluir": "Incluiu em ministério",
+      "vinculo_remover": "Removeu de ministério"
+    },
+    "celula": {
+      "criar": "Criou célula",
+      "editar": "Editou célula",
+      "participante_incluir": "Incluiu participante",
+      "participante_remover": "Removeu participante",
+      "reuniao": "Registrou reunião",
+      "reuniao_corrigir": "Corrigiu reunião"
+    },
+    "financeiro": {
+      "fechamento": "Fechou o mês",
+      "lancamento": "Registrou lançamento",
+      "estorno": "Estornou lançamento",
+      "compromisso_criar": "Criou compromisso",
+      "compromisso_editar": "Editou compromisso",
+      "oferta_confirmar": "Confirmou oferta da EBD"
+    },
+    "importacao": { "lote": "Importou membros" },
+    "configuracao": { "editar": "Alterou configurações" }
+  }
+}

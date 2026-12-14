@@ -1,3 +1,4 @@
+pub mod administracao;
 pub mod celulas;
 pub mod comunicados;
 pub mod ebd;

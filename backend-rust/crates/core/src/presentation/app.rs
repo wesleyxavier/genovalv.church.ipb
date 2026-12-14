@@ -7,14 +7,15 @@ use uuid::Uuid;
 use super::http::{HttpRequest, HttpResponse, SESSION_COOKIE};
 use super::router::{Access, HandlerInput, Idem, PublicInput, Route, Router};
 use super::{
-    auth, celulas, comunicados, ebd, escalas, eventos, financeiro, health, importacao,
-    local_storage, membros, perfil,
+    administracao, auth, celulas, comunicados, ebd, escalas, eventos, financeiro, health,
+    importacao, local_storage, membros, painel, perfil,
 };
 use crate::application::AppState;
 use crate::application::auth::{Credenciais, autenticar};
 use crate::application::ports::{IdempotencyOutcome, LogEvent, LogLevel};
 use crate::domain::rbac::{Escopo, PermissaoPolicy};
-use crate::domain::shared::{AppError, RequestContext};
+use crate::domain::shared::{AppError, RequestContext, fmt_utc};
+use crate::infrastructure::sql::auditoria::{AcaoAuditada, registrar};
 
 const MAX_IDEMPOTENT_BODY: usize = 65_536;
 
@@ -38,6 +39,8 @@ pub fn rotas(state: &AppState) -> Router {
     celulas::routes::register(&mut r);
     financeiro::routes::register(&mut r);
     importacao::routes::register(&mut r);
+    painel::routes::register(&mut r);
+    administracao::routes::register(&mut r);
     r
 }
 
@@ -141,15 +144,62 @@ impl App {
                     escopo,
                     req: &req,
                 };
-                match chave_idempotencia(route, &req)? {
-                    None => handler(input).await,
-                    Some(key) => {
-                        self.idempotente(&key, &ctx, &req, handler(input), trace_id)
-                            .await
-                    }
+                let chave = chave_idempotencia(route, &req)?;
+                // O histórico fica dentro do `future`: resposta repetida não registra de novo.
+                let atendido = Box::pin(self.auditado(route, &ctx, &req, handler(input), trace_id));
+                match chave {
+                    None => atendido.await,
+                    Some(key) => self.idempotente(&key, &ctx, &req, atendido, trace_id).await,
                 }
             }
         }
+    }
+
+    /// Grava o histórico das rotas marcadas com `audita`, somente depois do sucesso: a recusa
+    /// sai pelo `?`.
+    /// A operação já foi confirmada: falha ao registrar vai para o log e não muda a resposta.
+    async fn auditado(
+        &self,
+        route: &Route,
+        ctx: &RequestContext,
+        req: &HttpRequest,
+        handler: super::router::HandlerFuture<'_>,
+        trace_id: &str,
+    ) -> Result<HttpResponse, AppError> {
+        let response = handler.await?;
+        let Some((acao, entidade)) = route.auditoria else {
+            return Ok(response);
+        };
+        // Só identificadores: `{id}` da rota, o criado na resposta ou a própria igreja.
+        let corpo = response.body_json();
+        let entidade_id = ["id", "membro_id"]
+            .iter()
+            .find_map(|p| req.params.get(*p).map(String::as_str))
+            .or_else(|| corpo["id"].as_str())
+            .and_then(|v| Uuid::try_parse(v).ok())
+            .unwrap_or(ctx.church_id);
+        let em = fmt_utc(self.state.clock.now_utc());
+        let registro = registrar(AcaoAuditada {
+            id: self.state.ids.uuid_v7(),
+            church_id: ctx.church_id,
+            ator: ctx.user_id,
+            acao,
+            entidade,
+            entidade_id,
+            em: &em,
+        });
+        if self.state.db.query(registro).await.is_err() {
+            self.state.logger.log(&LogEvent {
+                level: LogLevel::Error,
+                trace_id: trace_id.to_string(),
+                user_id: Some(ctx.user_id),
+                code: Some("ERR_AUDITORIA"),
+                route_pattern: route.pattern,
+                status: response.status,
+                duration_ms: 0,
+            });
+        }
+        Ok(response)
     }
 
     /// Reserva a chave antes do handler; o `future` só executa se a chave for nova.
