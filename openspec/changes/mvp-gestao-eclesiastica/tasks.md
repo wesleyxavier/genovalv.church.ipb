@@ -35,14 +35,14 @@
 - [x] 1.18 Commit local `feat(fundacao): ...` (sem push)
 
 ## 2. Fase 2 - Membros e LGPD (spec `membros-lgpd`)
-- [ ] 2.1 Domain `Membro`, `TermoConsentimento`, repository trait e SQL com filtro de escopo
-- [ ] 2.2 Use cases: cadastrar, atualizar, pesquisar, detalhar com auditoria atômica, inativar e reativar
-- [ ] 2.3 Use cases: anonimizar, exportar LGPD, anonimização por retenção na rotina diária
-- [ ] 2.4 Rotas, DTOs por perfil e proteção de perfil (D3)
-- [ ] 2.5 Frontend: lista, ficha com abas, formulário, confirmação de anonimização, exportação imprimível
-- [ ] 2.6 Testes unitários, integração (auditoria, RBAC/escopo, CPF duplicado) e Vitest 100%
-- [ ] 2.7 E2E `membros.spec.ts` com `axe` e screenshots `membros-*` desktop e mobile
-- [ ] 2.8 Commit local `feat(membros): ...` (sem push)
+- [x] 2.1 Domain `Membro`, `TermoConsentimento`, repository trait e SQL com filtro de escopo
+- [x] 2.2 Use cases: cadastrar, atualizar, pesquisar, detalhar com auditoria atômica, inativar e reativar
+- [x] 2.3 Use cases: anonimizar, exportar LGPD, anonimização por retenção na rotina diária
+- [x] 2.4 Rotas, DTOs por perfil e proteção de perfil (D3)
+- [x] 2.5 Frontend: lista, ficha com abas, formulário, confirmação de anonimização, exportação imprimível
+- [x] 2.6 Testes unitários, integração (auditoria, RBAC/escopo, CPF duplicado) e Vitest 100%
+- [x] 2.7 E2E `membros.spec.ts` com `axe` e screenshots `membros-*` desktop e mobile
+- [x] 2.8 Commit local `feat(membros): ...` (sem push)
 
 ## 3. Fase 3 - EBD online e offline (spec `ebd`)
 - [ ] 3.1 Domain e SQL de classes, matrículas, chamada com LWW por campo e oferta pendente

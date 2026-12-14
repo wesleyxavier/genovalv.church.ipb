@@ -4,6 +4,7 @@
 mod auth;
 mod domain;
 mod hrana;
+mod membros;
 mod pipeline;
 mod rbac;
 mod storage;

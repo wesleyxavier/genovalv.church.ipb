@@ -8,11 +8,13 @@ pub fn membro_ativo(church_id: Uuid, id: Uuid) -> Stmt {
         .bind(church_id)
 }
 
-/// Membros ativos para a tela de acesso de desenvolvimento.
+/// Um membro ativo por perfil (o de menor `id`, ou seja, o do seed) para a tela de acesso
+/// de desenvolvimento.
 pub fn usuarios_dev(church_id: Uuid) -> Stmt {
     Stmt::new(
-        "SELECT id, nome_exibicao, perfil FROM membros WHERE church_id = ? AND ativo = 1 \
-         ORDER BY perfil, nome_exibicao LIMIT 50",
+        "SELECT id, nome_exibicao, perfil FROM membros WHERE id IN \
+         (SELECT MIN(id) FROM membros WHERE church_id = ? AND ativo = 1 GROUP BY perfil) \
+         ORDER BY perfil",
     )
     .bind(church_id)
 }

@@ -334,3 +334,14 @@ docker compose up -d --build
 docker compose --profile tools run --rm -w /workspace/frontend-vue tools sh -c "npm ci && npm run type-check && npm run lint && npm run test:unit -- --coverage"
 docker compose --profile tools run --rm -w /workspace/e2e tools sh -c "npm ci && npx playwright test"
 ```
+
+## Implementação da Fase 2 (membros e LGPD)
+
+### Decisões novas
+- **D64 Acesso dev:** `GET /api/auth/dev-usuarios` devolve um membro ativo por perfil (o de menor `id`, ou seja, o do seed). Antes listava todos, e os membros fictícios novos lotavam a tela de acesso e tornavam o E2E ambíguo.
+- **D65 Consentimento:** o cadastro envia `consentimento_lgpd_versao: "1.0"`; o servidor grava o instante. Versão ausente ou diferente responde 422 `ERR_CONSENTIMENTO_OBRIGATORIO`. A edição não altera o consentimento.
+- **D66 Lista:** filtros `q`, `situacao=ativos|inativos|todos` e `vinculo`. A busca por e-mail existe somente para Admin e Secretaria, para não revelar e-mails a outros perfis. O próprio registro sempre aparece nos escopos restritos. E-mail e CPF mascarado só para Admin e Secretaria (Tesouraria recebe dados básicos, D5).
+- **D67 Ficha e auditoria:** a ficha é completa quando `MembroVerSensivel` é `Global` ou o alvo é o próprio usuário. Leitura, auditoria e vínculos rodam na mesma transação. A auditoria só grava quando há CPF ou telefone. A exportação sempre grava `exportacao_lgpd`.
+- **D68 Proteções:** somente Admin altera qualquer `perfil`. A regra do último Admin é uma condição do próprio `UPDATE`, sem corrida. Inativar um inativo não recalcula a retenção. A anonimização remove também as matrículas da EBD (vínculo atual). A rotina diária anonimiza `retencao_ate < agora` em uma única transação (1 subrequest).
+- **D69 Validação:** telefone gravado somente com dígitos (10 a 13, com DDD). Códigos novos por campo: `ERR_NOME_INVALIDO`, `ERR_NOME_EXIBICAO_INVALIDO`, `ERR_TELEFONE_INVALIDO`, `ERR_DATA_BATISMO_INVALIDA`, `ERR_PERFIL_INVALIDO`, `ERR_VINCULO_INVALIDO`.
+- **D70 Telas:** o perfil do membro (mockup, tela 4) é a própria ficha, aberta por "Meu cadastro" na lista, sem item novo no menu. As abas são "Dados", "Vínculos" e "Privacidade": não há família no schema (D11), e o histórico sai pela exportação auditada. Perfis restritos veem a ficha básica sem abas.

@@ -1,5 +1,6 @@
 // Dados fictícios idempotentes para desenvolvimento e E2E (design D34):
-// um usuário por perfil. O Admin já vem da migration 0002.
+// um usuário por perfil e membros para a lista (paginação, vínculos e situações).
+// O Admin já vem da migration 0002.
 // Uso: docker compose exec app node scripts/seed-demo.mjs
 import { execute, pipeline, waitForHealth } from '../backend-rust/scripts/hrana.mjs'
 
@@ -30,6 +31,23 @@ export const usuarios = PERFIS.map((perfil, i) => {
   }
 })
 
+// Membros sem acesso especial; `n` define nome, contato e CPF sintéticos.
+export const membros = Array.from({ length: 24 }, (_, i) => {
+  const n = i + 10
+  const inativo = n % 11 === 0
+  return {
+    id: `01930000-0000-7000-8000-0000000002${n}`,
+    nome: `Pessoa Exemplo ${n}`,
+    exibicao: `Exemplo ${n}`,
+    email: `pessoa${n}@example.com`,
+    telefone: `000000000${n}`,
+    cpf: cpfFicticio(n),
+    vinculo: ['MEMBRO', 'MEMBRO', 'CONGREGADO', 'MEMBRO', 'VISITANTE'][i % 5],
+    ativo: inativo ? 0 : 1,
+    retencao: inativo ? '2028-12-13T00:00:00Z' : null,
+  }
+})
+
 await waitForHealth()
 await pipeline(
   usuarios.map((u) =>
@@ -41,4 +59,14 @@ await pipeline(
     ),
   ),
 )
-console.log(`seed-demo: ${usuarios.length} usuarios ficticios garantidos`)
+await pipeline(
+  membros.map((m) =>
+    execute(
+      `INSERT OR IGNORE INTO membros (id, church_id, nome_completo, nome_exibicao, cpf, telefone, email, perfil,
+         vinculo, ativo, retencao_ate, consentimento_lgpd_versao, consentimento_lgpd_em, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, 'Membro', ?, ?, ?, '1.0', ?, ?, ?)`,
+      [m.id, CHURCH_ID, m.nome, m.exibicao, m.cpf, m.telefone, m.email, m.vinculo, m.ativo, m.retencao, AT, AT, AT],
+    ),
+  ),
+)
+console.log(`seed-demo: ${usuarios.length} usuarios e ${membros.length} membros ficticios garantidos`)
