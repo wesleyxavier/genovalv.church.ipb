@@ -108,7 +108,10 @@ impl AppError {
 }
 
 /// Códigos emitidos por `RAISE(ABORT, ...)` nas migrations.
-const TRIGGERS: [&str; 2] = ["ERR_LANCAMENTO_IMUTAVEL", "ERR_COMPETENCIA_FECHADA"];
+const TRIGGERS: [(&str, u16); 2] = [
+    ("ERR_LANCAMENTO_IMUTAVEL", 422),
+    ("ERR_COMPETENCIA_FECHADA", 409),
+];
 
 impl From<DbError> for AppError {
     fn from(err: DbError) -> Self {
@@ -118,8 +121,8 @@ impl From<DbError> for AppError {
             DbError::ForeignKey => Self::regra("ERR_REFERENCIA_INVALIDA"),
             DbError::Trigger(msg) => TRIGGERS
                 .into_iter()
-                .find(|code| msg.contains(code))
-                .map_or_else(Self::interno, Self::regra),
+                .find(|(code, _)| msg.contains(code))
+                .map_or_else(Self::interno, |(code, status)| Self::new(status, code)),
             DbError::Unavailable => Self::banco_indisponivel(),
             DbError::Protocol(_) => Self::interno(),
         }

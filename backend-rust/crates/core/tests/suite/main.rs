@@ -6,6 +6,7 @@ mod celulas;
 mod domain;
 mod ebd;
 mod escalas;
+mod financeiro;
 mod hrana;
 mod membros;
 mod pipeline;

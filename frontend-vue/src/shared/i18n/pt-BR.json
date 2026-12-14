@@ -102,6 +102,23 @@
     "ERR_DATA_REUNIAO_FUTURA": "A data da reunião não pode ser futura.",
     "ERR_PEDIDOS_LONGOS": "Os pedidos de oração aceitam até 1000 caracteres.",
     "ERR_REUNIAO_DUPLICADA": "Já existe reunião registrada nesta data. Confira os dados e salve para corrigir.",
-    "ERR_CELULA_INATIVA": "A célula está inativa."
+    "ERR_CELULA_INATIVA": "A célula está inativa.",
+    "ERR_COMPETENCIA_FUTURA": "O mês não pode ser futuro.",
+    "ERR_COMPETENCIA_JA_FECHADA": "Este mês já foi fechado.",
+    "ERR_TIPO_INVALIDO": "Escolha entrada ou saída.",
+    "ERR_FUNDO_INVALIDO": "Escolha o fundo.",
+    "ERR_CATEGORIA_INVALIDA": "Informe a categoria, de 2 a 60 caracteres.",
+    "ERR_DESCRICAO_INVALIDA": "Informe a descrição, de 3 a 250 caracteres.",
+    "ERR_CONTRIBUINTE_INVALIDO": "Contribuinte inválido.",
+    "ERR_COMPROVANTE_INVALIDO": "O comprovante não foi recebido corretamente. Escolha o arquivo novamente.",
+    "ERR_COMPROVANTE_TIPO": "Envie um arquivo PDF, JPEG ou PNG.",
+    "ERR_COMPROVANTE_TAMANHO": "O arquivo precisa ter até 5 MB.",
+    "ERR_JUSTIFICATIVA_OBRIGATORIA": "Informe a justificativa do estorno.",
+    "ERR_ESTORNO_DE_ESTORNO": "Um estorno não pode ser estornado.",
+    "ERR_LANCAMENTO_JA_ESTORNADO": "Este lançamento já foi estornado.",
+    "ERR_MISSIONARIO_INVALIDO": "Informe o missionário ou projeto, de 3 a 100 caracteres.",
+    "ERR_CAMPO_INVALIDO": "Informe o campo missionário, de 2 a 100 caracteres.",
+    "ERR_OFERTA_JA_CONFIRMADA": "Esta oferta já foi confirmada.",
+    "ERR_OFERTA_ALTERADA": "O valor da oferta mudou na chamada. Confira o envelope novamente."
   }
 }

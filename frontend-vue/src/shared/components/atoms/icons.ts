@@ -21,6 +21,8 @@ export const ICONS = {
   chevron: ['m9 6 6 6-6 6'],
   search: ['M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z', 'm20 20-4-4'],
   user: ['M12 12a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9z', 'M4 21a8 8 0 0 1 16 0'],
+  arrowDown: ['M12 4v16', 'm6 14 6 6 6-6'],
+  arrowUp: ['M12 20V4', 'm6 10 6-6 6 6'],
 } as const satisfies Record<string, readonly string[]>
 
 export type IconName = keyof typeof ICONS

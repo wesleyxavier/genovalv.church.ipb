@@ -6,7 +6,7 @@ use std::rc::Rc;
 use async_trait::async_trait;
 use chrono::{DateTime, Duration, Utc};
 use hmac::{Hmac, KeyInit, Mac};
-use sha2::Sha256;
+use sha2::{Digest, Sha256};
 
 use crate::application::ports::{
     ClockPort, FileStoragePort, ObjectMeta, ObjectStorePort, PresignedUrl, StorageError,
@@ -137,6 +137,15 @@ impl FileStoragePort for LocalDiskStorageAdapter {
 
     async fn head(&self, key: &str) -> Result<Option<ObjectMeta>, StorageError> {
         self.store.head(key).await
+    }
+
+    async fn sha256(&self, key: &str) -> Result<Option<String>, StorageError> {
+        Ok(self.store.get(key).await?.map(|objeto| {
+            Sha256::digest(&objeto.bytes)
+                .iter()
+                .map(|b| format!("{b:02x}"))
+                .collect()
+        }))
     }
 
     async fn list(&self, prefix: &str) -> Result<Vec<ObjectMeta>, StorageError> {

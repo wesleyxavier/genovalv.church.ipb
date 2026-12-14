@@ -118,6 +118,10 @@ impl genova_core::application::ports::FileStoragePort for R2PresignedAdapter {
         Err(StorageError::Unavailable)
     }
 
+    async fn sha256(&self, _key: &str) -> Result<Option<String>, StorageError> {
+        Err(StorageError::Unavailable)
+    }
+
     async fn list(&self, _prefix: &str) -> Result<Vec<ObjectMeta>, StorageError> {
         Err(StorageError::Unavailable)
     }

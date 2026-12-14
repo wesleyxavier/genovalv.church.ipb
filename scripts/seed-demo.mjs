@@ -188,6 +188,56 @@ await inserir(
     pedidos_oracao: r.pedidos, registrado_por: lider, created_at: AT,
   })),
 )
+// Financeiro: compromissos, lançamentos do mês e uma oferta da EBD a confirmar.
+const fundo = (n) => `01930000-0000-7000-8000-00000000000${n}`
+const [FUNDO_GERAL, FUNDO_MISSOES, FUNDO_CONSTRUCAO] = [fundo(3), fundo(4), fundo(5)]
+const tesoureiro = usuarios[1].id
+await inserir(
+  'compromissos_missionarios',
+  [
+    { n: 1, nome: 'Missionário Exemplo Norte', campo: 'Campo Exemplo do Norte', valor: 180000 },
+    { n: 2, nome: 'Projeto Exemplo Sertão', campo: 'Campo Exemplo do Sertão', valor: 120000 },
+  ].map((c) => ({
+    id: id('8', c.n), church_id: CHURCH_ID, missionario_nome: c.nome, campo_missionario: c.campo,
+    valor_mensal_centavos: c.valor, created_at: AT,
+  })),
+)
+const lancamentos = [
+  [1, FUNDO_GERAL, 'ENTRADA', 'Dízimo', 'Dízimos do culto da manhã', 425000],
+  [2, FUNDO_GERAL, 'ENTRADA', 'Oferta', 'Ofertas do culto da noite', 98050],
+  [3, FUNDO_MISSOES, 'ENTRADA', 'Oferta missionária', 'Campanha de missões', 160000],
+  [4, FUNDO_CONSTRUCAO, 'ENTRADA', 'Campanha', 'Campanha de construção', 75000],
+  [5, FUNDO_GERAL, 'SAIDA', 'Água e energia', 'Conta de energia do templo', 64230],
+  [6, FUNDO_GERAL, 'SAIDA', 'Material', 'Material da escola dominical', 21890],
+]
+// O trigger de mês fechado dispara mesmo com OR IGNORE: só insere o que ainda não existe.
+await pipeline(
+  lancamentos.map(([n, fundoId, tipo, categoria, descricao, valor]) =>
+    execute(
+      `INSERT INTO lancamentos_financeiros (id, church_id, fundo_id, competencia, tipo, categoria, valor_centavos,
+         descricao, criado_por, created_at)
+       SELECT ?, ?, ?, ?, ?, ?, ?, ?, ?, ? WHERE NOT EXISTS (SELECT 1 FROM lancamentos_financeiros WHERE id = ?)`,
+      [id('9', n), CHURCH_ID, fundoId, hoje.slice(0, 7), tipo, categoria, valor, descricao, tesoureiro,
+        `${hoje}T12:0${n}:00Z`, id('9', n)],
+    ),
+  ),
+)
+const aula = somarDias(domingo, -14)
+await inserir('ebd_chamadas', [
+  {
+    id: id('a', 1), church_id: CHURCH_ID, classe_id: classes[0].id, data_aula: aula,
+    oferta_centavos: 8750, registrado_por: usuarios[2].id, ...carimbo,
+  },
+])
+// A chamada pode já existir com outro id (mesma classe e data): a oferta segue o que ficou gravado.
+await pipeline([
+  execute(
+    `INSERT OR IGNORE INTO ofertas_ebd_pendentes (id, church_id, chamada_id, valor_centavos, status, created_at)
+     SELECT ?, church_id, id, oferta_centavos, 'PENDENTE', ? FROM ebd_chamadas
+     WHERE id = ? AND oferta_centavos > 0`,
+    [id('b', 1), AT, id('a', 1)],
+  ),
+])
 console.log(
   `seed-demo: ${usuarios.length} usuarios, ${membros.length} membros, ${classes.length} classes, ` +
     `${cultos.length} cultos e ${celulas.length} celulas ficticios garantidos`,

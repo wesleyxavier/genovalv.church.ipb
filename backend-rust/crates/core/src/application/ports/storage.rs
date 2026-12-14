@@ -39,6 +39,8 @@ pub trait FileStoragePort {
     ) -> Result<PresignedUrl, StorageError>;
     async fn presign_get(&self, key: &str, ttl_secs: u32) -> Result<PresignedUrl, StorageError>;
     async fn head(&self, key: &str) -> Result<Option<ObjectMeta>, StorageError>;
+    /// SHA-256 em hexadecimal do conteúdo gravado; `None` quando a chave não existe.
+    async fn sha256(&self, key: &str) -> Result<Option<String>, StorageError>;
     async fn list(&self, prefix: &str) -> Result<Vec<ObjectMeta>, StorageError>;
     async fn delete(&self, key: &str) -> Result<(), StorageError>;
 }

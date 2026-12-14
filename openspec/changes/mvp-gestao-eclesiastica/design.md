@@ -370,3 +370,17 @@ docker compose --profile tools run --rm -w /workspace/e2e tools sh -c "npm ci &&
 - **D85 Uso simples:** o culto novo abre direto na montagem da escala. A reunião sugere a data do último encontro. A data já registrada abre a correção, inclusive quando outra pessoa registrou antes (409). Oferta da reunião não gera lançamento (D21).
 - **D86 Acesso a células:** o líder vê somente as células que lidera (outras respondem 404). Cadastro e participantes são de Admin e Secretaria. Célula inativa não recebe reunião (`ERR_CELULA_INATIVA`). O líder cadastrado precisa ser membro ativo. A lista esconde os grupos inativos; quem gerencia os vê por "Mostrar grupos inativos".
 - **D87 Reuso:** `Contador`, `comReserva`, a busca de pessoas, a lista de membros e a formatação de valores foram movidos de EBD para `shared`.
+
+## Implementação da Fase 5 (financeiro)
+
+- **D88 Mês fechado:** `ERR_COMPETENCIA_FECHADA` responde 409 (spec). `ERR_LANCAMENTO_IMUTAVEL` continua 422. Competência futura é recusada. A competência padrão é o mês atual em `America/Sao_Paulo`.
+- **D89 Hash do comprovante (contrato de porta):** `FileStoragePort` ganhou `sha256`. O lançamento aceita o anexo somente se a chave está no prefixo da igreja e tamanho, tipo e SHA-256 conferem. O adapter R2 responde indisponível.
+- **D90 RBAC:** fundos, balancete e fechamentos exigem `FinanceiroVerBalancete`. Lançamentos e compromissos exigem `FinanceiroVerLancamentos` (Secretaria vê somente totais). Gravar compromisso exige `FinanceiroLancar`.
+- **D91 Oferta EBD:** a confirmação envia o `valor_centavos` conferido. Valor diferente do gravado responde 409 `ERR_OFERTA_ALTERADA`. A entrada usa categoria `OFERTA_EBD`, Fundo Geral, mês atual e descrição "Oferta EBD - classe - data".
+- **D92 Repasse missionário:** arrecadado é a entrada líquida dos fundos com `compoe_base_missoes = 1`, sem `SALDO_INICIAL`. Complemento é `max(0, compromissos - arrecadado)`. Mês fechado usa o total de compromissos gravado no fechamento.
+- **D93 Fechamento:** totais líquidos de estornos, calculados no próprio `INSERT`. Não há reabertura. O mês atual pode ser fechado, com aviso na confirmação.
+- **D94 Estorno:** copia fundo, categoria e contribuinte. A justificativa vira a descrição. Entra no mês atual, mesmo que o original esteja em mês fechado. Com o mês atual fechado, o estorno espera o mês seguinte.
+- **D95 Órfãos:** a rotina diária apaga comprovantes sem lançamento com mais de 24 h, no máximo 40 por execução.
+- **D96 Uso simples:** categoria é texto livre com sugestões. Contribuinte é opcional, somente em entrada. O fundo começa em Geral. A lista de ofertas mostra 5 e o botão "Ver todas". O celular mostra o balancete por fundo em blocos; computador e papel usam tabela.
+- **D97 Somente on-line:** ações financeiras não usam a Outbox. Sem rede, a tela avisa e desabilita os botões. O reenvio do mesmo conteúdo reaproveita a chave de idempotência.
+- **D98 Leitura durante troca de filtro:** mês ou filtro trocado durante uma leitura é relido. O fechamento usa sempre o mês mostrado na tela.

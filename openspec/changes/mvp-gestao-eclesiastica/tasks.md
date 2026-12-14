@@ -64,14 +64,14 @@
 - [x] 4.8 Commit local `feat(escalas,celulas): ...` (sem push)
 
 ## 5. Fase 5 - Financeiro, Missões e Anexos (spec `financeiro`)
-- [ ] 5.1 Domain `Fundo`, `LancamentoFinanceiro`, `FechamentoMensal`, `CompromissoMissionario`, `MesFechadoPolicy`, `CalculoMissoesService`
-- [ ] 5.2 SQL e use cases: lançar, estornar, listar, compromissos, fechar mês com totais calculados em SQL
-- [ ] 5.3 `ConfirmarOfertaEbdUseCase` (atômico), `GerarUrlUploadComprovanteUseCase` e download assinado
-- [ ] 5.4 Limpeza de arquivos órfãos na rotina diária
-- [ ] 5.5 Frontend: resumo, lançamentos, estorno, upload, ofertas pendentes, compromissos, fechamento, balancete imprimível, bloqueio offline
-- [ ] 5.6 Testes unitários, integração (triggers, mês fechado, estorno único, oferta dupla, URL expirada) e Vitest 100%
-- [ ] 5.7 E2E `financeiro.spec.ts` com `axe` e screenshots `financeiro-*`
-- [ ] 5.8 Commit local `feat(financeiro): ...` (sem push)
+- [x] 5.1 Domain `Fundo`, `LancamentoFinanceiro`, `FechamentoMensal`, `CompromissoMissionario`, `MesFechadoPolicy`, `CalculoMissoesService`
+- [x] 5.2 SQL e use cases: lançar, estornar, listar, compromissos, fechar mês com totais calculados em SQL
+- [x] 5.3 `ConfirmarOfertaEbdUseCase` (atômico), `GerarUrlUploadComprovanteUseCase` e download assinado
+- [x] 5.4 Limpeza de arquivos órfãos na rotina diária
+- [x] 5.5 Frontend: resumo, lançamentos, estorno, upload, ofertas pendentes, compromissos, fechamento, balancete imprimível, bloqueio offline
+- [x] 5.6 Testes unitários, integração (triggers, mês fechado, estorno único, oferta dupla, URL expirada) e Vitest 100%
+- [x] 5.7 E2E `financeiro.spec.ts` com `axe` e screenshots `financeiro-*`
+- [x] 5.8 Commit local `feat(financeiro): ...` (sem push)
 
 ## 6. Fase 6 - Importação de legado (spec `importacao`)
 - [ ] 6.1 Domain e `ImportarLoteLegadoUseCase` (membros e saldos), reutilizando regras das Fases 2 e 5
