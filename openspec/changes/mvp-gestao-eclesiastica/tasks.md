@@ -74,13 +74,13 @@
 - [x] 5.8 Commit local `feat(financeiro): ...` (sem push)
 
 ## 6. Fase 6 - Importação de legado (spec `importacao`)
-- [ ] 6.1 Domain e `ImportarLoteLegadoUseCase` (membros e saldos), reutilizando regras das Fases 2 e 5
-- [ ] 6.2 SQL atômico com `importacao_lotes`, deduplicação por CPF e rota com RBAC por tipo
-- [ ] 6.3 `importacao.worker.ts` (`papaparse`, `read-excel-file`) sob demanda e modelos CSV fictícios
-- [ ] 6.4 Frontend: stepper Arquivo, Conferência, Concluir, com progresso anunciado e retomada
-- [ ] 6.5 Testes unitários, integração (atomicidade, reenvio, saldo duplicado) e Vitest 100%
-- [ ] 6.6 E2E `importacao.spec.ts` (CSV e XLSX) com `axe` e screenshots `importacao-*`
-- [ ] 6.7 Commit local `feat(importacao): ...` (sem push)
+- [x] 6.1 Domain e `ImportarLoteLegadoUseCase` (membros e saldos), reutilizando regras das Fases 2 e 5
+- [x] 6.2 SQL atômico com `importacao_lotes`, deduplicação por CPF e rota com RBAC por tipo
+- [x] 6.3 `importacao.worker.ts` (`papaparse`, `read-excel-file`) sob demanda e modelos CSV fictícios
+- [x] 6.4 Frontend: stepper Arquivo, Conferência, Concluir, com progresso anunciado e retomada
+- [x] 6.5 Testes unitários, integração (atomicidade, reenvio, saldo duplicado) e Vitest 100%
+- [x] 6.6 E2E `importacao.spec.ts` (CSV e XLSX) com `axe` e screenshots `importacao-*`
+- [x] 6.7 Commit local `feat(importacao): ...` (sem push)
 
 ## 7. Quality gates, E2E e evidências
 - [ ] 7.1 `scripts/quality-gates.sh`: migrations, `cargo clippy --workspace --all-targets -- -D warnings`, `cargo llvm-cov -p core --fail-under-lines 100`, `cargo test -p worker --test '*'`

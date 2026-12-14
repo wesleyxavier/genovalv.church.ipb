@@ -146,5 +146,7 @@
   "144": ".validar",
   "145": "registry.ts",
   "146": "coluna",
-  "147": "mod.rs"
+  "147": "mod.rs",
+  "148": "createApiClient",
+  "149": "App.vue"
 }

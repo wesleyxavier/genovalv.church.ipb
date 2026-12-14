@@ -1,5 +1,64 @@
 {
   "title": "Importação",
   "menu": "Importação",
-  "descricao": "Carga dos dados do sistema anterior"
+  "descricao": "Carga dos dados do sistema anterior",
+  "offline": "A importação precisa de internet. Reconecte para continuar.",
+  "cancelar": "Cancelar",
+  "proximo": "Próximo",
+  "voltar": "Voltar",
+  "passos": {
+    "rotulo": "Etapas da importação",
+    "arquivo": "Arquivo",
+    "conferencia": "Conferência",
+    "concluir": "Concluir",
+    "feito": "(concluída)"
+  },
+  "tipo": {
+    "legenda": "O que importar",
+    "MEMBROS": "Membros",
+    "SALDOS": "Saldos iniciais"
+  },
+  "arquivo": {
+    "rotulo": "Arquivo CSV ou XLSX",
+    "arraste": "Arraste um arquivo CSV ou XLSX aqui",
+    "selecione": "ou clique para selecionar",
+    "limites": "Até 5 MB e 5.000 linhas.",
+    "escolhido": "Arquivo escolhido: {nome}",
+    "analisando": "Lendo o arquivo no seu aparelho…",
+    "modelo": "Modelo de CSV disponível para download",
+    "baixarModelo": "Baixar modelo de {tipo} (CSV)",
+    "colunas": {
+      "MEMBROS": "Colunas obrigatórias: nome_completo e consentimento_em. A coluna de perfil é ignorada: todos entram como Membro.",
+      "SALDOS": "Colunas obrigatórias: fundo, competencia e valor (em reais)."
+    }
+  },
+  "conferencia": {
+    "titulo": "Conferência",
+    "resumo": "{validas} linhas válidas e {rejeitadas} rejeitadas.",
+    "validas": "Válidas",
+    "rejeitadas": "Rejeitadas",
+    "listaRejeitadas": "Linhas rejeitadas",
+    "listaValidas": "Primeiras linhas válidas",
+    "linha": "Linha {linha}",
+    "mais": "e mais {quantidade} linhas",
+    "nadaEnviado": "Nada foi enviado ainda. Somente as linhas válidas serão importadas.",
+    "semCpf": "Linhas sem CPF: {quantidade}. Sem ele, não há como reconhecer quem já está cadastrado.",
+    "retomada": "Há uma importação incompleta deste arquivo. O envio continua sem duplicar.",
+    "importar": "Importar linhas válidas ({quantidade})"
+  },
+  "envio": {
+    "titulo": "Concluir",
+    "progresso": "Lote {feitos} de {total} enviado.",
+    "barra": "Progresso do envio",
+    "enviando": "Enviando. Não feche esta tela.",
+    "concluido": "Importação concluída. Incluídos: {inseridos}. Ignorados: {ignorados}.",
+    "incluidos": "Incluídos",
+    "ignorados": "Ignorados (CPF já cadastrado)",
+    "interrompida": "A importação parou.",
+    "gravadas": "Já gravadas: linhas {primeira} a {ultima}. Elas não serão duplicadas.",
+    "nenhuma": "Nenhuma linha foi gravada.",
+    "corrigir": "Se for corrigir o arquivo, remova antes as linhas já gravadas.",
+    "retomar": "Retomar envio",
+    "nova": "Nova importação"
+  }
 }

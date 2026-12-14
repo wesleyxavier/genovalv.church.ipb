@@ -8,6 +8,7 @@ mod ebd;
 mod escalas;
 mod financeiro;
 mod hrana;
+mod importacao;
 mod membros;
 mod pipeline;
 mod rbac;

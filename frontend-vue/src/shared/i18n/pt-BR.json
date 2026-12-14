@@ -119,6 +119,21 @@
     "ERR_MISSIONARIO_INVALIDO": "Informe o missionário ou projeto, de 3 a 100 caracteres.",
     "ERR_CAMPO_INVALIDO": "Informe o campo missionário, de 2 a 100 caracteres.",
     "ERR_OFERTA_JA_CONFIRMADA": "Esta oferta já foi confirmada.",
-    "ERR_OFERTA_ALTERADA": "O valor da oferta mudou na chamada. Confira o envelope novamente."
+    "ERR_OFERTA_ALTERADA": "O valor da oferta mudou na chamada. Confira o envelope novamente.",
+    "ERR_ARQUIVO_AUSENTE": "Escolha um arquivo.",
+    "ERR_ARQUIVO_FORMATO": "Envie um arquivo .csv ou .xlsx.",
+    "ERR_ARQUIVO_TAMANHO": "O arquivo precisa ter até 5 MB.",
+    "ERR_ARQUIVO_VAZIO": "O arquivo está vazio: falta o cabeçalho ou as linhas de dados.",
+    "ERR_ARQUIVO_CABECALHO": "Faltam colunas no cabeçalho: {colunas}. Use o modelo.",
+    "ERR_ARQUIVO_LINHAS": "O arquivo passa de {maximo} linhas. Divida em partes.",
+    "ERR_ARQUIVO_ILEGIVEL": "Não foi possível ler o arquivo. Confira se é um CSV ou XLSX válido.",
+    "ERR_CONSENTIMENTO_INVALIDO": "Data do consentimento inválida ou futura (use DD/MM/AAAA).",
+    "ERR_CPF_REPETIDO_ARQUIVO": "CPF repetido no arquivo.",
+    "ERR_SALDO_REPETIDO_ARQUIVO": "Fundo e mês repetidos no arquivo.",
+    "ERR_LOTE_INVALIDO": "O servidor recusou o lote a partir da linha {linha}. Nada desse lote foi gravado.",
+    "ERR_LOTE_DIVERGENTE": "Este envio já foi feito com outro conteúdo. Comece uma nova importação.",
+    "ERR_LOTE_TAMANHO": "Cada lote precisa ter de 1 a 50 linhas.",
+    "ERR_CPF_REPETIDO_NO_LOTE": "CPF repetido no lote, na linha {linha}.",
+    "ERR_SALDO_JA_INFORMADO": "Já existe saldo inicial para o fundo e o mês da linha {linha}."
   }
 }
