@@ -1730,7 +1730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ids",
-      "community": 127,
+      "community": 123,
       "norm_label": "ids.rs"
     },
     {
@@ -1740,7 +1740,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ids_uuidv7gen",
-      "community": 127,
+      "community": 123,
       "norm_label": "uuidv7gen"
     },
     {
@@ -1750,7 +1750,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ids_rs_rc",
-      "community": 127,
+      "community": 123,
       "norm_label": "rc"
     },
     {
@@ -1760,7 +1760,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ids_uuidv7gen_uuid_v7",
-      "community": 127,
+      "community": 123,
       "norm_label": ".uuid_v7()"
     },
     {
@@ -1770,7 +1770,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ids_rs_uuid",
-      "community": 127,
+      "community": 123,
       "norm_label": "uuid"
     },
     {
@@ -1780,7 +1780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod",
-      "community": 121,
+      "community": 86,
       "norm_label": "mod.rs"
     },
     {
@@ -1790,7 +1790,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_importarlotelegadousecase",
-      "community": 121,
+      "community": 86,
       "norm_label": "importarlotelegadousecase"
     },
     {
@@ -1800,7 +1800,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_repetido",
-      "community": 121,
+      "community": 86,
       "norm_label": "repetido()"
     },
     {
@@ -1810,7 +1810,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_rs_lote",
-      "community": 121,
+      "community": 86,
       "norm_label": "lote"
     },
     {
@@ -1820,7 +1820,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_rs_result",
-      "community": 121,
+      "community": 86,
       "norm_label": "result"
     },
     {
@@ -1830,7 +1830,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_rs_resultadolote",
-      "community": 121,
+      "community": 86,
       "norm_label": "resultadolote"
     },
     {
@@ -1840,7 +1840,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_importarlotelegadousecase_repositorio",
-      "community": 121,
+      "community": 86,
       "norm_label": ".repositorio()"
     },
     {
@@ -1850,7 +1850,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_importarlotelegadousecase_executar",
-      "community": 121,
+      "community": 86,
       "norm_label": ".executar()"
     },
     {
@@ -1860,7 +1860,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_importarlotelegadousecase_com_ids",
-      "community": 121,
+      "community": 86,
       "norm_label": ".com_ids()"
     },
     {
@@ -1870,7 +1870,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_rs_vec",
-      "community": 121,
+      "community": 86,
       "norm_label": "vec"
     },
     {
@@ -1880,7 +1880,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_rs_t",
-      "community": 121,
+      "community": 86,
       "norm_label": "t"
     },
     {
@@ -1890,7 +1890,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_rs_uuid",
-      "community": 121,
+      "community": 86,
       "norm_label": "uuid"
     },
     {
@@ -1900,7 +1900,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_importarlotelegadousecase_concorrente",
-      "community": 121,
+      "community": 86,
       "norm_label": ".concorrente()"
     },
     {
@@ -1910,7 +1910,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_rs_gravacao",
-      "community": 121,
+      "community": 86,
       "norm_label": "gravacao"
     },
     {
@@ -1920,7 +1920,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_importarlotelegadousecase_membros",
-      "community": 121,
+      "community": 86,
       "norm_label": ".membros()"
     },
     {
@@ -1930,7 +1930,7 @@
       "source_location": "L92",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_importacao_mod_importarlotelegadousecase_saldos",
-      "community": 121,
+      "community": 86,
       "norm_label": ".saldos()"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db",
-      "community": 35,
+      "community": 97,
       "norm_label": "db.rs"
     },
     {
@@ -2410,7 +2410,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_rs_option",
-      "community": 51,
+      "community": 35,
       "norm_label": "option"
     },
     {
@@ -2490,7 +2490,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_rs_rc",
-      "community": 35,
+      "community": 97,
       "norm_label": "rc"
     },
     {
@@ -2510,7 +2510,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_row_value",
-      "community": 51,
+      "community": 35,
       "norm_label": ".value()"
     },
     {
@@ -2520,7 +2520,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_rs_result",
-      "community": 51,
+      "community": 35,
       "norm_label": "result"
     },
     {
@@ -2530,7 +2530,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_row_opt_text",
-      "community": 51,
+      "community": 35,
       "norm_label": ".opt_text()"
     },
     {
@@ -2540,7 +2540,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_row_text",
-      "community": 51,
+      "community": 35,
       "norm_label": ".text()"
     },
     {
@@ -2550,7 +2550,7 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_row_opt_int",
-      "community": 51,
+      "community": 35,
       "norm_label": ".opt_int()"
     },
     {
@@ -2560,7 +2560,7 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_db_row_int",
-      "community": 51,
+      "community": 35,
       "norm_label": ".int()"
     },
     {
@@ -2660,7 +2660,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_platform_clockport",
-      "community": 127,
+      "community": 122,
       "norm_label": "clockport"
     },
     {
@@ -2670,7 +2670,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_platform_idport",
-      "community": 127,
+      "community": 123,
       "norm_label": "idport"
     },
     {
@@ -2680,7 +2680,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_platform_randomport",
-      "community": 127,
+      "community": 122,
       "norm_label": "randomport"
     },
     {
@@ -2820,7 +2820,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_ports_storage_storageerror",
-      "community": 34,
+      "community": 92,
       "norm_label": "storageerror"
     },
     {
@@ -3020,7 +3020,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_application_state_appstate",
-      "community": 99,
+      "community": 124,
       "norm_label": "appstate"
     },
     {
@@ -3040,7 +3040,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod",
-      "community": 55,
+      "community": 154,
       "norm_label": "mod.rs"
     },
     {
@@ -3050,7 +3050,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_celulaentrada",
-      "community": 55,
+      "community": 154,
       "norm_label": "celulaentrada"
     },
     {
@@ -3060,7 +3060,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_string",
-      "community": 55,
+      "community": 154,
       "norm_label": "string"
     },
     {
@@ -3070,7 +3070,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_option",
-      "community": 55,
+      "community": 154,
       "norm_label": "option"
     },
     {
@@ -3080,7 +3080,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_dadoscelula",
-      "community": 55,
+      "community": 154,
       "norm_label": "dadoscelula"
     },
     {
@@ -3090,7 +3090,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_uuid",
-      "community": 55,
+      "community": 154,
       "norm_label": "uuid"
     },
     {
@@ -3100,7 +3100,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_dadoscelula_validar",
-      "community": 55,
+      "community": 164,
       "norm_label": ".validar()"
     },
     {
@@ -3110,7 +3110,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_result",
-      "community": 55,
+      "community": 164,
       "norm_label": "result"
     },
     {
@@ -3120,7 +3120,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_self",
-      "community": 55,
+      "community": 164,
       "norm_label": "self"
     },
     {
@@ -3130,7 +3130,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_celula",
-      "community": 55,
+      "community": 154,
       "norm_label": "celula"
     },
     {
@@ -3140,7 +3140,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_participante",
-      "community": 55,
+      "community": 154,
       "norm_label": "participante"
     },
     {
@@ -3150,7 +3150,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_celuladetalhe",
-      "community": 55,
+      "community": 154,
       "norm_label": "celuladetalhe"
     },
     {
@@ -3160,7 +3160,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_vec",
-      "community": 55,
+      "community": 154,
       "norm_label": "vec"
     },
     {
@@ -3180,7 +3180,7 @@
       "source_location": "L116",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_dadosreuniao",
-      "community": 55,
+      "community": 154,
       "norm_label": "dadosreuniao"
     },
     {
@@ -3190,7 +3190,7 @@
       "source_location": "L125",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_dadosreuniao_validar",
-      "community": 55,
+      "community": 164,
       "norm_label": ".validar()"
     },
     {
@@ -3200,7 +3200,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_datetime",
-      "community": 55,
+      "community": 164,
       "norm_label": "datetime"
     },
     {
@@ -3210,7 +3210,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_rs_utc",
-      "community": 55,
+      "community": 164,
       "norm_label": "utc"
     },
     {
@@ -3220,7 +3220,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_reuniao",
-      "community": 55,
+      "community": 154,
       "norm_label": "reuniao"
     },
     {
@@ -3230,7 +3230,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_celulas_mod_alcance",
-      "community": 55,
+      "community": 154,
       "norm_label": "alcance"
     },
     {
@@ -3290,7 +3290,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_ebd_mod_classeentrada",
-      "community": 49,
+      "community": 53,
       "norm_label": "classeentrada"
     },
     {
@@ -3960,7 +3960,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_financeiro_mod_prefixo_comprovantes",
-      "community": 124,
+      "community": 55,
       "norm_label": "prefixo_comprovantes()"
     },
     {
@@ -4200,7 +4200,7 @@
       "source_location": "L251",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_financeiro_mod_compromissoentrada",
-      "community": 124,
+      "community": 55,
       "norm_label": "compromissoentrada"
     },
     {
@@ -4540,7 +4540,7 @@
       "source_location": "L147",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_importacao_mod_saldoimportado",
-      "community": 64,
+      "community": 86,
       "norm_label": "saldoimportado"
     },
     {
@@ -5200,7 +5200,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_error_fielderror",
-      "community": 144,
+      "community": 86,
       "norm_label": "fielderror"
     },
     {
@@ -5210,7 +5210,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_error_rs_string",
-      "community": 144,
+      "community": 86,
       "norm_label": "string"
     },
     {
@@ -5220,7 +5220,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "params",
-      "community": 144,
+      "community": 86,
       "norm_label": "params"
     },
     {
@@ -5460,7 +5460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo",
-      "community": 55,
+      "community": 144,
       "norm_label": "tempo.rs"
     },
     {
@@ -5480,7 +5480,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_rs_datetime",
-      "community": 55,
+      "community": 144,
       "norm_label": "datetime"
     },
     {
@@ -5490,7 +5490,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_rs_utc",
-      "community": 55,
+      "community": 144,
       "norm_label": "utc"
     },
     {
@@ -5500,7 +5500,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_rs_string",
-      "community": 55,
+      "community": 144,
       "norm_label": "string"
     },
     {
@@ -5510,7 +5510,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_parse_utc",
-      "community": 55,
+      "community": 127,
       "norm_label": "parse_utc()"
     },
     {
@@ -5520,7 +5520,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_rs_option",
-      "community": 55,
+      "community": 127,
       "norm_label": "option"
     },
     {
@@ -5530,7 +5530,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_sao_paulo",
-      "community": 55,
+      "community": 144,
       "norm_label": "sao_paulo()"
     },
     {
@@ -5540,7 +5540,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "naivedate",
-      "community": 55,
+      "community": 144,
       "norm_label": "naivedate"
     },
     {
@@ -5550,7 +5550,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_hoje_sao_paulo",
-      "community": 55,
+      "community": 144,
       "norm_label": "hoje_sao_paulo()"
     },
     {
@@ -5560,7 +5560,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_data_iso_valida",
-      "community": 55,
+      "community": 144,
       "norm_label": "data_iso_valida()"
     },
     {
@@ -5570,7 +5570,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_horario_valido",
-      "community": 55,
+      "community": 164,
       "norm_label": "horario_valido()"
     },
     {
@@ -5580,7 +5580,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_competencia",
-      "community": 55,
+      "community": 144,
       "norm_label": "competencia"
     },
     {
@@ -5590,7 +5590,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_competencia_parse",
-      "community": 55,
+      "community": 144,
       "norm_label": ".parse()"
     },
     {
@@ -5600,7 +5600,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_rs_result",
-      "community": 55,
+      "community": 144,
       "norm_label": "result"
     },
     {
@@ -5610,7 +5610,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_rs_self",
-      "community": 55,
+      "community": 144,
       "norm_label": "self"
     },
     {
@@ -5620,7 +5620,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_competencia_atual",
-      "community": 55,
+      "community": 144,
       "norm_label": ".atual()"
     },
     {
@@ -5630,7 +5630,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_competencia_futura",
-      "community": 55,
+      "community": 144,
       "norm_label": ".futura()"
     },
     {
@@ -5640,7 +5640,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_tempo_competencia_as_str",
-      "community": 55,
+      "community": 144,
       "norm_label": ".as_str()"
     },
     {
@@ -5660,7 +5660,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_domain_shared_value_objects_normalizar",
-      "community": 79,
+      "community": 164,
       "norm_label": "normalizar()"
     },
     {
@@ -7680,7 +7680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao",
-      "community": 64,
+      "community": 86,
       "norm_label": "importacao.rs"
     },
     {
@@ -7690,7 +7690,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_gravacao",
-      "community": 64,
+      "community": 86,
       "norm_label": "gravacao"
     },
     {
@@ -7700,7 +7700,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_rs_uuid",
-      "community": 64,
+      "community": 86,
       "norm_label": "uuid"
     },
     {
@@ -7710,7 +7710,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_rs_lote",
-      "community": 64,
+      "community": 86,
       "norm_label": "lote"
     },
     {
@@ -7720,7 +7720,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_lotegravado",
-      "community": 64,
+      "community": 86,
       "norm_label": "lotegravado"
     },
     {
@@ -7730,7 +7730,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_rs_string",
-      "community": 64,
+      "community": 86,
       "norm_label": "string"
     },
     {
@@ -7740,7 +7740,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_rs_resultadolote",
-      "community": 64,
+      "community": 86,
       "norm_label": "resultadolote"
     },
     {
@@ -7750,7 +7750,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_selecionar_lote",
-      "community": 64,
+      "community": 86,
       "norm_label": "selecionar_lote()"
     },
     {
@@ -7760,7 +7760,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_lote_gravado",
-      "community": 64,
+      "community": 86,
       "norm_label": "lote_gravado()"
     },
     {
@@ -7770,7 +7770,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_rs_option",
-      "community": 64,
+      "community": 86,
       "norm_label": "option"
     },
     {
@@ -7780,7 +7780,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_rs_result",
-      "community": 64,
+      "community": 86,
       "norm_label": "result"
     },
     {
@@ -7790,7 +7790,7 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_registrar_lote",
-      "community": 64,
+      "community": 86,
       "norm_label": "registrar_lote()"
     },
     {
@@ -7800,7 +7800,7 @@
       "source_location": "L89",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_inserir_membro",
-      "community": 64,
+      "community": 86,
       "norm_label": "inserir_membro()"
     },
     {
@@ -7810,7 +7810,7 @@
       "source_location": "L115",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_inserir_saldo",
-      "community": 64,
+      "community": 86,
       "norm_label": "inserir_saldo()"
     },
     {
@@ -7820,7 +7820,7 @@
       "source_location": "L136",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_sqlimportacaorepository",
-      "community": 64,
+      "community": 86,
       "norm_label": "sqlimportacaorepository"
     },
     {
@@ -7830,7 +7830,7 @@
       "source_location": "L141",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_sqlimportacaorepository_lote",
-      "community": 64,
+      "community": 86,
       "norm_label": ".lote()"
     },
     {
@@ -7840,7 +7840,7 @@
       "source_location": "L147",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_sqlimportacaorepository_gravar",
-      "community": 64,
+      "community": 86,
       "norm_label": ".gravar()"
     },
     {
@@ -7850,7 +7850,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_rs_vec",
-      "community": 64,
+      "community": 86,
       "norm_label": "vec"
     },
     {
@@ -7860,7 +7860,7 @@
       "source_location": "L161",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_sqlimportacaorepository_gravar_membros",
-      "community": 64,
+      "community": 86,
       "norm_label": ".gravar_membros()"
     },
     {
@@ -7870,7 +7870,7 @@
       "source_location": "L176",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_sqlimportacaorepository_gravar_saldos",
-      "community": 64,
+      "community": 86,
       "norm_label": ".gravar_saldos()"
     },
     {
@@ -7880,7 +7880,7 @@
       "source_location": "L191",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_importacao_sqlimportacaorepository_linha_com_saldo",
-      "community": 64,
+      "community": 86,
       "norm_label": ".linha_com_saldo()"
     },
     {
@@ -8080,7 +8080,7 @@
       "source_location": "L142",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_membros_auditar",
-      "community": 109,
+      "community": 57,
       "norm_label": "auditar()"
     },
     {
@@ -8100,7 +8100,7 @@
       "source_location": "L189",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_sql_membros_cpf_duplicado",
-      "community": 51,
+      "community": 57,
       "norm_label": "cpf_duplicado()"
     },
     {
@@ -8280,7 +8280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod",
-      "community": 34,
+      "community": 92,
       "norm_label": "mod.rs"
     },
     {
@@ -8290,7 +8290,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_chave_valida",
-      "community": 34,
+      "community": 92,
       "norm_label": "chave_valida()"
     },
     {
@@ -8300,7 +8300,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_content_type_valido",
-      "community": 34,
+      "community": 92,
       "norm_label": "content_type_valido()"
     },
     {
@@ -8310,7 +8310,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter",
-      "community": 34,
+      "community": 92,
       "norm_label": "localdiskstorageadapter"
     },
     {
@@ -8320,7 +8320,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_rs_rc",
-      "community": 34,
+      "community": 92,
       "norm_label": "rc"
     },
     {
@@ -8330,7 +8330,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_rs_vec",
-      "community": 34,
+      "community": 92,
       "norm_label": "vec"
     },
     {
@@ -8340,7 +8340,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_assinado",
-      "community": 34,
+      "community": 92,
       "norm_label": "assinado"
     },
     {
@@ -8350,7 +8350,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_mac",
-      "community": 34,
+      "community": 92,
       "norm_label": ".mac()"
     },
     {
@@ -8360,7 +8360,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_rs_result",
-      "community": 34,
+      "community": 92,
       "norm_label": "result"
     },
     {
@@ -8370,7 +8370,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "hmac",
-      "community": 34,
+      "community": 92,
       "norm_label": "hmac"
     },
     {
@@ -8380,7 +8380,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "sha256",
-      "community": 34,
+      "community": 92,
       "norm_label": "sha256"
     },
     {
@@ -8390,7 +8390,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_verificar",
-      "community": 34,
+      "community": 92,
       "norm_label": ".verificar()"
     },
     {
@@ -8400,7 +8400,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_assinar",
-      "community": 34,
+      "community": 92,
       "norm_label": ".assinar()"
     },
     {
@@ -8410,7 +8410,7 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_decode_hex",
-      "community": 34,
+      "community": 92,
       "norm_label": "decode_hex()"
     },
     {
@@ -8420,7 +8420,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_rs_option",
-      "community": 34,
+      "community": 92,
       "norm_label": "option"
     },
     {
@@ -8430,7 +8430,7 @@
       "source_location": "L121",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_presign_put",
-      "community": 34,
+      "community": 92,
       "norm_label": ".presign_put()"
     },
     {
@@ -8440,7 +8440,7 @@
       "source_location": "L134",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_presign_get",
-      "community": 34,
+      "community": 92,
       "norm_label": ".presign_get()"
     },
     {
@@ -8450,7 +8450,7 @@
       "source_location": "L138",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_head",
-      "community": 34,
+      "community": 92,
       "norm_label": ".head()"
     },
     {
@@ -8460,7 +8460,7 @@
       "source_location": "L142",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_sha256",
-      "community": 34,
+      "community": 92,
       "norm_label": ".sha256()"
     },
     {
@@ -8470,7 +8470,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_rs_string",
-      "community": 34,
+      "community": 92,
       "norm_label": "string"
     },
     {
@@ -8480,7 +8480,7 @@
       "source_location": "L151",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_list",
-      "community": 34,
+      "community": 92,
       "norm_label": ".list()"
     },
     {
@@ -8490,7 +8490,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_infrastructure_storage_mod_localdiskstorageadapter_delete",
-      "community": 34,
+      "community": 92,
       "norm_label": ".delete()"
     },
     {
@@ -8510,7 +8510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app",
-      "community": 91,
+      "community": 0,
       "norm_label": "app.rs"
     },
     {
@@ -8520,7 +8520,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_rotas",
-      "community": 91,
+      "community": 0,
       "norm_label": "rotas()"
     },
     {
@@ -8530,7 +8530,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_atendimento",
-      "community": 91,
+      "community": 0,
       "norm_label": "atendimento"
     },
     {
@@ -8540,7 +8540,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_rs_option",
-      "community": 91,
+      "community": 0,
       "norm_label": "option"
     },
     {
@@ -8550,7 +8550,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_rs_uuid",
-      "community": 91,
+      "community": 0,
       "norm_label": "uuid"
     },
     {
@@ -8560,7 +8560,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_app",
-      "community": 91,
+      "community": 0,
       "norm_label": "app"
     },
     {
@@ -8570,7 +8570,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_app_new",
-      "community": 91,
+      "community": 0,
       "norm_label": ".new()"
     },
     {
@@ -8580,7 +8580,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_rs_self",
-      "community": 91,
+      "community": 0,
       "norm_label": "self"
     },
     {
@@ -8590,7 +8590,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_app_handle",
-      "community": 91,
+      "community": 0,
       "norm_label": ".handle()"
     },
     {
@@ -8600,7 +8600,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_app_atender",
-      "community": 91,
+      "community": 0,
       "norm_label": ".atender()"
     },
     {
@@ -8610,7 +8610,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_rs_result",
-      "community": 91,
+      "community": 0,
       "norm_label": "result"
     },
     {
@@ -8620,7 +8620,7 @@
       "source_location": "L150",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_app_idempotente",
-      "community": 91,
+      "community": 0,
       "norm_label": ".idempotente()"
     },
     {
@@ -8630,7 +8630,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_rs_handlerfuture",
-      "community": 91,
+      "community": 0,
       "norm_label": "handlerfuture"
     },
     {
@@ -8640,7 +8640,7 @@
       "source_location": "L204",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_verificar_requisicao",
-      "community": 91,
+      "community": 0,
       "norm_label": "verificar_requisicao()"
     },
     {
@@ -8650,7 +8650,7 @@
       "source_location": "L214",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_verificar_origem_e_tipo",
-      "community": 91,
+      "community": 0,
       "norm_label": "verificar_origem_e_tipo()"
     },
     {
@@ -8660,7 +8660,7 @@
       "source_location": "L230",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_chave_idempotencia",
-      "community": 91,
+      "community": 0,
       "norm_label": "chave_idempotencia()"
     },
     {
@@ -8670,7 +8670,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_rs_string",
-      "community": 91,
+      "community": 0,
       "norm_label": "string"
     },
     {
@@ -8680,7 +8680,7 @@
       "source_location": "L244",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_app_security_headers",
-      "community": 91,
+      "community": 0,
       "norm_label": "security_headers()"
     },
     {
@@ -8890,7 +8890,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_celulas_routes_register",
-      "community": 36,
+      "community": 137,
       "norm_label": "register()"
     },
     {
@@ -9830,7 +9830,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_rs_self",
-      "community": 0,
+      "community": 110,
       "norm_label": "self"
     },
     {
@@ -9890,7 +9890,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_rs_vec",
-      "community": 0,
+      "community": 110,
       "norm_label": "vec"
     },
     {
@@ -9900,7 +9900,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httprequest_new",
-      "community": 0,
+      "community": 110,
       "norm_label": ".new()"
     },
     {
@@ -9910,7 +9910,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httprequest_header_value",
-      "community": 0,
+      "community": 110,
       "norm_label": ".header_value()"
     },
     {
@@ -9920,7 +9920,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httprequest_query_value",
-      "community": 0,
+      "community": 110,
       "norm_label": ".query_value()"
     },
     {
@@ -9930,7 +9930,7 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httprequest_json_body",
-      "community": 0,
+      "community": 110,
       "norm_label": ".json_body()"
     },
     {
@@ -9940,7 +9940,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_rs_value",
-      "community": 0,
+      "community": 110,
       "norm_label": "value"
     },
     {
@@ -10010,7 +10010,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_rs_t",
-      "community": 0,
+      "community": 110,
       "norm_label": "t"
     },
     {
@@ -10060,7 +10060,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_paginacao_envelope",
-      "community": 0,
+      "community": 110,
       "norm_label": ".envelope()"
     },
     {
@@ -10070,7 +10070,7 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httpresponse",
-      "community": 0,
+      "community": 110,
       "norm_label": "httpresponse"
     },
     {
@@ -10080,7 +10080,7 @@
       "source_location": "L169",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httpresponse_empty",
-      "community": 0,
+      "community": 110,
       "norm_label": ".empty()"
     },
     {
@@ -10090,7 +10090,7 @@
       "source_location": "L177",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httpresponse_json",
-      "community": 0,
+      "community": 110,
       "norm_label": ".json()"
     },
     {
@@ -10100,7 +10100,7 @@
       "source_location": "L188",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httpresponse_created",
-      "community": 0,
+      "community": 110,
       "norm_label": ".created()"
     },
     {
@@ -10110,7 +10110,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "tostring",
-      "community": 0,
+      "community": 110,
       "norm_label": "tostring"
     },
     {
@@ -10120,7 +10120,7 @@
       "source_location": "L192",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httpresponse_no_content",
-      "community": 0,
+      "community": 110,
       "norm_label": ".no_content()"
     },
     {
@@ -10130,7 +10130,7 @@
       "source_location": "L196",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httpresponse_header_value",
-      "community": 0,
+      "community": 110,
       "norm_label": ".header_value()"
     },
     {
@@ -10150,7 +10150,7 @@
       "source_location": "L209",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_http_httpresponse_body_json",
-      "community": 0,
+      "community": 110,
       "norm_label": ".body_json()"
     },
     {
@@ -10560,7 +10560,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_presentation_mod",
-      "community": 91,
+      "community": 0,
       "norm_label": "mod.rs"
     },
     {
@@ -11110,7 +11110,7 @@
       "source_location": "L121",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_testing_mod_fixedclock_advance",
-      "community": 85,
+      "community": 127,
       "norm_label": ".advance()"
     },
     {
@@ -11120,7 +11120,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "duration",
-      "community": 85,
+      "community": 127,
       "norm_label": "duration"
     },
     {
@@ -11160,7 +11160,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_testing_mod_seq_ids",
-      "community": 127,
+      "community": 123,
       "norm_label": "seq_ids()"
     },
     {
@@ -11170,7 +11170,7 @@
       "source_location": "L152",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_testing_mod_memorylogger",
-      "community": 122,
+      "community": 32,
       "norm_label": "memorylogger"
     },
     {
@@ -11180,7 +11180,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "backend_rust_crates_core_src_testing_mod_memorylogger_log",
-      "community": 122,
+      "community": 32,
       "norm_label": ".log()"
     },
     {
@@ -11870,7 +11870,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_domain_uuid_v7",
-      "community": 127,
+      "community": 123,
       "norm_label": "uuid_v7()"
     },
     {
@@ -11970,7 +11970,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_ebd_codigo",
-      "community": 71,
+      "community": 110,
       "norm_label": "codigo()"
     },
     {
@@ -11980,7 +11980,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_ebd_rs_string",
-      "community": 71,
+      "community": 110,
       "norm_label": "string"
     },
     {
@@ -12120,7 +12120,7 @@
       "source_location": "L177",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_ebd_chamada_valida_limita_o_futuro_e_recusa_valores_invalidos",
-      "community": 55,
+      "community": 127,
       "norm_label": "chamada_valida_limita_o_futuro_e_recusa_valores_invalidos()"
     },
     {
@@ -12280,7 +12280,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_escalas_codigo",
-      "community": 96,
+      "community": 110,
       "norm_label": "codigo()"
     },
     {
@@ -12290,7 +12290,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_escalas_rs_string",
-      "community": 96,
+      "community": 110,
       "norm_label": "string"
     },
     {
@@ -12560,7 +12560,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_financeiro_codigo",
-      "community": 132,
+      "community": 110,
       "norm_label": "codigo()"
     },
     {
@@ -12570,7 +12570,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_financeiro_rs_string",
-      "community": 132,
+      "community": 110,
       "norm_label": "string"
     },
     {
@@ -12580,7 +12580,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_financeiro_campo",
-      "community": 132,
+      "community": 110,
       "norm_label": "campo()"
     },
     {
@@ -13410,7 +13410,7 @@
       "source_location": "L128",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_membros_validacao_normaliza_e_acumula_erros_por_campo",
-      "community": 55,
+      "community": 127,
       "norm_label": "validacao_normaliza_e_acumula_erros_por_campo()"
     },
     {
@@ -13420,7 +13420,7 @@
       "source_location": "L194",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_membros_retencao_por_vinculo_e_termo",
-      "community": 55,
+      "community": 127,
       "norm_label": "retencao_por_vinculo_e_termo()"
     },
     {
@@ -13800,7 +13800,7 @@
       "source_location": "L341",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_pipeline_tabela_de_rotas_da_fundacao",
-      "community": 91,
+      "community": 0,
       "norm_label": "tabela_de_rotas_da_fundacao()"
     },
     {
@@ -13830,7 +13830,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_rbac",
-      "community": 57,
+      "community": 86,
       "norm_label": "rbac.rs"
     },
     {
@@ -13840,7 +13840,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_rbac_codigo",
-      "community": 57,
+      "community": 86,
       "norm_label": "codigo()"
     },
     {
@@ -13850,7 +13850,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_rbac_rs_escopo",
-      "community": 57,
+      "community": 86,
       "norm_label": "escopo"
     },
     {
@@ -13860,7 +13860,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_rbac_matriz_completa",
-      "community": 57,
+      "community": 86,
       "norm_label": "matriz_completa()"
     },
     {
@@ -13870,7 +13870,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_rbac_permissoes_omitem_negadas",
-      "community": 57,
+      "community": 86,
       "norm_label": "permissoes_omitem_negadas()"
     },
     {
@@ -13880,7 +13880,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "backend_rust_crates_core_tests_suite_rbac_perfil_ida_e_volta",
-      "community": 57,
+      "community": 86,
       "norm_label": "perfil_ida_e_volta()"
     },
     {
@@ -14000,7 +14000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib",
-      "community": 34,
+      "community": 152,
       "norm_label": "lib.rs"
     },
     {
@@ -14010,7 +14010,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_var",
-      "community": 34,
+      "community": 152,
       "norm_label": "var()"
     },
     {
@@ -14020,7 +14020,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "env",
-      "community": 34,
+      "community": 152,
       "norm_label": "env"
     },
     {
@@ -14030,7 +14030,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_rs_option",
-      "community": 34,
+      "community": 152,
       "norm_label": "option"
     },
     {
@@ -14040,7 +14040,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_rs_string",
-      "community": 34,
+      "community": 152,
       "norm_label": "string"
     },
     {
@@ -14050,7 +14050,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_dev_auth",
-      "community": 34,
+      "community": 152,
       "norm_label": "dev_auth()"
     },
     {
@@ -14060,7 +14060,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_montar_estado",
-      "community": 34,
+      "community": 152,
       "norm_label": "montar_estado()"
     },
     {
@@ -14070,7 +14070,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_rs_result",
-      "community": 34,
+      "community": 152,
       "norm_label": "result"
     },
     {
@@ -14080,7 +14080,7 @@
       "source_location": "L87",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_escolher_storage",
-      "community": 34,
+      "community": 152,
       "norm_label": "escolher_storage()"
     },
     {
@@ -14090,7 +14090,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_rs_rc",
-      "community": 34,
+      "community": 152,
       "norm_label": "rc"
     },
     {
@@ -14110,7 +14110,7 @@
       "source_location": "L96",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_converter_request",
-      "community": 34,
+      "community": 152,
       "norm_label": "converter_request()"
     },
     {
@@ -14120,7 +14120,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "request",
-      "community": 34,
+      "community": 152,
       "norm_label": "request"
     },
     {
@@ -14130,7 +14130,7 @@
       "source_location": "L123",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_converter_response",
-      "community": 34,
+      "community": 152,
       "norm_label": "converter_response()"
     },
     {
@@ -14140,7 +14140,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "response",
-      "community": 34,
+      "community": 152,
       "norm_label": "response"
     },
     {
@@ -14150,7 +14150,7 @@
       "source_location": "L137",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_fetch",
-      "community": 34,
+      "community": 152,
       "norm_label": "fetch()"
     },
     {
@@ -14170,7 +14170,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_lib_scheduled",
-      "community": 34,
+      "community": 152,
       "norm_label": "scheduled()"
     },
     {
@@ -14180,7 +14180,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "scheduledevent",
-      "community": 34,
+      "community": 152,
       "norm_label": "scheduledevent"
     },
     {
@@ -14190,7 +14190,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "schedulecontext",
-      "community": 34,
+      "community": 152,
       "norm_label": "schedulecontext"
     },
     {
@@ -14200,7 +14200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime",
-      "community": 127,
+      "community": 122,
       "norm_label": "runtime.rs"
     },
     {
@@ -14210,7 +14210,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime_workerclock",
-      "community": 127,
+      "community": 122,
       "norm_label": "workerclock"
     },
     {
@@ -14220,7 +14220,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime_workerclock_now_utc",
-      "community": 127,
+      "community": 122,
       "norm_label": ".now_utc()"
     },
     {
@@ -14230,7 +14230,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime_rs_datetime",
-      "community": 127,
+      "community": 122,
       "norm_label": "datetime"
     },
     {
@@ -14240,7 +14240,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime_rs_utc",
-      "community": 127,
+      "community": 122,
       "norm_label": "utc"
     },
     {
@@ -14250,7 +14250,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime_workerrandom",
-      "community": 127,
+      "community": 122,
       "norm_label": "workerrandom"
     },
     {
@@ -14260,7 +14260,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime_workerrandom_bytes",
-      "community": 127,
+      "community": 122,
       "norm_label": ".bytes()"
     },
     {
@@ -14270,7 +14270,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_src_runtime_rs_vec",
-      "community": 127,
+      "community": 122,
       "norm_label": "vec"
     },
     {
@@ -14640,7 +14640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_auth_it",
-      "community": 0,
+      "community": 127,
       "norm_label": "auth_it.rs"
     },
     {
@@ -14650,7 +14650,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_auth_it_cookie",
-      "community": 0,
+      "community": 127,
       "norm_label": "cookie()"
     },
     {
@@ -14660,7 +14660,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_auth_it_rs_string",
-      "community": 0,
+      "community": 127,
       "norm_label": "string"
     },
     {
@@ -14670,7 +14670,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_auth_it_me",
-      "community": 0,
+      "community": 127,
       "norm_label": "me()"
     },
     {
@@ -14680,7 +14680,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_auth_it_sessao_chave_offline_e_logout",
-      "community": 0,
+      "community": 127,
       "norm_label": "sessao_chave_offline_e_logout()"
     },
     {
@@ -14690,7 +14690,7 @@
       "source_location": "L81",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_auth_it_convite_de_uso_unico",
-      "community": 0,
+      "community": 127,
       "norm_label": "convite_de_uso_unico()"
     },
     {
@@ -14700,7 +14700,7 @@
       "source_location": "L102",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_auth_it_rotina_so_remove_sessoes_apos_o_limite_do_aparelho",
-      "community": 0,
+      "community": 127,
       "norm_label": "rotina_so_remove_sessoes_apos_o_limite_do_aparelho()"
     },
     {
@@ -14900,7 +14900,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_osrandom",
-      "community": 127,
+      "community": 122,
       "norm_label": "osrandom"
     },
     {
@@ -14910,7 +14910,7 @@
       "source_location": "L69",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_osrandom_bytes",
-      "community": 127,
+      "community": 122,
       "norm_label": ".bytes()"
     },
     {
@@ -14920,7 +14920,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_rs_vec",
-      "community": 127,
+      "community": 122,
       "norm_label": "vec"
     },
     {
@@ -14940,7 +14940,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_rs_option",
-      "community": 95,
+      "community": 143,
       "norm_label": "option"
     },
     {
@@ -14970,7 +14970,7 @@
       "source_location": "L104",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_igreja",
-      "community": 95,
+      "community": 143,
       "norm_label": "igreja"
     },
     {
@@ -14980,7 +14980,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_rs_uuid",
-      "community": 95,
+      "community": 143,
       "norm_label": "uuid"
     },
     {
@@ -15010,7 +15010,7 @@
       "source_location": "L141",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_igreja_id",
-      "community": 95,
+      "community": 143,
       "norm_label": ".id()"
     },
     {
@@ -15020,7 +15020,7 @@
       "source_location": "L145",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_igreja_exec",
-      "community": 95,
+      "community": 143,
       "norm_label": ".exec()"
     },
     {
@@ -15030,7 +15030,7 @@
       "source_location": "L149",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_igreja_membro",
-      "community": 95,
+      "community": 143,
       "norm_label": ".membro()"
     },
     {
@@ -15040,7 +15040,7 @@
       "source_location": "L157",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_igreja_contar",
-      "community": 95,
+      "community": 143,
       "norm_label": ".contar()"
     },
     {
@@ -15050,7 +15050,7 @@
       "source_location": "L168",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_igreja_enviar",
-      "community": 0,
+      "community": 110,
       "norm_label": ".enviar()"
     },
     {
@@ -15070,7 +15070,7 @@
       "source_location": "L178",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_common_mod_igreja_sem_dev_auth",
-      "community": 95,
+      "community": 143,
       "norm_label": ".sem_dev_auth()"
     },
     {
@@ -15540,7 +15540,7 @@
       "source_location": "L76",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_financeiro_it_codigo",
-      "community": 136,
+      "community": 110,
       "norm_label": "codigo()"
     },
     {
@@ -15550,7 +15550,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "backend_rust_crates_worker_tests_financeiro_it_rs_string",
-      "community": 136,
+      "community": 110,
       "norm_label": "string"
     },
     {
@@ -17700,7 +17700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_app_navlist",
-      "community": 89,
+      "community": 167,
       "norm_label": "navlist.vue"
     },
     {
@@ -17710,7 +17710,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_app_navlist_emit",
-      "community": 89,
+      "community": 167,
       "norm_label": "emit"
     },
     {
@@ -17720,7 +17720,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "frontend_vue_src_app_navlist_t",
-      "community": 89,
+      "community": 167,
       "norm_label": "{ t }"
     },
     {
@@ -17730,7 +17730,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_app_navlist_route",
-      "community": 89,
+      "community": 167,
       "norm_label": "route"
     },
     {
@@ -17740,7 +17740,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_app_ativo",
-      "community": 89,
+      "community": 167,
       "norm_label": "ativo.ts"
     },
     {
@@ -17750,7 +17750,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "frontend_vue_src_app_ativo_ativo",
-      "community": 89,
+      "community": 167,
       "norm_label": "ativo()"
     },
     {
@@ -17790,7 +17790,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_app_module_registry",
-      "community": 111,
+      "community": 61,
       "norm_label": "module-registry.ts"
     },
     {
@@ -17800,7 +17800,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_app_module_registry_registry",
-      "community": 111,
+      "community": 61,
       "norm_label": "registry"
     },
     {
@@ -17910,7 +17910,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_run",
-      "community": 40,
+      "community": 156,
       "norm_label": "run()"
     },
     {
@@ -17970,7 +17970,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_encryptjson",
-      "community": 40,
+      "community": 151,
       "norm_label": "encryptjson()"
     },
     {
@@ -17980,7 +17980,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_decryptjson",
-      "community": 40,
+      "community": 156,
       "norm_label": "decryptjson()"
     },
     {
@@ -17990,7 +17990,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_encryptedcache",
-      "community": 40,
+      "community": 156,
       "norm_label": "encryptedcache"
     },
     {
@@ -18010,7 +18010,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_encryptedcache_put",
-      "community": 40,
+      "community": 156,
       "norm_label": ".put()"
     },
     {
@@ -18020,7 +18020,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_encryptedcache_get",
-      "community": 40,
+      "community": 156,
       "norm_label": ".get()"
     },
     {
@@ -18030,7 +18030,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_encryptedcache_delete",
-      "community": 40,
+      "community": 156,
       "norm_label": ".delete()"
     },
     {
@@ -18040,7 +18040,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_encryptedcache_clear",
-      "community": 40,
+      "community": 156,
       "norm_label": ".clear()"
     },
     {
@@ -18050,7 +18050,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_indexeddb_cipher_encryptedcache_requirekey",
-      "community": 40,
+      "community": 156,
       "norm_label": ".requirekey()"
     },
     {
@@ -18090,7 +18090,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_offline_spec_bruto",
-      "community": 40,
+      "community": 156,
       "norm_label": "bruto()"
     },
     {
@@ -18140,7 +18140,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_sender",
-      "community": 101,
+      "community": 42,
       "norm_label": "sender"
     },
     {
@@ -18160,7 +18160,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxdetalhe",
-      "community": 101,
+      "community": 40,
       "norm_label": "outboxdetalhe"
     },
     {
@@ -18170,7 +18170,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxdeps",
-      "community": 40,
+      "community": 151,
       "norm_label": "outboxdeps"
     },
     {
@@ -18180,7 +18180,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue",
-      "community": 40,
+      "community": 151,
       "norm_label": "outboxqueue"
     },
     {
@@ -18190,7 +18190,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_constructor",
-      "community": 40,
+      "community": 151,
       "norm_label": ".constructor()"
     },
     {
@@ -18200,7 +18200,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_onchange",
-      "community": 40,
+      "community": 151,
       "norm_label": ".onchange()"
     },
     {
@@ -18210,7 +18210,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_onsent",
-      "community": 40,
+      "community": 151,
       "norm_label": ".onsent()"
     },
     {
@@ -18220,7 +18220,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_enqueue",
-      "community": 40,
+      "community": 151,
       "norm_label": ".enqueue()"
     },
     {
@@ -18230,7 +18230,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_list",
-      "community": 40,
+      "community": 151,
       "norm_label": ".list()"
     },
     {
@@ -18240,7 +18240,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_detalhes",
-      "community": 40,
+      "community": 151,
       "norm_label": ".detalhes()"
     },
     {
@@ -18250,7 +18250,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_count",
-      "community": 40,
+      "community": 151,
       "norm_label": ".count()"
     },
     {
@@ -18260,7 +18260,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_flush",
-      "community": 40,
+      "community": 151,
       "norm_label": ".flush()"
     },
     {
@@ -18270,7 +18270,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_retry",
-      "community": 40,
+      "community": 151,
       "norm_label": ".retry()"
     },
     {
@@ -18280,7 +18280,7 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_discard",
-      "community": 40,
+      "community": 151,
       "norm_label": ".discard()"
     },
     {
@@ -18290,7 +18290,7 @@
       "source_location": "L110",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_enviar",
-      "community": 40,
+      "community": 151,
       "norm_label": ".enviar()"
     },
     {
@@ -18300,7 +18300,7 @@
       "source_location": "L134",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_avisarenvio",
-      "community": 40,
+      "community": 151,
       "norm_label": ".avisarenvio()"
     },
     {
@@ -18310,7 +18310,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_registros",
-      "community": 40,
+      "community": 151,
       "norm_label": ".registros()"
     },
     {
@@ -18320,7 +18320,7 @@
       "source_location": "L150",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_salvar",
-      "community": 40,
+      "community": 151,
       "norm_label": ".salvar()"
     },
     {
@@ -18330,7 +18330,7 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_outboxqueue_notificar",
-      "community": 40,
+      "community": 151,
       "norm_label": ".notificar()"
     },
     {
@@ -18340,7 +18340,7 @@
       "source_location": "L160",
       "_origin": "ast",
       "id": "frontend_vue_src_infrastructure_offline_outbox_queue_sempayload",
-      "community": 40,
+      "community": 151,
       "norm_label": "sempayload()"
     },
     {
@@ -18430,7 +18430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_components_marcapainel",
-      "community": 89,
+      "community": 64,
       "norm_label": "marcapainel.vue"
     },
     {
@@ -18440,7 +18440,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_components_marcapainel_t",
-      "community": 89,
+      "community": 64,
       "norm_label": "{ t }"
     },
     {
@@ -18460,7 +18460,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_deps_sessaodeps",
-      "community": 89,
+      "community": 64,
       "norm_label": "sessaodeps"
     },
     {
@@ -18560,7 +18560,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_repository_auth_repository_createauthrepository",
-      "community": 62,
+      "community": 61,
       "norm_label": "createauthrepository()"
     },
     {
@@ -18670,7 +18670,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_use_cases_sair_sairdeps",
-      "community": 101,
+      "community": 90,
       "norm_label": "sairdeps"
     },
     {
@@ -18840,7 +18840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_viewmodels_uselogout_viewmodel",
-      "community": 101,
+      "community": 129,
       "norm_label": "uselogout.viewmodel.ts"
     },
     {
@@ -18850,7 +18850,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_viewmodels_uselogout_viewmodel_logoutcontexto",
-      "community": 101,
+      "community": 90,
       "norm_label": "logoutcontexto"
     },
     {
@@ -18870,7 +18870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_acesso_page",
-      "community": 89,
+      "community": 64,
       "norm_label": "acesso.page.vue"
     },
     {
@@ -18880,7 +18880,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_acesso_page_t_te",
-      "community": 89,
+      "community": 64,
       "norm_label": "{ t, te }"
     },
     {
@@ -18890,7 +18890,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_acesso_page_route",
-      "community": 89,
+      "community": 64,
       "norm_label": "route"
     },
     {
@@ -18900,7 +18900,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_acesso_page_router",
-      "community": 89,
+      "community": 64,
       "norm_label": "router"
     },
     {
@@ -18910,7 +18910,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_acesso_page_usuarios_carregando_erro_entrando_carregar_entrar",
-      "community": 89,
+      "community": 64,
       "norm_label": "{ usuarios, carregando, erro, entrando, carregar, entrar }"
     },
     {
@@ -18920,7 +18920,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_acessonegado_page",
-      "community": 33,
+      "community": 91,
       "norm_label": "acessonegado.page.vue"
     },
     {
@@ -18930,7 +18930,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_acessonegado_page_t",
-      "community": 33,
+      "community": 91,
       "norm_label": "{ t }"
     },
     {
@@ -18940,7 +18940,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_bloqueado_page",
-      "community": 89,
+      "community": 64,
       "norm_label": "bloqueado.page.vue"
     },
     {
@@ -18950,7 +18950,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_bloqueado_page_t_te",
-      "community": 89,
+      "community": 64,
       "norm_label": "{ t, te }"
     },
     {
@@ -18960,7 +18960,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_bloqueado_page_route",
-      "community": 89,
+      "community": 64,
       "norm_label": "route"
     },
     {
@@ -18970,7 +18970,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_bloqueado_page_router",
-      "community": 89,
+      "community": 64,
       "norm_label": "router"
     },
     {
@@ -18980,7 +18980,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_bloqueado_page_online",
-      "community": 89,
+      "community": 64,
       "norm_label": "online"
     },
     {
@@ -18990,7 +18990,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_bloqueado_page_reconectando_reconectar",
-      "community": 89,
+      "community": 64,
       "norm_label": "{ reconectando, reconectar }"
     },
     {
@@ -19000,7 +19000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_naoencontrada_page",
-      "community": 33,
+      "community": 91,
       "norm_label": "naoencontrada.page.vue"
     },
     {
@@ -19010,7 +19010,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_acesso_views_naoencontrada_page_t",
-      "community": 33,
+      "community": 91,
       "norm_label": "{ t }"
     },
     {
@@ -19360,7 +19360,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_celulas_repository_celulas_repository_createcelulasrepository",
-      "community": 62,
+      "community": 61,
       "norm_label": "createcelulasrepository()"
     },
     {
@@ -19840,7 +19840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_deps",
-      "community": 89,
+      "community": 61,
       "norm_label": "deps.ts"
     },
     {
@@ -19860,7 +19860,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_deps_traduzir",
-      "community": 89,
+      "community": 61,
       "norm_label": "traduzir"
     },
     {
@@ -19970,7 +19970,7 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_ebd_spec_ambiente",
-      "community": 40,
+      "community": 156,
       "norm_label": "ambiente"
     },
     {
@@ -20200,7 +20200,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_repository_ebd_repository_ebdrepository_matricular",
-      "community": 101,
+      "community": 42,
       "norm_label": ".matricular()"
     },
     {
@@ -20250,7 +20250,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_repository_ebd_repository_ebdrepository_pessoas",
-      "community": 101,
+      "community": 62,
       "norm_label": ".pessoas()"
     },
     {
@@ -20260,7 +20260,7 @@
       "source_location": "L91",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_repository_ebd_repository_createebdrepository",
-      "community": 62,
+      "community": 61,
       "norm_label": "createebdrepository()"
     },
     {
@@ -20480,7 +20480,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_use_cases_classes_candidatos",
-      "community": 101,
+      "community": 42,
       "norm_label": "candidatos()"
     },
     {
@@ -20500,7 +20500,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_use_cases_offline_ebddeps",
-      "community": 101,
+      "community": 42,
       "norm_label": "ebddeps"
     },
     {
@@ -20790,7 +20790,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_usechamada_viewmodel_chamadacontexto",
-      "community": 101,
+      "community": 42,
       "norm_label": "chamadacontexto"
     },
     {
@@ -20810,7 +20810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_useclasse_viewmodel",
-      "community": 101,
+      "community": 129,
       "norm_label": "useclasse.viewmodel.ts"
     },
     {
@@ -20830,7 +20830,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_useclasse_viewmodel_useclasseviewmodel",
-      "community": 101,
+      "community": 42,
       "norm_label": "useclasseviewmodel()"
     },
     {
@@ -20840,7 +20840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_useclasseform_viewmodel",
-      "community": 101,
+      "community": 129,
       "norm_label": "useclasseform.viewmodel.ts"
     },
     {
@@ -20870,7 +20870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_useclasses_viewmodel",
-      "community": 101,
+      "community": 42,
       "norm_label": "useclasses.viewmodel.ts"
     },
     {
@@ -20880,7 +20880,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_useclasses_viewmodel_classescontexto",
-      "community": 101,
+      "community": 42,
       "norm_label": "classescontexto"
     },
     {
@@ -20890,7 +20890,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_useclasses_viewmodel_useclassesviewmodel",
-      "community": 101,
+      "community": 33,
       "norm_label": "useclassesviewmodel()"
     },
     {
@@ -20900,7 +20900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_usefolha_viewmodel",
-      "community": 101,
+      "community": 42,
       "norm_label": "usefolha.viewmodel.ts"
     },
     {
@@ -20910,7 +20910,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_usefolha_viewmodel_folhacontexto",
-      "community": 101,
+      "community": 62,
       "norm_label": "folhacontexto"
     },
     {
@@ -20940,7 +20940,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_viewmodels_usependencias_viewmodel_pendenciascontexto",
-      "community": 101,
+      "community": 42,
       "norm_label": "pendenciascontexto"
     },
     {
@@ -21180,7 +21180,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_views_folha_page",
-      "community": 103,
+      "community": 64,
       "norm_label": "folha.page.vue"
     },
     {
@@ -21190,7 +21190,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_views_folha_page_t",
-      "community": 103,
+      "community": 64,
       "norm_label": "{ t }"
     },
     {
@@ -21200,7 +21200,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_views_folha_page_route",
-      "community": 103,
+      "community": 64,
       "norm_label": "route"
     },
     {
@@ -21210,7 +21210,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_views_folha_page_router",
-      "community": 103,
+      "community": 64,
       "norm_label": "router"
     },
     {
@@ -21220,7 +21220,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_views_folha_page_dia_turma_carregando_erro_carregar",
-      "community": 103,
+      "community": 64,
       "norm_label": "{ dia, turma, carregando, erro, carregar }"
     },
     {
@@ -21230,7 +21230,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_views_folha_page_imprimir",
-      "community": 103,
+      "community": 64,
       "norm_label": "imprimir()"
     },
     {
@@ -21240,7 +21240,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_ebd_views_folha_page_totais",
-      "community": 103,
+      "community": 64,
       "norm_label": "totais"
     },
     {
@@ -21270,7 +21270,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_deps_offlinedeps",
-      "community": 138,
+      "community": 121,
       "norm_label": "offlinedeps"
     },
     {
@@ -21290,7 +21290,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_deps_tradutor",
-      "community": 138,
+      "community": 121,
       "norm_label": "tradutor"
     },
     {
@@ -21300,7 +21300,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_deps_sincronizarescalas",
-      "community": 61,
+      "community": 52,
       "norm_label": "sincronizarescalas()"
     },
     {
@@ -21740,7 +21740,7 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_repository_escalas_repository_escalasrepository_pessoas",
-      "community": 52,
+      "community": 62,
       "norm_label": ".pessoas()"
     },
     {
@@ -21750,7 +21750,7 @@
       "source_location": "L76",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_repository_escalas_repository_createescalasrepository",
-      "community": 62,
+      "community": 61,
       "norm_label": "createescalasrepository()"
     },
     {
@@ -22200,7 +22200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_escalas_page",
-      "community": 138,
+      "community": 121,
       "norm_label": "escalas.page.vue"
     },
     {
@@ -22210,7 +22210,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_escalas_page_t",
-      "community": 138,
+      "community": 121,
       "norm_label": "{ t }"
     },
     {
@@ -22220,7 +22220,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_escalas_page_vm",
-      "community": 138,
+      "community": 121,
       "norm_label": "vm"
     },
     {
@@ -22230,7 +22230,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_escalas_page_online",
-      "community": 138,
+      "community": 121,
       "norm_label": "online"
     },
     {
@@ -22240,7 +22240,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_escalas_page_periodos",
-      "community": 138,
+      "community": 121,
       "norm_label": "periodos"
     },
     {
@@ -22250,7 +22250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_impressao_page",
-      "community": 138,
+      "community": 121,
       "norm_label": "impressao.page.vue"
     },
     {
@@ -22260,7 +22260,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_impressao_page_t",
-      "community": 138,
+      "community": 121,
       "norm_label": "{ t }"
     },
     {
@@ -22270,7 +22270,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_impressao_page_vm",
-      "community": 138,
+      "community": 121,
       "norm_label": "vm"
     },
     {
@@ -22280,7 +22280,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_escalas_views_impressao_page_imprimir",
-      "community": 138,
+      "community": 121,
       "norm_label": "imprimir()"
     },
     {
@@ -22350,7 +22350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_financeiro_components_avisos",
-      "community": 65,
+      "community": 129,
       "norm_label": "avisos.vue"
     },
     {
@@ -22360,7 +22360,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_financeiro_components_avisos_t",
-      "community": 65,
+      "community": 129,
       "norm_label": "{ t }"
     },
     {
@@ -22770,7 +22770,7 @@
       "source_location": "L115",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_financeiro_repository_financeiro_repository_financeirorepository_fechar",
-      "community": 90,
+      "community": 94,
       "norm_label": ".fechar()"
     },
     {
@@ -22880,7 +22880,7 @@
       "source_location": "L128",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_financeiro_repository_financeiro_repository_financeirorepository_contribuintes",
-      "community": 94,
+      "community": 62,
       "norm_label": ".contribuintes()"
     },
     {
@@ -22890,7 +22890,7 @@
       "source_location": "L131",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_financeiro_repository_financeiro_repository_createfinanceirorepository",
-      "community": 62,
+      "community": 61,
       "norm_label": "createfinanceirorepository()"
     },
     {
@@ -22950,7 +22950,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_financeiro_use_cases_financeiro_rotulocategoria",
-      "community": 65,
+      "community": 94,
       "norm_label": "rotulocategoria()"
     },
     {
@@ -23360,7 +23360,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_financeiro_views_compromissos_page_salvar",
-      "community": 62,
+      "community": 138,
       "norm_label": "salvar()"
     },
     {
@@ -24500,7 +24500,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_repository_saude_repository",
-      "community": 111,
+      "community": 61,
       "norm_label": "saude.repository.ts"
     },
     {
@@ -24510,7 +24510,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_repository_saude_repository_sauderepository",
-      "community": 111,
+      "community": 121,
       "norm_label": "sauderepository"
     },
     {
@@ -24520,7 +24520,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_repository_saude_repository_sauderepository_health",
-      "community": 111,
+      "community": 121,
       "norm_label": ".health()"
     },
     {
@@ -24530,7 +24530,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_repository_saude_repository_createsauderepository",
-      "community": 111,
+      "community": 61,
       "norm_label": "createsauderepository()"
     },
     {
@@ -24540,7 +24540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_use_cases_verificar_sistema",
-      "community": 111,
+      "community": 121,
       "norm_label": "verificar-sistema.ts"
     },
     {
@@ -24550,7 +24550,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_use_cases_verificar_sistema_estadosistema",
-      "community": 111,
+      "community": 121,
       "norm_label": "estadosistema"
     },
     {
@@ -24560,7 +24560,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_use_cases_verificar_sistema_verificarsistema",
-      "community": 111,
+      "community": 121,
       "norm_label": "verificarsistema()"
     },
     {
@@ -24590,7 +24590,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_viewmodels_useinicio_viewmodel",
-      "community": 111,
+      "community": 121,
       "norm_label": "useinicio.viewmodel.ts"
     },
     {
@@ -24600,7 +24600,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_viewmodels_useinicio_viewmodel_iniciocontexto",
-      "community": 111,
+      "community": 121,
       "norm_label": "iniciocontexto"
     },
     {
@@ -24610,7 +24610,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_viewmodels_useinicio_viewmodel_useinicioviewmodel",
-      "community": 111,
+      "community": 121,
       "norm_label": "useinicioviewmodel()"
     },
     {
@@ -24620,7 +24620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_views_inicio_page",
-      "community": 111,
+      "community": 91,
       "norm_label": "inicio.page.vue"
     },
     {
@@ -24630,7 +24630,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_views_inicio_page_t",
-      "community": 111,
+      "community": 91,
       "norm_label": "{ t }"
     },
     {
@@ -24640,7 +24640,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_views_inicio_page_nome_perfil_atalhos_sessaoate_aparelhoate_sistema_verificar",
-      "community": 111,
+      "community": 91,
       "norm_label": "{ nome, perfil, atalhos, sessaoate, aparelhoate, sistema, verificar }"
     },
     {
@@ -24650,7 +24650,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_views_inicio_page_cores",
-      "community": 111,
+      "community": 91,
       "norm_label": "cores"
     },
     {
@@ -24660,7 +24660,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_views_inicio_page_tons",
-      "community": 111,
+      "community": 91,
       "norm_label": "tons"
     },
     {
@@ -24670,7 +24670,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_inicio_views_inicio_page_descricoes",
-      "community": 111,
+      "community": 91,
       "norm_label": "descricoes"
     },
     {
@@ -24680,7 +24680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_components_erromensagem",
-      "community": 101,
+      "community": 129,
       "norm_label": "erromensagem.vue"
     },
     {
@@ -24690,7 +24690,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_components_erromensagem_t",
-      "community": 101,
+      "community": 129,
       "norm_label": "{ t }"
     },
     {
@@ -24700,7 +24700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_components_linkbotao",
-      "community": 129,
+      "community": 93,
       "norm_label": "linkbotao.vue"
     },
     {
@@ -24710,7 +24710,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_components_linkbotao_variantes",
-      "community": 129,
+      "community": 93,
       "norm_label": "variantes"
     },
     {
@@ -24720,7 +24720,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_components_listadados",
-      "community": 129,
+      "community": 103,
       "norm_label": "listadados.vue"
     },
     {
@@ -24730,7 +24730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_components_situacao",
-      "community": 129,
+      "community": 153,
       "norm_label": "situacao.vue"
     },
     {
@@ -24740,7 +24740,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_components_situacao_t",
-      "community": 129,
+      "community": 153,
       "norm_label": "{ t }"
     },
     {
@@ -24920,7 +24920,7 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_repository_membros_repository_exportacao",
-      "community": 101,
+      "community": 129,
       "norm_label": "exportacao"
     },
     {
@@ -25030,7 +25030,7 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_repository_membros_repository_createmembrosrepository",
-      "community": 129,
+      "community": 93,
       "norm_label": "createmembrosrepository()"
     },
     {
@@ -25050,7 +25050,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_use_cases_membros_vinculos",
-      "community": 129,
+      "community": 93,
       "norm_label": "vinculos"
     },
     {
@@ -25170,7 +25170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_viewmodels_useexportacao_viewmodel",
-      "community": 101,
+      "community": 129,
       "norm_label": "useexportacao.viewmodel.ts"
     },
     {
@@ -25180,7 +25180,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_viewmodels_useexportacao_viewmodel_exportacaocontexto",
-      "community": 101,
+      "community": 129,
       "norm_label": "exportacaocontexto"
     },
     {
@@ -25190,7 +25190,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_viewmodels_useexportacao_viewmodel_useexportacaoviewmodel",
-      "community": 129,
+      "community": 103,
       "norm_label": "useexportacaoviewmodel()"
     },
     {
@@ -25290,7 +25290,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_viewmodels_usemembroslist_viewmodel_usemembroslistviewmodel",
-      "community": 129,
+      "community": 93,
       "norm_label": "usemembroslistviewmodel()"
     },
     {
@@ -25300,7 +25300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page",
-      "community": 129,
+      "community": 103,
       "norm_label": "membroexportacao.page.vue"
     },
     {
@@ -25310,7 +25310,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_t_te",
-      "community": 129,
+      "community": 103,
       "norm_label": "{ t, te }"
     },
     {
@@ -25320,7 +25320,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_id",
-      "community": 129,
+      "community": 103,
       "norm_label": "id"
     },
     {
@@ -25330,7 +25330,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_dados_carregando_erro_carregar_imprimir",
-      "community": 129,
+      "community": 103,
       "norm_label": "{ dados, carregando, erro, carregar, imprimir }"
     },
     {
@@ -25340,7 +25340,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_cadastro",
-      "community": 129,
+      "community": 103,
       "norm_label": "cadastro"
     },
     {
@@ -25350,7 +25350,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_coluna",
-      "community": 129,
+      "community": 103,
       "norm_label": "coluna()"
     },
     {
@@ -25360,7 +25360,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_colunaspresencas",
-      "community": 129,
+      "community": 103,
       "norm_label": "colunaspresencas"
     },
     {
@@ -25370,7 +25370,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_colunascontribuicoes",
-      "community": 129,
+      "community": 103,
       "norm_label": "colunascontribuicoes"
     },
     {
@@ -25380,7 +25380,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_presencas",
-      "community": 129,
+      "community": 103,
       "norm_label": "presencas"
     },
     {
@@ -25390,7 +25390,7 @@
       "source_location": "L69",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroexportacao_page_contribuicoes",
-      "community": 129,
+      "community": 103,
       "norm_label": "contribuicoes"
     },
     {
@@ -25400,7 +25400,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page",
-      "community": 129,
+      "community": 153,
       "norm_label": "membroficha.page.vue"
     },
     {
@@ -25410,7 +25410,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_t_te",
-      "community": 129,
+      "community": 153,
       "norm_label": "{ t, te }"
     },
     {
@@ -25420,7 +25420,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_id",
-      "community": 129,
+      "community": 153,
       "norm_label": "id"
     },
     {
@@ -25430,7 +25430,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_ficha_completa_acoes_carregando_erro_aba_pendente_ciente_podeconfirmar_enviando_carregar_confirmar",
-      "community": 129,
+      "community": 153,
       "norm_label": "{ ficha, completa, acoes, carregando, erro, aba, pendente, ciente, podeconfirmar, enviando, carregar, confirmar }"
     },
     {
@@ -25440,7 +25440,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_abas",
-      "community": 129,
+      "community": 153,
       "norm_label": "abas"
     },
     {
@@ -25450,7 +25450,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_ou",
-      "community": 129,
+      "community": 153,
       "norm_label": "ou()"
     },
     {
@@ -25460,7 +25460,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_basicos",
-      "community": 129,
+      "community": 153,
       "norm_label": "basicos"
     },
     {
@@ -25470,7 +25470,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_dados",
-      "community": 129,
+      "community": 153,
       "norm_label": "dados"
     },
     {
@@ -25480,7 +25480,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_vinculos",
-      "community": 129,
+      "community": 153,
       "norm_label": "vinculos"
     },
     {
@@ -25490,7 +25490,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroficha_page_privacidade",
-      "community": 129,
+      "community": 153,
       "norm_label": "privacidade"
     },
     {
@@ -25500,7 +25500,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroform_page",
-      "community": 129,
+      "community": 93,
       "norm_label": "membroform.page.vue"
     },
     {
@@ -25510,7 +25510,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroform_page_perfis",
-      "community": 129,
+      "community": 93,
       "norm_label": "perfis"
     },
     {
@@ -25520,7 +25520,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroform_page_t_te",
-      "community": 129,
+      "community": 93,
       "norm_label": "{ t, te }"
     },
     {
@@ -25530,7 +25530,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroform_page_router",
-      "community": 129,
+      "community": 93,
       "norm_label": "router"
     },
     {
@@ -25540,7 +25540,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroform_page_form_novo_admin_carregando_salvando_erro_campos_carregar_salvar",
-      "community": 129,
+      "community": 93,
       "norm_label": "{ form, novo, admin, carregando, salvando, erro, campos, carregar, salvar }"
     },
     {
@@ -25550,7 +25550,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroform_page_formulario",
-      "community": 129,
+      "community": 93,
       "norm_label": "formulario"
     },
     {
@@ -25570,7 +25570,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroform_page_errode",
-      "community": 129,
+      "community": 93,
       "norm_label": "errode()"
     },
     {
@@ -25580,7 +25580,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroslist_page",
-      "community": 129,
+      "community": 93,
       "norm_label": "membroslist.page.vue"
     },
     {
@@ -25590,7 +25590,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroslist_page_t_te",
-      "community": 129,
+      "community": 93,
       "norm_label": "{ t, te }"
     },
     {
@@ -25600,7 +25600,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroslist_page_filtro_itens_total_pagina_tamanho_carregando_erro_gerencia_proprioid_carregar_buscar",
-      "community": 129,
+      "community": 93,
       "norm_label": "{ filtro, itens, total, pagina, tamanho, carregando, erro, gerencia, proprioid, carregar, buscar }"
     },
     {
@@ -25610,7 +25610,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "frontend_vue_src_modules_membros_views_membroslist_page_colunas",
-      "community": 129,
+      "community": 93,
       "norm_label": "colunas"
     },
     {
@@ -25620,7 +25620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_appbutton",
-      "community": 138,
+      "community": 64,
       "norm_label": "appbutton.vue"
     },
     {
@@ -25630,7 +25630,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_appbutton_variantes",
-      "community": 138,
+      "community": 64,
       "norm_label": "variantes"
     },
     {
@@ -25640,7 +25640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_appicon",
-      "community": 33,
+      "community": 91,
       "norm_label": "appicon.vue"
     },
     {
@@ -25650,7 +25650,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_applogo",
-      "community": 89,
+      "community": 64,
       "norm_label": "applogo.vue"
     },
     {
@@ -25700,7 +25700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_statustag",
-      "community": 33,
+      "community": 91,
       "norm_label": "statustag.vue"
     },
     {
@@ -25710,7 +25710,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_statustag_props",
-      "community": 33,
+      "community": 91,
       "norm_label": "props"
     },
     {
@@ -25720,7 +25720,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_statustag_tons",
-      "community": 33,
+      "community": 91,
       "norm_label": "tons"
     },
     {
@@ -25730,7 +25730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_icons",
-      "community": 33,
+      "community": 91,
       "norm_label": "icons.ts"
     },
     {
@@ -25740,7 +25740,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_atoms_icons_iconname",
-      "community": 33,
+      "community": 91,
       "norm_label": "iconname"
     },
     {
@@ -25790,7 +25790,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_card",
-      "community": 33,
+      "community": 91,
       "norm_label": "card.vue"
     },
     {
@@ -25800,7 +25800,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_card_id",
-      "community": 33,
+      "community": 91,
       "norm_label": "id"
     },
     {
@@ -25810,7 +25810,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_card_tons",
-      "community": 33,
+      "community": 91,
       "norm_label": "tons"
     },
     {
@@ -25860,7 +25860,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_emptystate",
-      "community": 33,
+      "community": 91,
       "norm_label": "emptystate.vue"
     },
     {
@@ -25870,7 +25870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_formfield",
-      "community": 65,
+      "community": 93,
       "norm_label": "formfield.vue"
     },
     {
@@ -25880,7 +25880,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_formfield_props",
-      "community": 65,
+      "community": 93,
       "norm_label": "props"
     },
     {
@@ -25890,7 +25890,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_formfield_gerado",
-      "community": 65,
+      "community": 93,
       "norm_label": "gerado"
     },
     {
@@ -25900,7 +25900,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_formfield_id",
-      "community": 65,
+      "community": 93,
       "norm_label": "id"
     },
     {
@@ -25910,7 +25910,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_formfield_describedby",
-      "community": 65,
+      "community": 93,
       "norm_label": "describedby"
     },
     {
@@ -25920,7 +25920,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_formfield_attrs",
-      "community": 65,
+      "community": 93,
       "norm_label": "attrs"
     },
     {
@@ -25930,7 +25930,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_molecules_pageheader",
-      "community": 33,
+      "community": 91,
       "norm_label": "pageheader.vue"
     },
     {
@@ -26040,7 +26040,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_drawer",
-      "community": 92,
+      "community": 138,
       "norm_label": "drawer.vue"
     },
     {
@@ -26050,7 +26050,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_drawer_props",
-      "community": 92,
+      "community": 138,
       "norm_label": "props"
     },
     {
@@ -26060,7 +26060,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_drawer_emit",
-      "community": 92,
+      "community": 138,
       "norm_label": "emit"
     },
     {
@@ -26070,7 +26070,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_drawer_t",
-      "community": 92,
+      "community": 138,
       "norm_label": "{ t }"
     },
     {
@@ -26080,7 +26080,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_drawer_painel",
-      "community": 92,
+      "community": 138,
       "norm_label": "painel"
     },
     {
@@ -26090,7 +26090,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_liveannouncer",
-      "community": 101,
+      "community": 129,
       "norm_label": "liveannouncer.vue"
     },
     {
@@ -26100,7 +26100,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_liveannouncer_polite_assertive",
-      "community": 101,
+      "community": 129,
       "norm_label": "{ polite, assertive }"
     },
     {
@@ -26110,7 +26110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_modal",
-      "community": 92,
+      "community": 138,
       "norm_label": "modal.vue"
     },
     {
@@ -26120,7 +26120,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_modal_props",
-      "community": 92,
+      "community": 138,
       "norm_label": "props"
     },
     {
@@ -26130,7 +26130,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_modal_emit",
-      "community": 92,
+      "community": 138,
       "norm_label": "emit"
     },
     {
@@ -26140,7 +26140,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_modal_t",
-      "community": 92,
+      "community": 138,
       "norm_label": "{ t }"
     },
     {
@@ -26150,7 +26150,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_modal_id",
-      "community": 92,
+      "community": 138,
       "norm_label": "id"
     },
     {
@@ -26160,7 +26160,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_modal_painel",
-      "community": 92,
+      "community": 138,
       "norm_label": "painel"
     },
     {
@@ -26170,7 +26170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_moduloembreve_page",
-      "community": 33,
+      "community": 91,
       "norm_label": "moduloembreve.page.vue"
     },
     {
@@ -26180,7 +26180,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_moduloembreve_page_t",
-      "community": 33,
+      "community": 91,
       "norm_label": "{ t }"
     },
     {
@@ -26190,7 +26190,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_moduloembreve_page_route",
-      "community": 33,
+      "community": 91,
       "norm_label": "route"
     },
     {
@@ -26200,7 +26200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_tabs",
-      "community": 93,
+      "community": 153,
       "norm_label": "tabs.vue"
     },
     {
@@ -26210,7 +26210,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_tabs_props",
-      "community": 93,
+      "community": 153,
       "norm_label": "props"
     },
     {
@@ -26220,7 +26220,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_tabs_emit",
-      "community": 93,
+      "community": 153,
       "norm_label": "emit"
     },
     {
@@ -26230,7 +26230,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_tabs_base",
-      "community": 93,
+      "community": 153,
       "norm_label": "base"
     },
     {
@@ -26240,7 +26240,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_tabs_lista",
-      "community": 93,
+      "community": 153,
       "norm_label": "lista"
     },
     {
@@ -26250,7 +26250,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_components_organisms_tabs_aoteclar",
-      "community": 93,
+      "community": 153,
       "norm_label": "aoteclar()"
     },
     {
@@ -26260,7 +26260,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useannouncer",
-      "community": 101,
+      "community": 129,
       "norm_label": "useannouncer.ts"
     },
     {
@@ -26270,7 +26270,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useannouncer_prioridade",
-      "community": 101,
+      "community": 129,
       "norm_label": "prioridade"
     },
     {
@@ -26280,7 +26280,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useannouncer_polite",
-      "community": 101,
+      "community": 129,
       "norm_label": "polite"
     },
     {
@@ -26290,7 +26290,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useannouncer_assertive",
-      "community": 101,
+      "community": 129,
       "norm_label": "assertive"
     },
     {
@@ -26300,7 +26300,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useannouncer_announce",
-      "community": 101,
+      "community": 129,
       "norm_label": "announce()"
     },
     {
@@ -26310,7 +26310,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useannouncer_useannouncer",
-      "community": 101,
+      "community": 129,
       "norm_label": "useannouncer()"
     },
     {
@@ -26320,7 +26320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_usefocustrap",
-      "community": 92,
+      "community": 138,
       "norm_label": "usefocustrap.ts"
     },
     {
@@ -26330,7 +26330,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_usefocustrap_usefocustrap",
-      "community": 92,
+      "community": 138,
       "norm_label": "usefocustrap()"
     },
     {
@@ -26340,7 +26340,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_usehighcontrast",
-      "community": 93,
+      "community": 169,
       "norm_label": "usehighcontrast.ts"
     },
     {
@@ -26350,7 +26350,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_usehighcontrast_ativo",
-      "community": 93,
+      "community": 169,
       "norm_label": "ativo"
     },
     {
@@ -26360,7 +26360,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_usehighcontrast_aplicar",
-      "community": 93,
+      "community": 169,
       "norm_label": "aplicar()"
     },
     {
@@ -26370,7 +26370,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_usehighcontrast_usehighcontrast",
-      "community": 93,
+      "community": 169,
       "norm_label": "usehighcontrast()"
     },
     {
@@ -26410,7 +26410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useroutefocus",
-      "community": 61,
+      "community": 93,
       "norm_label": "useroutefocus.ts"
     },
     {
@@ -26420,7 +26420,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_composables_useroutefocus_useroutefocus",
-      "community": 61,
+      "community": 93,
       "norm_label": "useroutefocus()"
     },
     {
@@ -26430,7 +26430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_comreserva",
-      "community": 42,
+      "community": 159,
       "norm_label": "comreserva.ts"
     },
     {
@@ -26440,7 +26440,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_comreserva_comreserva",
-      "community": 42,
+      "community": 159,
       "norm_label": "comreserva()"
     },
     {
@@ -26450,7 +26450,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_dom",
-      "community": 92,
+      "community": 138,
       "norm_label": "dom.ts"
     },
     {
@@ -26460,7 +26460,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_dom_focaveis",
-      "community": 92,
+      "community": 138,
       "norm_label": "focaveis()"
     },
     {
@@ -26480,7 +26480,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_dom_destinoseguro",
-      "community": 111,
+      "community": 138,
       "norm_label": "destinoseguro()"
     },
     {
@@ -26490,7 +26490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_errors",
-      "community": 101,
+      "community": 129,
       "norm_label": "errors.ts"
     },
     {
@@ -26500,7 +26500,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_errors_mensagem",
-      "community": 101,
+      "community": 129,
       "norm_label": "mensagem"
     },
     {
@@ -26510,7 +26510,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_errors_mensagemdeerro",
-      "community": 101,
+      "community": 129,
       "norm_label": "mensagemdeerro()"
     },
     {
@@ -26520,7 +26520,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_errors_errosdecampo",
-      "community": 101,
+      "community": 129,
       "norm_label": "errosdecampo()"
     },
     {
@@ -26560,7 +26560,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_format_formatardatahora",
-      "community": 111,
+      "community": 121,
       "norm_label": "formatardatahora()"
     },
     {
@@ -26590,7 +26590,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_format_centavosparatexto",
-      "community": 42,
+      "community": 94,
       "norm_label": "centavosparatexto()"
     },
     {
@@ -26610,7 +26610,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_format_formatardiadata",
-      "community": 138,
+      "community": 121,
       "norm_label": "formatardiadata()"
     },
     {
@@ -26620,7 +26620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_helpers_spec",
-      "community": 111,
+      "community": 129,
       "norm_label": "helpers.spec.ts"
     },
     {
@@ -26680,7 +26680,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_registry_montarregistry",
-      "community": 111,
+      "community": 61,
       "norm_label": "montarregistry()"
     },
     {
@@ -26690,7 +26690,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_registry_filtrarmenu",
-      "community": 111,
+      "community": 121,
       "norm_label": "filtrarmenu()"
     },
     {
@@ -26710,7 +26710,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_useacao",
-      "community": 101,
+      "community": 129,
       "norm_label": "useacao.ts"
     },
     {
@@ -26730,7 +26730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_uuid",
-      "community": 111,
+      "community": 40,
       "norm_label": "uuid.ts"
     },
     {
@@ -26740,7 +26740,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_helpers_uuid_uuidv7",
-      "community": 111,
+      "community": 40,
       "norm_label": "uuidv7()"
     },
     {
@@ -26750,7 +26750,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apiclient_spec",
-      "community": 61,
+      "community": 159,
       "norm_label": "apiclient.spec.ts"
     },
     {
@@ -26760,7 +26760,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apiclient_spec_resposta",
-      "community": 61,
+      "community": 159,
       "norm_label": "resposta()"
     },
     {
@@ -26770,7 +26770,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apiclient_spec_cliente",
-      "community": 61,
+      "community": 159,
       "norm_label": "cliente()"
     },
     {
@@ -26820,7 +26820,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apiclient_createapiclient",
-      "community": 61,
+      "community": 159,
       "norm_label": "createapiclient()"
     },
     {
@@ -26830,7 +26830,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apiclient_apiclient",
-      "community": 62,
+      "community": 61,
       "norm_label": "apiclient"
     },
     {
@@ -26870,7 +26870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apierror",
-      "community": 42,
+      "community": 159,
       "norm_label": "apierror.ts"
     },
     {
@@ -26880,7 +26880,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apierror_apifielderror",
-      "community": 42,
+      "community": 159,
       "norm_label": "apifielderror"
     },
     {
@@ -26890,7 +26890,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apierror_apierror",
-      "community": 42,
+      "community": 129,
       "norm_label": "apierror"
     },
     {
@@ -26900,7 +26900,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apierror_apierror_constructor",
-      "community": 42,
+      "community": 129,
       "norm_label": ".constructor()"
     },
     {
@@ -26910,7 +26910,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apierror_apierror_offline",
-      "community": 42,
+      "community": 129,
       "norm_label": ".offline()"
     },
     {
@@ -26920,7 +26920,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_apierror_isretriable",
-      "community": 42,
+      "community": 159,
       "norm_label": "isretriable()"
     },
     {
@@ -26930,7 +26930,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_enviarmutacao",
-      "community": 89,
+      "community": 61,
       "norm_label": "enviarmutacao.ts"
     },
     {
@@ -26970,7 +26970,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_http_pessoas_listarpessoas",
-      "community": 62,
+      "community": 61,
       "norm_label": "listarpessoas()"
     },
     {
@@ -27010,7 +27010,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_session_session",
-      "community": 129,
+      "community": 90,
       "norm_label": "session.ts"
     },
     {
@@ -27030,7 +27030,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_session_session_escopo",
-      "community": 129,
+      "community": 90,
       "norm_label": "escopo"
     },
     {
@@ -27050,7 +27050,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_session_session_permissao",
-      "community": 94,
+      "community": 90,
       "norm_label": "permissao"
     },
     {
@@ -27060,7 +27060,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_session_session_usuario",
-      "community": 129,
+      "community": 90,
       "norm_label": "usuario"
     },
     {
@@ -27100,7 +27100,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_session_session_session",
-      "community": 129,
+      "community": 61,
       "norm_label": "session"
     },
     {
@@ -27170,7 +27170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_types_tradutor",
-      "community": 101,
+      "community": 129,
       "norm_label": "tradutor.ts"
     },
     {
@@ -27180,7 +27180,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "frontend_vue_src_shared_types_tradutor_tradutor",
-      "community": 101,
+      "community": 62,
       "norm_label": "tradutor"
     },
     {
@@ -28918,7 +28918,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "docs_1_0_0_prd_genova_church",
-      "community": 142,
+      "community": 98,
       "norm_label": "genova-church.md"
     },
     {
@@ -29178,7 +29178,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "docs_11_0_0_prd_genova_church_4_seguran\u00e7a_autentica\u00e7\u00e3o_sess\u00e3o_e_lgpd",
-      "community": 2,
+      "community": 170,
       "norm_label": "4. seguranca, autenticacao, sessao e lgpd"
     },
     {
@@ -29188,7 +29188,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "docs_11_0_0_prd_genova_church_4_1_autentica\u00e7\u00e3o_sess\u00e3o_e_chave_offline_decis\u00f5es_a1_a8",
-      "community": 2,
+      "community": 170,
       "norm_label": "4.1 autenticacao, sessao e chave offline (decisoes a1\u2013a8)"
     },
     {
@@ -29198,7 +29198,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "docs_11_0_0_prd_genova_church_4_2_lgpd_e_prote\u00e7\u00e3o_de_dados_sens\u00edveis_decis\u00f5es_f1_f6",
-      "community": 2,
+      "community": 170,
       "norm_label": "4.2 lgpd e protecao de dados sensiveis (decisoes f1\u2013f6)"
     },
     {
@@ -29278,7 +29278,7 @@
       "source_location": "L174",
       "_origin": "ast",
       "id": "docs_11_0_0_prd_genova_church_8_modelagem_estrita_de_banco_de_dados_turso_libsql",
-      "community": 151,
+      "community": 2,
       "norm_label": "8. modelagem estrita de banco de dados (turso / libsql)"
     },
     {
@@ -29288,7 +29288,7 @@
       "source_location": "L178",
       "_origin": "ast",
       "id": "docs_11_0_0_prd_genova_church_8_1_migration_0001_schema_inicial_strict_sql",
-      "community": 151,
+      "community": 2,
       "norm_label": "8.1 migration `0001_schema_inicial_strict.sql`"
     },
     {
@@ -29298,7 +29298,7 @@
       "source_location": "L403",
       "_origin": "ast",
       "id": "docs_11_0_0_prd_genova_church_8_2_migration_0002_indices_e_seed_inicial_sql",
-      "community": 151,
+      "community": 2,
       "norm_label": "8.2 migration `0002_indices_e_seed_inicial.sql`"
     },
     {
@@ -29340,6 +29340,66 @@
       "id": "docs_11_0_0_prd_genova_church_10_2_sequ\u00eancia_de_execu\u00e7\u00e3o_e_quality_gates_obrigat\u00f3rios_para_conclus\u00e3o",
       "community": 2,
       "norm_label": "10.2 sequencia de execucao e quality gates (obrigatorios para conclusao)"
+    },
+    {
+      "label": "feature-telas-design.md",
+      "file_type": "document",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_11_1_0_prd_feature_telas_design",
+      "community": 142,
+      "norm_label": "feature-telas-design.md"
+    },
+    {
+      "label": "PRD \u2014 Genova Church: telas do design",
+      "file_type": "document",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_11_1_0_prd_feature_telas_design_prd_genova_church_telas_do_design",
+      "community": 168,
+      "norm_label": "prd \u2014 genova church: telas do design"
+    },
+    {
+      "label": "1. Resumo",
+      "file_type": "document",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_11_1_0_prd_feature_telas_design_1_resumo",
+      "community": 168,
+      "norm_label": "1. resumo"
+    },
+    {
+      "label": "2. Escopo",
+      "file_type": "document",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "docs_11_1_0_prd_feature_telas_design_2_escopo",
+      "community": 168,
+      "norm_label": "2. escopo"
+    },
+    {
+      "label": "3. Regras",
+      "file_type": "document",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "docs_11_1_0_prd_feature_telas_design_3_regras",
+      "community": 168,
+      "norm_label": "3. regras"
+    },
+    {
+      "label": "4. Specs",
+      "file_type": "document",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "docs_11_1_0_prd_feature_telas_design_4_specs",
+      "community": 168,
+      "norm_label": "4. specs"
     },
     {
       "label": "design.md",
@@ -32220,6 +32280,826 @@
       "id": "openspec_changes_mvp_gestao_eclesiastica_tasks_9_create_pr",
       "community": 27,
       "norm_label": "9. create pr"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design",
+      "community": 165,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design: telas-design",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design_design_telas_design",
+      "community": 165,
+      "norm_label": "design: telas-design"
+    },
+    {
+      "label": "Context & Constraints",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design_context_constraints",
+      "community": 165,
+      "norm_label": "context & constraints"
+    },
+    {
+      "label": "Contracts & Data Model",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design_contracts_data_model",
+      "community": 165,
+      "norm_label": "contracts & data model"
+    },
+    {
+      "label": "Cobertura das telas",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design_cobertura_das_telas",
+      "community": 165,
+      "norm_label": "cobertura das telas"
+    },
+    {
+      "label": "O que o design n\u00e3o desenha",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design_o_que_o_design_n\u00e3o_desenha",
+      "community": 165,
+      "norm_label": "o que o design nao desenha"
+    },
+    {
+      "label": "Decis\u00f5es em aberto (proposta adotada)",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design_decis\u00f5es_em_aberto_proposta_adotada",
+      "community": 165,
+      "norm_label": "decisoes em aberto (proposta adotada)"
+    },
+    {
+      "label": "Risks & Mitigations",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_design_risks_mitigations",
+      "community": 165,
+      "norm_label": "risks & mitigations"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_proposal",
+      "community": 166,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal: telas-design",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_proposal_proposal_telas_design",
+      "community": 166,
+      "norm_label": "proposal: telas-design"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_proposal_why",
+      "community": 166,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_proposal_what_changes",
+      "community": 166,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Out of Scope",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_proposal_out_of_scope",
+      "community": 166,
+      "norm_label": "out of scope"
+    },
+    {
+      "label": "Capabilities & Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_proposal_capabilities_impact",
+      "community": 166,
+      "norm_label": "capabilities & impact"
+    },
+    {
+      "label": "Success Criteria",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_proposal_success_criteria",
+      "community": 166,
+      "norm_label": "success criteria"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec",
+      "community": 157,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_added_requirements",
+      "community": 157,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Tela de entrada sem senha",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_requirement_tela_de_entrada_sem_senha",
+      "community": 157,
+      "norm_label": "requirement: tela de entrada sem senha"
+    },
+    {
+      "label": "Scenario: Pedido de link",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_scenario_pedido_de_link",
+      "community": 157,
+      "norm_label": "scenario: pedido de link"
+    },
+    {
+      "label": "Scenario: Ambiente local",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_scenario_ambiente_local",
+      "community": 157,
+      "norm_label": "scenario: ambiente local"
+    },
+    {
+      "label": "Requirement: Primeiro acesso por convite",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_requirement_primeiro_acesso_por_convite",
+      "community": 157,
+      "norm_label": "requirement: primeiro acesso por convite"
+    },
+    {
+      "label": "Scenario: Convite v\u00e1lido",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_scenario_convite_v\u00e1lido",
+      "community": 157,
+      "norm_label": "scenario: convite valido"
+    },
+    {
+      "label": "Scenario: Convite expirado ou usado",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_scenario_convite_expirado_ou_usado",
+      "community": 157,
+      "norm_label": "scenario: convite expirado ou usado"
+    },
+    {
+      "label": "Requirement: Campos de senha desabilitados",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_requirement_campos_de_senha_desabilitados",
+      "community": 157,
+      "norm_label": "requirement: campos de senha desabilitados"
+    },
+    {
+      "label": "Scenario: Campo vis\u00edvel",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_acesso_spec_scenario_campo_vis\u00edvel",
+      "community": 157,
+      "norm_label": "scenario: campo visivel"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec",
+      "community": 155,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_added_requirements",
+      "community": 155,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Usu\u00e1rios e permiss\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_requirement_usu\u00e1rios_e_permiss\u00f5es",
+      "community": 155,
+      "norm_label": "requirement: usuarios e permissoes"
+    },
+    {
+      "label": "Scenario: Bloqueio",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_scenario_bloqueio",
+      "community": 155,
+      "norm_label": "scenario: bloqueio"
+    },
+    {
+      "label": "Scenario: \u00daltimo administrador",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_scenario_\u00faltimo_administrador",
+      "community": 155,
+      "norm_label": "scenario: ultimo administrador"
+    },
+    {
+      "label": "Requirement: Auditoria",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_requirement_auditoria",
+      "community": 155,
+      "norm_label": "requirement: auditoria"
+    },
+    {
+      "label": "Scenario: Registro",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_scenario_registro",
+      "community": 155,
+      "norm_label": "scenario: registro"
+    },
+    {
+      "label": "Requirement: Relat\u00f3rios",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_requirement_relat\u00f3rios",
+      "community": 155,
+      "norm_label": "requirement: relatorios"
+    },
+    {
+      "label": "Scenario: Contribui\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_scenario_contribui\u00e7\u00f5es",
+      "community": 155,
+      "norm_label": "scenario: contribuicoes"
+    },
+    {
+      "label": "Requirement: Configura\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_requirement_configura\u00e7\u00f5es",
+      "community": 155,
+      "norm_label": "requirement: configuracoes"
+    },
+    {
+      "label": "Scenario: Tema",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_administracao_spec_scenario_tema",
+      "community": 155,
+      "norm_label": "scenario: tema"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec",
+      "community": 160,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_added_requirements",
+      "community": 160,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Gest\u00e3o de comunicados",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_requirement_gest\u00e3o_de_comunicados",
+      "community": 160,
+      "norm_label": "requirement: gestao de comunicados"
+    },
+    {
+      "label": "Scenario: Publica\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_scenario_publica\u00e7\u00e3o",
+      "community": 160,
+      "norm_label": "scenario: publicacao"
+    },
+    {
+      "label": "Scenario: Dados inv\u00e1lidos",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_scenario_dados_inv\u00e1lidos",
+      "community": 160,
+      "norm_label": "scenario: dados invalidos"
+    },
+    {
+      "label": "Scenario: Sem permiss\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_scenario_sem_permiss\u00e3o",
+      "community": 160,
+      "norm_label": "scenario: sem permissao"
+    },
+    {
+      "label": "Requirement: Consulta de comunicados",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_requirement_consulta_de_comunicados",
+      "community": 160,
+      "norm_label": "requirement: consulta de comunicados"
+    },
+    {
+      "label": "Scenario: Rascunho, expirado ou retirado",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_scenario_rascunho_expirado_ou_retirado",
+      "community": 160,
+      "norm_label": "scenario: rascunho, expirado ou retirado"
+    },
+    {
+      "label": "Scenario: Conte\u00fado com marca\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_comunicados_spec_scenario_conte\u00fado_com_marca\u00e7\u00e3o",
+      "community": 160,
+      "norm_label": "scenario: conteudo com marcacao"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec",
+      "community": 158,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_added_requirements",
+      "community": 158,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Gest\u00e3o de eventos",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_requirement_gest\u00e3o_de_eventos",
+      "community": 158,
+      "norm_label": "requirement: gestao de eventos"
+    },
+    {
+      "label": "Scenario: Data inv\u00e1lida",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_scenario_data_inv\u00e1lida",
+      "community": 158,
+      "norm_label": "scenario: data invalida"
+    },
+    {
+      "label": "Scenario: Cancelamento",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_scenario_cancelamento",
+      "community": 158,
+      "norm_label": "scenario: cancelamento"
+    },
+    {
+      "label": "Requirement: Agenda",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_requirement_agenda",
+      "community": 158,
+      "norm_label": "requirement: agenda"
+    },
+    {
+      "label": "Scenario: Rascunho",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_scenario_rascunho",
+      "community": 158,
+      "norm_label": "scenario: rascunho"
+    },
+    {
+      "label": "Requirement: Minhas inscri\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_requirement_minhas_inscri\u00e7\u00f5es",
+      "community": 158,
+      "norm_label": "requirement: minhas inscricoes"
+    },
+    {
+      "label": "Scenario: Inscri\u00e7\u00e3o repetida",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_scenario_inscri\u00e7\u00e3o_repetida",
+      "community": 158,
+      "norm_label": "scenario: inscricao repetida"
+    },
+    {
+      "label": "Scenario: Evento cancelado ou encerrado",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_eventos_spec_scenario_evento_cancelado_ou_encerrado",
+      "community": 158,
+      "norm_label": "scenario: evento cancelado ou encerrado"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec",
+      "community": 161,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_added_requirements",
+      "community": 161,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Painel do membro",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_requirement_painel_do_membro",
+      "community": 161,
+      "norm_label": "requirement: painel do membro"
+    },
+    {
+      "label": "Scenario: Sem conte\u00fado",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_scenario_sem_conte\u00fado",
+      "community": 161,
+      "norm_label": "scenario: sem conteudo"
+    },
+    {
+      "label": "Requirement: Painel administrativo",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_requirement_painel_administrativo",
+      "community": 161,
+      "norm_label": "requirement: painel administrativo"
+    },
+    {
+      "label": "Scenario: Tarefas derivadas",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_scenario_tarefas_derivadas",
+      "community": 161,
+      "norm_label": "scenario: tarefas derivadas"
+    },
+    {
+      "label": "Scenario: Perfil sem acesso",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_scenario_perfil_sem_acesso",
+      "community": 161,
+      "norm_label": "scenario: perfil sem acesso"
+    },
+    {
+      "label": "Requirement: Aniversariantes",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_requirement_aniversariantes",
+      "community": 161,
+      "norm_label": "requirement: aniversariantes"
+    },
+    {
+      "label": "Scenario: Sem data ou inativo",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_painel_spec_scenario_sem_data_ou_inativo",
+      "community": 161,
+      "norm_label": "scenario: sem data ou inativo"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec",
+      "community": 162,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_added_requirements",
+      "community": 162,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Meu perfil",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_meu_perfil",
+      "community": 162,
+      "norm_label": "requirement: meu perfil"
+    },
+    {
+      "label": "Scenario: Consulta",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_consulta",
+      "community": 162,
+      "norm_label": "scenario: consulta"
+    },
+    {
+      "label": "Requirement: Edi\u00e7\u00e3o dos pr\u00f3prios dados",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_edi\u00e7\u00e3o_dos_pr\u00f3prios_dados",
+      "community": 162,
+      "norm_label": "requirement: edicao dos proprios dados"
+    },
+    {
+      "label": "Scenario: Edi\u00e7\u00e3o v\u00e1lida",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_edi\u00e7\u00e3o_v\u00e1lida",
+      "community": 162,
+      "norm_label": "scenario: edicao valida"
+    },
+    {
+      "label": "Scenario: Campo proibido",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_campo_proibido",
+      "community": 162,
+      "norm_label": "scenario: campo proibido"
+    },
+    {
+      "label": "Requirement: Fam\u00edlia",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_fam\u00edlia",
+      "community": 162,
+      "norm_label": "requirement: familia"
+    },
+    {
+      "label": "Scenario: V\u00ednculo",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_v\u00ednculo",
+      "community": 162,
+      "norm_label": "scenario: vinculo"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks",
+      "community": 163,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks: telas-design",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "community": 163,
+      "norm_label": "tasks: telas-design"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_0_branch",
+      "community": 163,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Base e perfil",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_1_base_e_perfil",
+      "community": 163,
+      "norm_label": "1. base e perfil"
+    },
+    {
+      "label": "2. Comunicados e eventos",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_2_comunicados_e_eventos",
+      "community": 163,
+      "norm_label": "2. comunicados e eventos"
+    },
+    {
+      "label": "3. Painel e administra\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_3_painel_e_administra\u00e7\u00e3o",
+      "community": 163,
+      "norm_label": "3. painel e administracao"
+    },
+    {
+      "label": "4. Testes",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_4_testes",
+      "community": 163,
+      "norm_label": "4. testes"
+    },
+    {
+      "label": "5. Pre-PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_5_pre_pr",
+      "community": 163,
+      "norm_label": "5. pre-pr"
+    },
+    {
+      "label": "6. Create PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_changes_telas_design_tasks_6_create_pr",
+      "community": 163,
+      "norm_label": "6. create pr"
     },
     {
       "label": "design.md",
@@ -117005,6 +117885,16 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "docs_11_1_0_prd_feature_telas_design",
+      "target": "docs_11_0_0_prd_genova_church",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/11.0.0/prd/genova-church.md",
@@ -117202,6 +118092,56 @@
       "weight": 1.0,
       "source": "docs_11_0_0_prd_genova_church_10_ambiente_local_docker_execu\u00e7\u00e3o_automatizada_de_testes",
       "target": "docs_11_0_0_prd_genova_church_10_2_sequ\u00eancia_de_execu\u00e7\u00e3o_e_quality_gates_obrigat\u00f3rios_para_conclus\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_11_1_0_prd_feature_telas_design",
+      "target": "docs_11_1_0_prd_feature_telas_design_prd_genova_church_telas_do_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_11_1_0_prd_feature_telas_design_prd_genova_church_telas_do_design",
+      "target": "docs_11_1_0_prd_feature_telas_design_1_resumo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "docs_11_1_0_prd_feature_telas_design_prd_genova_church_telas_do_design",
+      "target": "docs_11_1_0_prd_feature_telas_design_2_escopo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "docs_11_1_0_prd_feature_telas_design_prd_genova_church_telas_do_design",
+      "target": "docs_11_1_0_prd_feature_telas_design_3_regras",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/11.1.0/prd/feature-telas-design.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "docs_11_1_0_prd_feature_telas_design_prd_genova_church_telas_do_design",
+      "target": "docs_11_1_0_prd_feature_telas_design_4_specs",
       "confidence_score": 1.0
     },
     {
@@ -119977,6 +120917,736 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_design",
+      "target": "openspec_changes_telas_design_design_design_telas_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_design_design_telas_design",
+      "target": "openspec_changes_telas_design_design_cobertura_das_telas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_design_design_telas_design",
+      "target": "openspec_changes_telas_design_design_context_constraints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_design_design_telas_design",
+      "target": "openspec_changes_telas_design_design_contracts_data_model",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_design_design_telas_design",
+      "target": "openspec_changes_telas_design_design_decis\u00f5es_em_aberto_proposta_adotada",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_design_design_telas_design",
+      "target": "openspec_changes_telas_design_design_o_que_o_design_n\u00e3o_desenha",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/design.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_design_design_telas_design",
+      "target": "openspec_changes_telas_design_design_risks_mitigations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_proposal",
+      "target": "openspec_changes_telas_design_proposal_proposal_telas_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_proposal_proposal_telas_design",
+      "target": "openspec_changes_telas_design_proposal_capabilities_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_proposal_proposal_telas_design",
+      "target": "openspec_changes_telas_design_proposal_out_of_scope",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_proposal_proposal_telas_design",
+      "target": "openspec_changes_telas_design_proposal_success_criteria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_proposal_proposal_telas_design",
+      "target": "openspec_changes_telas_design_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/proposal.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_proposal_proposal_telas_design",
+      "target": "openspec_changes_telas_design_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_requirement_campos_de_senha_desabilitados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_requirement_primeiro_acesso_por_convite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_requirement_tela_de_entrada_sem_senha",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_requirement_tela_de_entrada_sem_senha",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_scenario_ambiente_local",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_requirement_tela_de_entrada_sem_senha",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_scenario_pedido_de_link",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_requirement_primeiro_acesso_por_convite",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_scenario_convite_expirado_ou_usado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_requirement_primeiro_acesso_por_convite",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_scenario_convite_v\u00e1lido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/acesso/spec.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_acesso_spec_requirement_campos_de_senha_desabilitados",
+      "target": "openspec_changes_telas_design_specs_acesso_spec_scenario_campo_vis\u00edvel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_requirement_auditoria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_requirement_configura\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_requirement_relat\u00f3rios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_requirement_usu\u00e1rios_e_permiss\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_requirement_usu\u00e1rios_e_permiss\u00f5es",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_scenario_bloqueio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_requirement_usu\u00e1rios_e_permiss\u00f5es",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_scenario_\u00faltimo_administrador",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_requirement_auditoria",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_scenario_registro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_requirement_relat\u00f3rios",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_scenario_contribui\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/administracao/spec.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_administracao_spec_requirement_configura\u00e7\u00f5es",
+      "target": "openspec_changes_telas_design_specs_administracao_spec_scenario_tema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_requirement_consulta_de_comunicados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_requirement_gest\u00e3o_de_comunicados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec_requirement_gest\u00e3o_de_comunicados",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_scenario_dados_inv\u00e1lidos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec_requirement_gest\u00e3o_de_comunicados",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_scenario_publica\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec_requirement_gest\u00e3o_de_comunicados",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_scenario_sem_permiss\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec_requirement_consulta_de_comunicados",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_scenario_conte\u00fado_com_marca\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/comunicados/spec.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_comunicados_spec_requirement_consulta_de_comunicados",
+      "target": "openspec_changes_telas_design_specs_comunicados_spec_scenario_rascunho_expirado_ou_retirado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_requirement_agenda",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_requirement_gest\u00e3o_de_eventos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_requirement_minhas_inscri\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_requirement_gest\u00e3o_de_eventos",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_scenario_cancelamento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_requirement_gest\u00e3o_de_eventos",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_scenario_data_inv\u00e1lida",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_requirement_agenda",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_scenario_rascunho",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_requirement_minhas_inscri\u00e7\u00f5es",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_scenario_evento_cancelado_ou_encerrado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/eventos/spec.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_eventos_spec_requirement_minhas_inscri\u00e7\u00f5es",
+      "target": "openspec_changes_telas_design_specs_eventos_spec_scenario_inscri\u00e7\u00e3o_repetida",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec",
+      "target": "openspec_changes_telas_design_specs_painel_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_painel_spec_requirement_aniversariantes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_painel_spec_requirement_painel_administrativo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_painel_spec_requirement_painel_do_membro",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec_requirement_painel_do_membro",
+      "target": "openspec_changes_telas_design_specs_painel_spec_scenario_sem_conte\u00fado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec_requirement_painel_administrativo",
+      "target": "openspec_changes_telas_design_specs_painel_spec_scenario_perfil_sem_acesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec_requirement_painel_administrativo",
+      "target": "openspec_changes_telas_design_specs_painel_spec_scenario_tarefas_derivadas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/painel/spec.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_painel_spec_requirement_aniversariantes",
+      "target": "openspec_changes_telas_design_specs_painel_spec_scenario_sem_data_ou_inativo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_edi\u00e7\u00e3o_dos_pr\u00f3prios_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_fam\u00edlia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec_added_requirements",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_meu_perfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_meu_perfil",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_consulta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_edi\u00e7\u00e3o_dos_pr\u00f3prios_dados",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_campo_proibido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_edi\u00e7\u00e3o_dos_pr\u00f3prios_dados",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_edi\u00e7\u00e3o_v\u00e1lida",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/specs/perfil-membro/spec.md",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_specs_perfil_membro_spec_requirement_fam\u00edlia",
+      "target": "openspec_changes_telas_design_specs_perfil_membro_spec_scenario_v\u00ednculo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks",
+      "target": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "target": "openspec_changes_telas_design_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "target": "openspec_changes_telas_design_tasks_1_base_e_perfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "target": "openspec_changes_telas_design_tasks_2_comunicados_e_eventos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "target": "openspec_changes_telas_design_tasks_3_painel_e_administra\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "target": "openspec_changes_telas_design_tasks_4_testes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "target": "openspec_changes_telas_design_tasks_5_pre_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/telas-design/tasks.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_changes_telas_design_tasks_tasks_telas_design",
+      "target": "openspec_changes_telas_design_tasks_6_create_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/schemas/genova-flow/templates/design.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -120246,5 +121916,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "1f61dcc91fbad9852e1c6a50ba819e0a5334001b"
+  "built_at_commit": "dede52a88bd97caff0a0f6d8a3b2e3b27f6116e5"
 }
