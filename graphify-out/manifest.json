@@ -1,61 +1,61 @@
 {
   "AGENTS.md": {
-    "mtime": 1797234733.4650633,
-    "ast_hash": "3e4865e68cbf937e5bf3385c38fa88af",
+    "mtime": 1797234739.7124524,
+    "ast_hash": "5ae5a61d23bbaf07698da5929c95ecad",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797234733.4298851,
-    "ast_hash": "638b8554bd8856e4cea0d21f0711e336",
+    "mtime": 1797234739.7134507,
+    "ast_hash": "cfcac92ae9f610bd3e66826af7573797",
     "semantic_hash": ""
   },
   "docs/1.0.0/prd/genova-church-proposta-original.md": {
-    "mtime": 1797198371.136639,
-    "ast_hash": "23b50cc11a2b2c99795267c424b7ed51",
+    "mtime": 1797234739.7144513,
+    "ast_hash": "c7d055d49071d9126d982fb892213583",
     "semantic_hash": ""
   },
   "docs/1.0.0/prd/genova-church.md": {
-    "mtime": 1797234733.3540926,
-    "ast_hash": "b66a4e4dcd7235d8ac37556405c98590",
+    "mtime": 1797234739.7144513,
+    "ast_hash": "e20e57b33271b311f79f43e607eb4439",
     "semantic_hash": ""
   },
   "docs/11.0.0/prd/genova-church.md": {
-    "mtime": 1797234733.2448375,
-    "ast_hash": "0a1073b9b4a9b54326b277306224b3a6",
+    "mtime": 1797234739.7164505,
+    "ast_hash": "47839da79aa596b03c34b87edab2c455",
     "semantic_hash": ""
   },
   "openspec/config.yaml": {
-    "mtime": 1797234733.2042584,
-    "ast_hash": "763b2f93951d09fc2fbb5b42aff3c759",
+    "mtime": 1797234739.72145,
+    "ast_hash": "c6aff2fe46a1f81e6c757d52f6b73420",
     "semantic_hash": ""
   },
   "openspec/schemas/genova-flow/schema.yaml": {
-    "mtime": 1797234733.1487484,
-    "ast_hash": "3c98e56f13cec8585833bec676b389f1",
+    "mtime": 1797234739.722453,
+    "ast_hash": "f2d2f5ec266667710760ce2c37124536",
     "semantic_hash": ""
   },
   "openspec/schemas/genova-flow/templates/design.md": {
-    "mtime": 1797234733.1557527,
-    "ast_hash": "036e4074399cb147413e86f82c16c81b",
+    "mtime": 1797234739.722453,
+    "ast_hash": "15c4ea24371f2a88353353f6f041c0be",
     "semantic_hash": ""
   },
   "openspec/schemas/genova-flow/templates/proposal.md": {
-    "mtime": 1797234733.1577523,
-    "ast_hash": "1bf1ef2897595d1ef83a282c2addb56e",
+    "mtime": 1797234739.722453,
+    "ast_hash": "74a24c482a469b66dc35762242aa710a",
     "semantic_hash": ""
   },
   "openspec/schemas/genova-flow/templates/spec.md": {
-    "mtime": 1797234733.1622543,
-    "ast_hash": "047b03f75e85200c6eb9adb6a79cf739",
+    "mtime": 1797234739.7234535,
+    "ast_hash": "255aac97ab7287930f6367e01ed4717b",
     "semantic_hash": ""
   },
   "openspec/schemas/genova-flow/templates/tasks.md": {
-    "mtime": 1797234733.163259,
-    "ast_hash": "6c3e8a64bb596c9d5d75af7e0bfdd923",
+    "mtime": 1797234739.7234535,
+    "ast_hash": "4d754e27324d7671e1ed063800db8f87",
     "semantic_hash": ""
   },
   "docs/11.0.0/design/mockup-telas.webp": {
-    "mtime": 1797198371.0441718,
+    "mtime": 1797234739.715451,
     "ast_hash": "ac5a34e46c98989e7b92a2bb84286ef5",
     "semantic_hash": ""
   }
