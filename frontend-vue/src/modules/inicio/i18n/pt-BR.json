@@ -1,0 +1,67 @@
+{
+  "title": "Início",
+  "menu": "Início",
+  "saudacao": "Olá, {nome}!",
+  "boasVindas": "Que Deus abençoe sua jornada conosco.",
+  "atalhos": "Atalhos",
+  "outros": "Outros módulos",
+  "versiculo": "Até aqui nos ajudou o Senhor.",
+  "referencia": "1 Samuel 7:12",
+  "cartoes": {
+    "meusEventos": "Meus Eventos",
+    "proximos": "Nenhuma inscrição | {total} inscrição | {total} inscrições",
+    "comunicados": "Comunicados",
+    "novos": "Nenhum novo | {total} novo | {total} novos",
+    "perfil": "Meu Perfil",
+    "meusDados": "Meus dados",
+    "calendario": "Calendário",
+    "agenda": "Agenda da igreja"
+  },
+  "eventos": {
+    "title": "Próximos Eventos",
+    "vazio": "Nenhum evento programado.",
+    "inscrito": "Inscrito",
+    "verTodos": "Ver todos os eventos"
+  },
+  "avisos": {
+    "title": "Avisos",
+    "vazio": "Nenhum aviso publicado.",
+    "publicado": "Publicado em {data}",
+    "novo": "Novo",
+    "verTodos": "Ver todos os avisos"
+  },
+  "contadores": {
+    "membros": "Membros",
+    "eventos": "Eventos no mês",
+    "avisos": "Avisos no ar"
+  },
+  "tarefas": {
+    "title": "Tarefas Pendentes",
+    "vazio": "Nenhuma pendência no momento.",
+    "COMUNICADOS_RASCUNHO": {
+      "titulo": "Revisar comunicados em rascunho",
+      "detalhe": "{total} comunicado aguarda publicação | {total} comunicados aguardam publicação"
+    },
+    "EVENTOS_RASCUNHO": {
+      "titulo": "Publicar eventos em rascunho",
+      "detalhe": "{total} evento aguarda publicação | {total} eventos aguardam publicação"
+    },
+    "CONVITES_SEM_USO": {
+      "titulo": "Acompanhar convites sem uso",
+      "detalhe": "{total} pessoa ainda não entrou | {total} pessoas ainda não entraram"
+    },
+    "AVISO_DA_SEMANA": {
+      "titulo": "Publicar aviso da semana",
+      "detalhe": "Nenhum aviso nos últimos 7 dias"
+    }
+  },
+  "aniversariantes": {
+    "title": "Aniversariantes",
+    "doMes": "Aniversariantes de {mes}",
+    "mes": "Mês",
+    "linha": "{semana} • {idade} anos",
+    "vazio": "Nenhum aniversariante neste mês.",
+    "verTodos": "Ver todos os aniversariantes",
+    "resultados": "{total} aniversariantes"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Acesse sua conta",
+  "lema": "Uma igreja, uma família.",
+  "explicacao": "Informe seu e-mail para receber o link de acesso.",
+  "semSenha": "Nenhuma senha é pedida neste ambiente.",
+  "usuarios": "Usuários fictícios",
+  "entrarComo": "Entrar como",
+  "semUsuarios": "Nenhum usuário disponível",
+  "semUsuariosDica": "Rode o script seed-demo para criar um usuário por perfil.",
+  "tentarNovamente": "Tentar novamente",
+  "sessaoExpirada": "Sua sessão expirou. Entre novamente. Os itens pendentes continuam neste aparelho.",
+  "bemVindo": "Acesso liberado para {nome}.",
+  "falha": "Não foi possível abrir a sessão. Tente novamente.",
+  "saiu": "Você saiu do sistema.",
+  "bloqueio": {
+    "title": "Há envios pendentes",
+    "descricao": "Itens ainda não sincronizados: {total}. Sair agora apagaria esses dados.",
+    "orientacao": "Conecte o aparelho à internet e tente sincronizar antes de sair.",
+    "tentar": "Sincronizar e sair",
+    "continuar": "Continuar no sistema"
+  },
+  "bloqueado": {
+    "title": "Dados locais bloqueados",
+    "offline": "Você está sem conexão. Reconecte à internet para desbloquear os dados deste aparelho.",
+    "indisponivel": "O servidor não respondeu. Os dados deste aparelho continuam protegidos.",
+    "reconectar": "Reconectar",
+    "reconectado": "Conexão restabelecida.",
+    "semConexao": "Ainda sem conexão."
+  },
+  "negado": {
+    "title": "Acesso restrito",
+    "heading": "Informações restritas",
+    "descricao": "Seu perfil não tem permissão para acessar este módulo."
+  },
+  "naoEncontrada": {
+    "title": "Página não encontrada",
+    "descricao": "O endereço informado não existe."
+  },
+  "email": "E-mail",
+  "senha": "Senha",
+  "semSenhaAjuda": "Senha desativada: o acesso é por link no e-mail. Nenhuma senha é pedida nem guardada.",
+  "lembrar": "Lembrar-me",
+  "esqueci": "Esqueci minha senha",
+  "enviarLink": "Entrar",
+  "google": "Entrar com Google",
+  "googleAjuda": "Disponível quando o sistema for publicado na nuvem.",
+  "primeiroAcesso": "Primeiro acesso?",
+  "cliqueAqui": "Clique aqui",
+  "linkEnviado": "Se o e-mail estiver cadastrado, enviamos um link de acesso. Ele vale por 24 horas e uma única vez.",
+  "voltarLogin": "Voltar ao login",
+  "desenvolvimento": "Ambiente de desenvolvimento",
+  "recuperar": {
+    "title": "Recuperar senha",
+    "descricao": "Enviaremos um link para seu e-mail.",
+    "enviar": "Enviar link"
+  },
+  "ativar": {
+    "title": "Ative sua conta",
+    "bemVindo": "Bem-vindo!",
+    "descricao": "Confirme o convite para começar a usar o sistema da igreja.",
+    "novaSenha": "Nova senha",
+    "confirmarSenha": "Confirmar senha",
+    "senhaAjuda": "Senhas desativadas: o acesso é por link no e-mail. Nenhuma senha é enviada nem guardada.",
+    "confirmar": "Ativar conta",
+    "semToken": "Abra o link que você recebeu por e-mail. Se ele não funcionar, peça um novo.",
+    "pedirOutro": "Pedir um novo link",
+    "pendentes": "Há {total} envio(s) pendente(s) neste aparelho. Entre com a conta anterior e sincronize antes de ativar outra.",
+    "sucesso": "Conta ativada."
+  }
+}

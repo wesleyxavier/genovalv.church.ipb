@@ -1,0 +1,11 @@
+pub mod administracao;
+pub mod celulas;
+pub mod comunicados;
+pub mod ebd;
+pub mod escalas;
+pub mod eventos;
+pub mod financeiro;
+pub mod importacao;
+pub mod membros;
+pub mod rbac;
+pub mod shared;

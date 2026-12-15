@@ -1,0 +1,128 @@
+{
+  "title": "EBD",
+  "menu": "EBD",
+  "descricao": "Classes, matrículas e chamada dominical",
+  "voltar": "Voltar",
+  "cancelar": "Cancelar",
+  "doAparelho": "Sem conexão: mostrando as turmas guardadas neste aparelho.",
+  "classes": {
+    "nova": "Nova Classe",
+    "professor": "Prof. {nome}",
+    "alunos": "nenhum aluno | 1 aluno | {n} alunos",
+    "inativa": "Classe inativa",
+    "fazerChamada": "Fazer chamada",
+    "fazerChamadaDe": "Fazer chamada da classe {classe}",
+    "abrir": "Ver turma",
+    "abrirDe": "Ver turma {classe}",
+    "vazio": "Nenhuma classe cadastrada para você.",
+    "semPacote": "Conecte-se à internet para preparar suas turmas neste aparelho.",
+    "mostrarInativas": "Mostrar classes inativas ({total})",
+    "resultados": "Classes carregadas: {total}."
+  },
+  "classe": {
+    "title": "Turma",
+    "editar": "Editar classe",
+    "alunos": "Alunos matriculados",
+    "adicionar": "Adicionar aluno",
+    "adicionarAjuda": "Digite ao menos 2 letras do nome.",
+    "sugestoes": "Membros encontrados",
+    "matricular": "Matricular",
+    "matricularNome": "Matricular {nome}",
+    "matriculado": "{nome} matriculado na classe.",
+    "remover": "Remover",
+    "removerNome": "Remover {nome} da classe",
+    "removerTitulo": "Remover da classe",
+    "removerTexto": "Remover {nome} desta classe? As chamadas já registradas são mantidas.",
+    "removido": "{nome} removido da classe.",
+    "historico": "Chamadas anteriores",
+    "semHistorico": "Nenhuma chamada registrada."
+  },
+  "form": {
+    "tituloNova": "Nova classe",
+    "tituloEditar": "Editar classe",
+    "nome": "Nome da classe",
+    "faixa": "Faixa etária",
+    "faixaAjuda": "Opcional. Exemplo: 13 a 17 anos.",
+    "professor": "Professor",
+    "professorAjuda": "Para fazer a chamada no próprio celular, a pessoa precisa do perfil Professor da EBD.",
+    "escolha": "Escolha o professor",
+    "professores": "Professores da EBD",
+    "outros": "Outros membros",
+    "ativa": "Classe ativa",
+    "salvar": "Salvar",
+    "criada": "Classe criada.",
+    "atualizada": "Classe atualizada."
+  },
+  "chamada": {
+    "title": "Chamada da Classe",
+    "data": "Data da aula",
+    "folha": "Imprimir folha",
+    "toque": "Toque no nome para marcar presença.",
+    "marcarTodos": "Marcar todos presentes",
+    "alunos": "Alunos",
+    "presente": "Presente",
+    "ausente": "Ausente",
+    "totais": "Totais da classe",
+    "campos": {
+      "visitantes_qtd": "Visitantes",
+      "biblias_qtd": "Bíblias",
+      "revistas_qtd": "Revistas",
+      "oferta_centavos": "Oferta (R$)"
+    },
+    "ofertaAjuda": "A Tesouraria confirma o recebimento depois.",
+    "ofertaConfirmada": "Oferta já confirmada pela Tesouraria: não pode ser alterada.",
+    "ofertaInvalida": "Informe um valor como 12,50.",
+    "contagem": "{presentes} de {total} presentes",
+    "salvar": "Salvar chamada",
+    "naoSalva": "Alterações não salvas",
+    "estados": {
+      "nova": "Ainda não registrada",
+      "enviada": "Enviada",
+      "pendente": "Aguardando envio",
+      "falhou": "Falha no envio"
+    },
+    "salva": {
+      "enviada": "Chamada salva e enviada.",
+      "pendente": "Chamada salva neste aparelho. Será enviada quando a conexão voltar."
+    },
+    "semRede": "Sem conexão: a chamada fica salva neste aparelho e é enviada depois.",
+    "semPacote": "Conecte-se à internet para preparar esta turma neste aparelho.",
+    "semAlunos": "Nenhum aluno matriculado nesta classe.",
+    "tentarDeNovo": "Tentar novamente"
+  },
+  "pendencias": {
+    "titulo": "Envios pendentes",
+    "chamada": "Chamada",
+    "orientacao": "Os dados estão cifrados neste aparelho. Não saia do sistema antes do envio.",
+    "enviarAgora": "Enviar agora",
+    "tentar": "Tentar de novo",
+    "corrigir": "Abrir e corrigir",
+    "descartar": "Descartar",
+    "confirmarTitulo": "Descartar envio",
+    "confirmarTexto": "A chamada que não foi enviada será apagada deste aparelho. Esta ação não pode ser desfeita.",
+    "descartado": "Envio descartado.",
+    "enviadas": "Todos os envios foram concluídos.",
+    "restantes": "Envios ainda pendentes: {total}.",
+    "erroDesconhecido": "O servidor recusou o envio."
+  },
+  "folha": {
+    "title": "Folha de chamada",
+    "igreja": "Genova Church · Escola Bíblica Dominical",
+    "classe": "Classe",
+    "imprimir": "Imprimir ou salvar em PDF",
+    "numero": "Nº",
+    "aluno": "Aluno",
+    "visitantes": "Visitantes (nomes)",
+    "totais": {
+      "presentes": "Presentes",
+      "visitantes_qtd": "Visitantes",
+      "biblias_qtd": "Bíblias",
+      "revistas_qtd": "Revistas",
+      "oferta_centavos": "Oferta R$"
+    },
+    "assinatura": "Assinatura do professor"
+  },
+  "avisos": {
+    "WARN_OFERTA_JA_CONFIRMADA": "A oferta já tinha sido confirmada pela Tesouraria e não foi alterada. Os demais dados foram salvos."
+  }
+}

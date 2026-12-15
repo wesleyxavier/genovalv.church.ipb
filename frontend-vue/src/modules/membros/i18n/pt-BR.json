@@ -1,0 +1,143 @@
+{
+  "title": "Membros",
+  "menu": "Membros",
+  "descricao": "Cadastro, situação e dados dos membros",
+  "vinculos": {
+    "MEMBRO": "Membro",
+    "CONGREGADO": "Congregado",
+    "VISITANTE": "Visitante"
+  },
+  "inativo": "Inativo",
+  "anonimizado": "Anonimizado",
+  "voltar": "Voltar para Membros",
+  "campos": {
+    "nomeCompleto": "Nome completo",
+    "nomeExibicao": "Nome de exibição",
+    "situacao": "Situação",
+    "vinculo": "Vínculo",
+    "perfil": "Perfil de acesso",
+    "cpf": "CPF",
+    "telefone": "Telefone",
+    "email": "E-mail",
+    "dataBatismo": "Data de batismo",
+    "nome": "Nome",
+    "naoInformado": "Não informado",
+    "dataNascimento": "Data de nascimento",
+    "familia": "Família"
+  },
+  "lista": {
+    "novo": "Novo membro",
+    "meuCadastro": "Meu cadastro",
+    "busca": "Buscar",
+    "buscaComEmail": "Nome ou e-mail",
+    "buscaNome": "Nome",
+    "buscar": "Buscar",
+    "todos": "Todos",
+    "ativos": "Ativos",
+    "inativos": "Inativos",
+    "legenda": "Membros",
+    "vazio": "Nenhum membro encontrado",
+    "resultados": "{total} registro(s) encontrado(s)."
+  },
+  "ficha": {
+    "title": "Ficha do membro",
+    "desde": "Cadastro desde {ano}",
+    "editar": "Editar",
+    "abas": "Seções da ficha",
+    "dados": "Dados",
+    "vinculos": "Vínculos",
+    "privacidade": "Privacidade",
+    "restrito": "CPF, telefone e e-mail não são exibidos para o seu perfil.",
+    "auditado": "Este acesso a dados sensíveis foi registrado, conforme a LGPD.",
+    "turmas": "Classes da EBD",
+    "celulas": "Células",
+    "ministerios": "Ministérios",
+    "semVinculo": "Nenhum vínculo",
+    "consentimento": "Consentimento LGPD",
+    "consentimentoValor": "Versão {versao}, aceito em {data}",
+    "retencao": "Anonimização automática prevista",
+    "semRetencao": "Sem data prevista",
+    "anonimizadoEm": "Anonimizado em",
+    "exportar": "Exportar dados",
+    "inativar": "Inativar",
+    "reativar": "Reativar",
+    "anonimizar": "Anonimizar",
+    "familia": "Família",
+    "semFamilia": "Esta pessoa não está agrupada em uma família.",
+    "familiares": "Outras pessoas da família",
+    "semFamiliares": "Nenhuma outra pessoa nesta família."
+  },
+  "confirmacao": {
+    "cancelar": "Cancelar",
+    "ciente": "Entendo que a anonimização não pode ser desfeita.",
+    "inativacao": {
+      "titulo": "Inativar membro",
+      "texto": "{nome} perde o acesso e passa a ter uma data de anonimização automática.",
+      "confirmar": "Inativar",
+      "sucesso": "Membro inativado."
+    },
+    "reativacao": {
+      "titulo": "Reativar membro",
+      "texto": "{nome} volta a ficar ativo e a data de anonimização é removida.",
+      "confirmar": "Reativar",
+      "sucesso": "Membro reativado."
+    },
+    "anonimizacao": {
+      "titulo": "Anonimizar membro",
+      "texto": "Os dados pessoais de {nome} serão apagados e os vínculos removidos. Presenças e lançamentos permanecem sem identificação.",
+      "confirmar": "Anonimizar definitivamente",
+      "sucesso": "Membro anonimizado."
+    }
+  },
+  "form": {
+    "tituloNovo": "Novo membro",
+    "tituloEditar": "Editar membro",
+    "identificacao": "Identificação",
+    "contato": "Contato",
+    "dicaCpf": "Opcional. Somente números ou 000.000.000-00.",
+    "dicaTelefone": "Opcional. Com DDD.",
+    "consentimento": "O titular leu e aceitou o termo de consentimento LGPD (versão 1.0).",
+    "termo": "Os dados são usados somente para a gestão da igreja. O titular pode pedir acesso, correção, exportação ou anonimização a qualquer momento.",
+    "salvar": "Salvar",
+    "cancelar": "Cancelar",
+    "criado": "Membro cadastrado.",
+    "atualizado": "Cadastro atualizado.",
+    "fechar": "Fechar"
+  },
+  "exportacao": {
+    "title": "Exportação dos dados do titular",
+    "imprimir": "Imprimir ou salvar em PDF",
+    "voltar": "Voltar à ficha",
+    "geradoEm": "Gerado em {data}. Documento com dados pessoais.",
+    "cadastro": "Cadastro",
+    "presencas": "Presenças na EBD",
+    "semPresencas": "Nenhuma presença registrada",
+    "contribuicoes": "Contribuições",
+    "semContribuicoes": "Nenhuma contribuição registrada",
+    "data": "Data",
+    "classe": "Classe",
+    "presenca": "Presença",
+    "presente": "Presente",
+    "ausente": "Ausente",
+    "competencia": "Competência",
+    "fundo": "Fundo",
+    "categoria": "Categoria",
+    "tipo": "Tipo",
+    "valor": "Valor",
+    "estornado": "estornado"
+  },
+  "familia": {
+    "escolha": "Agrupar na família",
+    "nenhuma": "Sem família",
+    "nova": "Nova família…",
+    "nome": "Nome da família",
+    "salvar": "Salvar família",
+    "salva": "Família atualizada."
+  },
+  "convite": {
+    "acao": "Convidar para o sistema",
+    "criado": "Convite criado. Ele vale por 24 horas e uma única vez.",
+    "simulado": "Ambiente de desenvolvimento: nenhum e-mail é enviado.",
+    "abrir": "Abrir o link do convite"
+  }
+}
